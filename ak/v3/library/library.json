@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "20261129.1",
-  "updatedAt": "2026-11-29T03:29:15+09:00",
+  "dataVersion": "20261130.1",
+  "updatedAt": "2026-11-30T03:32:46+09:00",
   "channels": [
     {
       "id": "_BfHUb",
@@ -71,6 +71,28 @@
     }
   ],
   "events": [
+    {
+      "id": "event-kakao-HlJFG-115401331-a95ed3e42806",
+      "name": "2026.11.29 LEEZ DOG SPORTS 가든파이브 노비스·어드밴스드",
+      "startDate": "2026-11-29",
+      "endDate": "2026-11-29",
+      "competitionGroup": "RANKING_EVENT",
+      "organizer": null,
+      "categoryIds": [
+        "benov_ranking"
+      ]
+    },
+    {
+      "id": "event-kakao-HlJFG-115401794-f7e664c7a81f",
+      "name": "2026. 11. 29(일) 2027 LEEZ 도그스포츠 어질리티 국가대표 선발전",
+      "startDate": "2026-11-29",
+      "endDate": "2026-11-29",
+      "competitionGroup": "RANKING_EVENT",
+      "organizer": null,
+      "categoryIds": [
+        "benov_ranking"
+      ]
+    },
     {
       "id": "event-kakao-HlJFG-115394593-8da29fe9f2cb",
       "name": "2026 LEEZ 어질리티 CKC 선발전",
@@ -2409,9 +2431,289 @@
   ],
   "assets": [
     {
+      "id": "asset-kakao-HlJFG-197956747",
+      "kind": "course_map",
+      "title": "26.11.29 LEEZ DOG SPORTS 가든파이브 노비스/어드 코스 · 1",
+      "eventIds": [
+        "event-kakao-HlJFG-115401331-a95ed3e42806"
+      ],
+      "mapCategories": [
+        "ranking"
+      ],
+      "courseMapCategoryIds": [
+        "benov_ranking"
+      ],
+      "categoryIds": [
+        "benov_ranking"
+      ],
+      "categoryScope": "asset",
+      "notice": null,
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/vQBHL/dJMcafvrqcl/LRm63TV7SPlIwKckJ9xqH1/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/vQBHL/dJMcafvrqcl/LRm63TV7SPlIwKckJ9xqH1/img_s.jpg",
+        "width": 1584,
+        "height": 1080,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_HlJFG",
+        "channelName": "리즈",
+        "postId": "115401331",
+        "mediaId": "197956747",
+        "postTitle": "26.11.29 LEEZ DOG SPORTS 가든파이브 노비스/어드 코스",
+        "postUrl": "https://pf.kakao.com/_HlJFG/115401331",
+        "publishedAt": "2026-11-29T08:29:17+09:00",
+        "imageOrder": 1
+      }
+    },
+    {
+      "id": "asset-kakao-HlJFG-197956748",
+      "kind": "course_map",
+      "title": "26.11.29 LEEZ DOG SPORTS 가든파이브 노비스/어드 코스 · 2",
+      "eventIds": [
+        "event-kakao-HlJFG-115401331-a95ed3e42806"
+      ],
+      "mapCategories": [
+        "ranking"
+      ],
+      "courseMapCategoryIds": [
+        "benov_ranking"
+      ],
+      "categoryIds": [
+        "benov_ranking"
+      ],
+      "categoryScope": "asset",
+      "notice": null,
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/YRb3R/dJMcag13nCj/HantNz6s4SgpbChkhKXCu0/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/YRb3R/dJMcag13nCj/HantNz6s4SgpbChkhKXCu0/img_s.jpg",
+        "width": 1584,
+        "height": 1080,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_HlJFG",
+        "channelName": "리즈",
+        "postId": "115401331",
+        "mediaId": "197956748",
+        "postTitle": "26.11.29 LEEZ DOG SPORTS 가든파이브 노비스/어드 코스",
+        "postUrl": "https://pf.kakao.com/_HlJFG/115401331",
+        "publishedAt": "2026-11-29T08:29:17+09:00",
+        "imageOrder": 2
+      }
+    },
+    {
+      "id": "asset-kakao-HlJFG-197956749",
+      "kind": "course_map",
+      "title": "26.11.29 LEEZ DOG SPORTS 가든파이브 노비스/어드 코스 · 3",
+      "eventIds": [
+        "event-kakao-HlJFG-115401331-a95ed3e42806"
+      ],
+      "mapCategories": [
+        "ranking"
+      ],
+      "courseMapCategoryIds": [
+        "benov_ranking"
+      ],
+      "categoryIds": [
+        "benov_ranking"
+      ],
+      "categoryScope": "asset",
+      "notice": null,
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/cCh8lU/dJMcabs2ePK/7q3LBIbeU1RPMBYyyR50T0/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/cCh8lU/dJMcabs2ePK/7q3LBIbeU1RPMBYyyR50T0/img_s.jpg",
+        "width": 1584,
+        "height": 1080,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_HlJFG",
+        "channelName": "리즈",
+        "postId": "115401331",
+        "mediaId": "197956749",
+        "postTitle": "26.11.29 LEEZ DOG SPORTS 가든파이브 노비스/어드 코스",
+        "postUrl": "https://pf.kakao.com/_HlJFG/115401331",
+        "publishedAt": "2026-11-29T08:29:17+09:00",
+        "imageOrder": 3
+      }
+    },
+    {
+      "id": "asset-kakao-HlJFG-197956750",
+      "kind": "course_map",
+      "title": "26.11.29 LEEZ DOG SPORTS 가든파이브 노비스/어드 코스 · 4",
+      "eventIds": [
+        "event-kakao-HlJFG-115401331-a95ed3e42806"
+      ],
+      "mapCategories": [
+        "ranking"
+      ],
+      "courseMapCategoryIds": [
+        "benov_ranking"
+      ],
+      "categoryIds": [
+        "benov_ranking"
+      ],
+      "categoryScope": "asset",
+      "notice": null,
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/QOvmY/dJMcadRQ0Y9/uktsT49Dmz4ks8xoSaTIEK/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/QOvmY/dJMcadRQ0Y9/uktsT49Dmz4ks8xoSaTIEK/img_s.jpg",
+        "width": 1584,
+        "height": 1080,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_HlJFG",
+        "channelName": "리즈",
+        "postId": "115401331",
+        "mediaId": "197956750",
+        "postTitle": "26.11.29 LEEZ DOG SPORTS 가든파이브 노비스/어드 코스",
+        "postUrl": "https://pf.kakao.com/_HlJFG/115401331",
+        "publishedAt": "2026-11-29T08:29:17+09:00",
+        "imageOrder": 4
+      }
+    },
+    {
+      "id": "asset-kakao-HlJFG-197959056",
+      "kind": "result",
+      "resultType": "image",
+      "title": "26.11.29 LEEZ 어질리티 국가대표 선발전 기록 · 1",
+      "eventIds": [
+        "event-kakao-HlJFG-115401794-f7e664c7a81f"
+      ],
+      "mapCategories": [],
+      "categoryIds": [
+        "benov_ranking"
+      ],
+      "categoryScope": "asset",
+      "notice": null,
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/Adyep/dJMcabfkE1N/USccKlRGL4gZnmm5ru9bmK/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/Adyep/dJMcabfkE1N/USccKlRGL4gZnmm5ru9bmK/img_s.jpg",
+        "width": 1044,
+        "height": 1684,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_HlJFG",
+        "channelName": "리즈",
+        "postId": "115401794",
+        "mediaId": "197959056",
+        "postTitle": "26.11.29 LEEZ 어질리티 국가대표 선발전 기록",
+        "postUrl": "https://pf.kakao.com/_HlJFG/115401794",
+        "publishedAt": "2026-11-29T10:26:41+09:00",
+        "imageOrder": 1
+      }
+    },
+    {
+      "id": "asset-kakao-HlJFG-197962333",
+      "kind": "result",
+      "resultType": "image",
+      "title": "26.11.29 LEEZ 어질리티 국가대표 선발전 기록 · 2",
+      "eventIds": [
+        "event-kakao-HlJFG-115401794-f7e664c7a81f"
+      ],
+      "mapCategories": [],
+      "categoryIds": [
+        "benov_ranking"
+      ],
+      "categoryScope": "asset",
+      "notice": null,
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/1IvaV/dJMcahz362P/Azxl96kqWhVhE9fGy38wI0/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/1IvaV/dJMcahz362P/Azxl96kqWhVhE9fGy38wI0/img_s.jpg",
+        "width": 1069,
+        "height": 1658,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_HlJFG",
+        "channelName": "리즈",
+        "postId": "115401794",
+        "mediaId": "197962333",
+        "postTitle": "26.11.29 LEEZ 어질리티 국가대표 선발전 기록",
+        "postUrl": "https://pf.kakao.com/_HlJFG/115401794",
+        "publishedAt": "2026-11-29T10:26:41+09:00",
+        "imageOrder": 2
+      }
+    },
+    {
+      "id": "asset-kakao-HlJFG-197965136",
+      "kind": "result",
+      "resultType": "image",
+      "title": "26.11.29 LEEZ 어질리티 국가대표 선발전 기록 · 3",
+      "eventIds": [
+        "event-kakao-HlJFG-115401794-f7e664c7a81f"
+      ],
+      "mapCategories": [],
+      "categoryIds": [
+        "benov_ranking"
+      ],
+      "categoryScope": "asset",
+      "notice": null,
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/RH6E8/dJMcahfSExK/eZ94y9mpViUt4WABeMq8Kk/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/RH6E8/dJMcahfSExK/eZ94y9mpViUt4WABeMq8Kk/img_s.jpg",
+        "width": 1012,
+        "height": 1630,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_HlJFG",
+        "channelName": "리즈",
+        "postId": "115401794",
+        "mediaId": "197965136",
+        "postTitle": "26.11.29 LEEZ 어질리티 국가대표 선발전 기록",
+        "postUrl": "https://pf.kakao.com/_HlJFG/115401794",
+        "publishedAt": "2026-11-29T10:26:41+09:00",
+        "imageOrder": 3
+      }
+    },
+    {
+      "id": "asset-kakao-HlJFG-197968289",
+      "kind": "result",
+      "resultType": "image",
+      "title": "26.11.29 LEEZ 어질리티 국가대표 선발전 기록 · 4",
+      "eventIds": [
+        "event-kakao-HlJFG-115401794-f7e664c7a81f"
+      ],
+      "mapCategories": [],
+      "categoryIds": [
+        "benov_ranking"
+      ],
+      "categoryScope": "asset",
+      "notice": null,
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/f6xOx/dJMcaceo6Tp/YMoBl8yrl0ESG0iNM9r6bK/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/f6xOx/dJMcaceo6Tp/YMoBl8yrl0ESG0iNM9r6bK/img_s.jpg",
+        "width": 1028,
+        "height": 1663,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_HlJFG",
+        "channelName": "리즈",
+        "postId": "115401794",
+        "mediaId": "197968289",
+        "postTitle": "26.11.29 LEEZ 어질리티 국가대표 선발전 기록",
+        "postUrl": "https://pf.kakao.com/_HlJFG/115401794",
+        "publishedAt": "2026-11-29T10:26:41+09:00",
+        "imageOrder": 4
+      }
+    },
+    {
       "id": "asset-kakao-HlJFG-197923189",
       "kind": "course_map",
-      "title": "26.11.28 가든파이브 코스 · 1",
+      "title": "26.11.28 LEEZ DOG SPORTS 가든파이브 점/어 코스 · 1",
       "eventIds": [
         "event-kakao-HlJFG-115394593-8da29fe9f2cb"
       ],
@@ -2439,7 +2741,7 @@
         "channelName": "리즈",
         "postId": "115394593",
         "mediaId": "197923189",
-        "postTitle": "26.11.28 가든파이브 코스",
+        "postTitle": "26.11.28 LEEZ DOG SPORTS 가든파이브 점/어 코스",
         "postUrl": "https://pf.kakao.com/_HlJFG/115394593",
         "publishedAt": "2026-11-28T08:24:30+09:00",
         "imageOrder": 1
@@ -2448,7 +2750,7 @@
     {
       "id": "asset-kakao-HlJFG-197923186",
       "kind": "course_map",
-      "title": "26.11.28 가든파이브 코스 · 2",
+      "title": "26.11.28 LEEZ DOG SPORTS 가든파이브 점/어 코스 · 2",
       "eventIds": [
         "event-kakao-HlJFG-115394593-8da29fe9f2cb"
       ],
@@ -2476,7 +2778,7 @@
         "channelName": "리즈",
         "postId": "115394593",
         "mediaId": "197923186",
-        "postTitle": "26.11.28 가든파이브 코스",
+        "postTitle": "26.11.28 LEEZ DOG SPORTS 가든파이브 점/어 코스",
         "postUrl": "https://pf.kakao.com/_HlJFG/115394593",
         "publishedAt": "2026-11-28T08:24:30+09:00",
         "imageOrder": 2
@@ -2485,7 +2787,7 @@
     {
       "id": "asset-kakao-HlJFG-197923187",
       "kind": "course_map",
-      "title": "26.11.28 가든파이브 코스 · 3",
+      "title": "26.11.28 LEEZ DOG SPORTS 가든파이브 점/어 코스 · 3",
       "eventIds": [
         "event-kakao-HlJFG-115394593-8da29fe9f2cb"
       ],
@@ -2513,7 +2815,7 @@
         "channelName": "리즈",
         "postId": "115394593",
         "mediaId": "197923187",
-        "postTitle": "26.11.28 가든파이브 코스",
+        "postTitle": "26.11.28 LEEZ DOG SPORTS 가든파이브 점/어 코스",
         "postUrl": "https://pf.kakao.com/_HlJFG/115394593",
         "publishedAt": "2026-11-28T08:24:30+09:00",
         "imageOrder": 3
@@ -2522,7 +2824,7 @@
     {
       "id": "asset-kakao-HlJFG-197923188",
       "kind": "course_map",
-      "title": "26.11.28 가든파이브 코스 · 4",
+      "title": "26.11.28 LEEZ DOG SPORTS 가든파이브 점/어 코스 · 4",
       "eventIds": [
         "event-kakao-HlJFG-115394593-8da29fe9f2cb"
       ],
@@ -2550,7 +2852,7 @@
         "channelName": "리즈",
         "postId": "115394593",
         "mediaId": "197923188",
-        "postTitle": "26.11.28 가든파이브 코스",
+        "postTitle": "26.11.28 LEEZ DOG SPORTS 가든파이브 점/어 코스",
         "postUrl": "https://pf.kakao.com/_HlJFG/115394593",
         "publishedAt": "2026-11-28T08:24:30+09:00",
         "imageOrder": 4
@@ -122667,13 +122969,170 @@
   ],
   "courseMapGroups": [
     {
+      "id": "event:event-kakao-HlJFG-115401331-a95ed3e42806",
+      "eventId": "event-kakao-HlJFG-115401331-a95ed3e42806",
+      "maps": [
+        {
+          "id": "asset-kakao-HlJFG-197956747",
+          "kind": "course_map",
+          "title": "26.11.29 LEEZ DOG SPORTS 가든파이브 노비스/어드 코스 · 1",
+          "eventIds": [
+            "event-kakao-HlJFG-115401331-a95ed3e42806"
+          ],
+          "mapCategories": [
+            "ranking"
+          ],
+          "courseMapCategoryIds": [
+            "benov_ranking"
+          ],
+          "categoryIds": [
+            "benov_ranking"
+          ],
+          "categoryScope": "asset",
+          "notice": null,
+          "image": {
+            "url": "https://k.kakaocdn.net/dn/vQBHL/dJMcafvrqcl/LRm63TV7SPlIwKckJ9xqH1/img_xl.jpg",
+            "thumbnailUrl": "https://k.kakaocdn.net/dn/vQBHL/dJMcafvrqcl/LRm63TV7SPlIwKckJ9xqH1/img_s.jpg",
+            "width": 1584,
+            "height": 1080,
+            "mimeType": "image/jpeg"
+          },
+          "source": {
+            "provider": "kakao",
+            "channelId": "_HlJFG",
+            "channelName": "리즈",
+            "postId": "115401331",
+            "mediaId": "197956747",
+            "postTitle": "26.11.29 LEEZ DOG SPORTS 가든파이브 노비스/어드 코스",
+            "postUrl": "https://pf.kakao.com/_HlJFG/115401331",
+            "publishedAt": "2026-11-29T08:29:17+09:00",
+            "imageOrder": 1
+          }
+        },
+        {
+          "id": "asset-kakao-HlJFG-197956748",
+          "kind": "course_map",
+          "title": "26.11.29 LEEZ DOG SPORTS 가든파이브 노비스/어드 코스 · 2",
+          "eventIds": [
+            "event-kakao-HlJFG-115401331-a95ed3e42806"
+          ],
+          "mapCategories": [
+            "ranking"
+          ],
+          "courseMapCategoryIds": [
+            "benov_ranking"
+          ],
+          "categoryIds": [
+            "benov_ranking"
+          ],
+          "categoryScope": "asset",
+          "notice": null,
+          "image": {
+            "url": "https://k.kakaocdn.net/dn/YRb3R/dJMcag13nCj/HantNz6s4SgpbChkhKXCu0/img_xl.jpg",
+            "thumbnailUrl": "https://k.kakaocdn.net/dn/YRb3R/dJMcag13nCj/HantNz6s4SgpbChkhKXCu0/img_s.jpg",
+            "width": 1584,
+            "height": 1080,
+            "mimeType": "image/jpeg"
+          },
+          "source": {
+            "provider": "kakao",
+            "channelId": "_HlJFG",
+            "channelName": "리즈",
+            "postId": "115401331",
+            "mediaId": "197956748",
+            "postTitle": "26.11.29 LEEZ DOG SPORTS 가든파이브 노비스/어드 코스",
+            "postUrl": "https://pf.kakao.com/_HlJFG/115401331",
+            "publishedAt": "2026-11-29T08:29:17+09:00",
+            "imageOrder": 2
+          }
+        },
+        {
+          "id": "asset-kakao-HlJFG-197956749",
+          "kind": "course_map",
+          "title": "26.11.29 LEEZ DOG SPORTS 가든파이브 노비스/어드 코스 · 3",
+          "eventIds": [
+            "event-kakao-HlJFG-115401331-a95ed3e42806"
+          ],
+          "mapCategories": [
+            "ranking"
+          ],
+          "courseMapCategoryIds": [
+            "benov_ranking"
+          ],
+          "categoryIds": [
+            "benov_ranking"
+          ],
+          "categoryScope": "asset",
+          "notice": null,
+          "image": {
+            "url": "https://k.kakaocdn.net/dn/cCh8lU/dJMcabs2ePK/7q3LBIbeU1RPMBYyyR50T0/img_xl.jpg",
+            "thumbnailUrl": "https://k.kakaocdn.net/dn/cCh8lU/dJMcabs2ePK/7q3LBIbeU1RPMBYyyR50T0/img_s.jpg",
+            "width": 1584,
+            "height": 1080,
+            "mimeType": "image/jpeg"
+          },
+          "source": {
+            "provider": "kakao",
+            "channelId": "_HlJFG",
+            "channelName": "리즈",
+            "postId": "115401331",
+            "mediaId": "197956749",
+            "postTitle": "26.11.29 LEEZ DOG SPORTS 가든파이브 노비스/어드 코스",
+            "postUrl": "https://pf.kakao.com/_HlJFG/115401331",
+            "publishedAt": "2026-11-29T08:29:17+09:00",
+            "imageOrder": 3
+          }
+        },
+        {
+          "id": "asset-kakao-HlJFG-197956750",
+          "kind": "course_map",
+          "title": "26.11.29 LEEZ DOG SPORTS 가든파이브 노비스/어드 코스 · 4",
+          "eventIds": [
+            "event-kakao-HlJFG-115401331-a95ed3e42806"
+          ],
+          "mapCategories": [
+            "ranking"
+          ],
+          "courseMapCategoryIds": [
+            "benov_ranking"
+          ],
+          "categoryIds": [
+            "benov_ranking"
+          ],
+          "categoryScope": "asset",
+          "notice": null,
+          "image": {
+            "url": "https://k.kakaocdn.net/dn/QOvmY/dJMcadRQ0Y9/uktsT49Dmz4ks8xoSaTIEK/img_xl.jpg",
+            "thumbnailUrl": "https://k.kakaocdn.net/dn/QOvmY/dJMcadRQ0Y9/uktsT49Dmz4ks8xoSaTIEK/img_s.jpg",
+            "width": 1584,
+            "height": 1080,
+            "mimeType": "image/jpeg"
+          },
+          "source": {
+            "provider": "kakao",
+            "channelId": "_HlJFG",
+            "channelName": "리즈",
+            "postId": "115401331",
+            "mediaId": "197956750",
+            "postTitle": "26.11.29 LEEZ DOG SPORTS 가든파이브 노비스/어드 코스",
+            "postUrl": "https://pf.kakao.com/_HlJFG/115401331",
+            "publishedAt": "2026-11-29T08:29:17+09:00",
+            "imageOrder": 4
+          }
+        }
+      ],
+      "categoryIds": [
+        "benov_ranking"
+      ]
+    },
+    {
       "id": "event:event-kakao-HlJFG-115394593-8da29fe9f2cb",
       "eventId": "event-kakao-HlJFG-115394593-8da29fe9f2cb",
       "maps": [
         {
           "id": "asset-kakao-HlJFG-197923189",
           "kind": "course_map",
-          "title": "26.11.28 가든파이브 코스 · 1",
+          "title": "26.11.28 LEEZ DOG SPORTS 가든파이브 점/어 코스 · 1",
           "eventIds": [
             "event-kakao-HlJFG-115394593-8da29fe9f2cb"
           ],
@@ -122701,7 +123160,7 @@
             "channelName": "리즈",
             "postId": "115394593",
             "mediaId": "197923189",
-            "postTitle": "26.11.28 가든파이브 코스",
+            "postTitle": "26.11.28 LEEZ DOG SPORTS 가든파이브 점/어 코스",
             "postUrl": "https://pf.kakao.com/_HlJFG/115394593",
             "publishedAt": "2026-11-28T08:24:30+09:00",
             "imageOrder": 1
@@ -122710,7 +123169,7 @@
         {
           "id": "asset-kakao-HlJFG-197923186",
           "kind": "course_map",
-          "title": "26.11.28 가든파이브 코스 · 2",
+          "title": "26.11.28 LEEZ DOG SPORTS 가든파이브 점/어 코스 · 2",
           "eventIds": [
             "event-kakao-HlJFG-115394593-8da29fe9f2cb"
           ],
@@ -122738,7 +123197,7 @@
             "channelName": "리즈",
             "postId": "115394593",
             "mediaId": "197923186",
-            "postTitle": "26.11.28 가든파이브 코스",
+            "postTitle": "26.11.28 LEEZ DOG SPORTS 가든파이브 점/어 코스",
             "postUrl": "https://pf.kakao.com/_HlJFG/115394593",
             "publishedAt": "2026-11-28T08:24:30+09:00",
             "imageOrder": 2
@@ -122747,7 +123206,7 @@
         {
           "id": "asset-kakao-HlJFG-197923187",
           "kind": "course_map",
-          "title": "26.11.28 가든파이브 코스 · 3",
+          "title": "26.11.28 LEEZ DOG SPORTS 가든파이브 점/어 코스 · 3",
           "eventIds": [
             "event-kakao-HlJFG-115394593-8da29fe9f2cb"
           ],
@@ -122775,7 +123234,7 @@
             "channelName": "리즈",
             "postId": "115394593",
             "mediaId": "197923187",
-            "postTitle": "26.11.28 가든파이브 코스",
+            "postTitle": "26.11.28 LEEZ DOG SPORTS 가든파이브 점/어 코스",
             "postUrl": "https://pf.kakao.com/_HlJFG/115394593",
             "publishedAt": "2026-11-28T08:24:30+09:00",
             "imageOrder": 3
@@ -122784,7 +123243,7 @@
         {
           "id": "asset-kakao-HlJFG-197923188",
           "kind": "course_map",
-          "title": "26.11.28 가든파이브 코스 · 4",
+          "title": "26.11.28 LEEZ DOG SPORTS 가든파이브 점/어 코스 · 4",
           "eventIds": [
             "event-kakao-HlJFG-115394593-8da29fe9f2cb"
           ],
@@ -122812,7 +123271,7 @@
             "channelName": "리즈",
             "postId": "115394593",
             "mediaId": "197923188",
-            "postTitle": "26.11.28 가든파이브 코스",
+            "postTitle": "26.11.28 LEEZ DOG SPORTS 가든파이브 점/어 코스",
             "postUrl": "https://pf.kakao.com/_HlJFG/115394593",
             "publishedAt": "2026-11-28T08:24:30+09:00",
             "imageOrder": 4
@@ -158389,6 +158848,44 @@
   ],
   "eventGroups": [
     {
+      "eventId": "event-kakao-HlJFG-115401331-a95ed3e42806",
+      "entryListIds": [],
+      "courseMapIds": [
+        "asset-kakao-HlJFG-197956747",
+        "asset-kakao-HlJFG-197956748",
+        "asset-kakao-HlJFG-197956749",
+        "asset-kakao-HlJFG-197956750"
+      ],
+      "resultIds": [],
+      "categoryIds": [
+        "benov_ranking"
+      ],
+      "entryListCategoryIds": [],
+      "courseMapCategoryIds": [
+        "benov_ranking"
+      ],
+      "resultCategoryIds": []
+    },
+    {
+      "eventId": "event-kakao-HlJFG-115401794-f7e664c7a81f",
+      "entryListIds": [],
+      "courseMapIds": [],
+      "resultIds": [
+        "asset-kakao-HlJFG-197959056",
+        "asset-kakao-HlJFG-197962333",
+        "asset-kakao-HlJFG-197965136",
+        "asset-kakao-HlJFG-197968289"
+      ],
+      "categoryIds": [
+        "benov_ranking"
+      ],
+      "entryListCategoryIds": [],
+      "courseMapCategoryIds": [],
+      "resultCategoryIds": [
+        "benov_ranking"
+      ]
+    },
+    {
       "eventId": "event-kakao-HlJFG-115394593-8da29fe9f2cb",
       "entryListIds": [],
       "courseMapIds": [
@@ -166029,6 +166526,34 @@
     }
   ],
   "competitionGroups": [
+    {
+      "id": "event:event-kakao-HlJFG-115401331-a95ed3e42806:category:benov_ranking",
+      "eventId": "event-kakao-HlJFG-115401331-a95ed3e42806",
+      "categoryId": "benov_ranking",
+      "entryListIds": [],
+      "courseMapIds": [
+        "asset-kakao-HlJFG-197956747",
+        "asset-kakao-HlJFG-197956748",
+        "asset-kakao-HlJFG-197956749",
+        "asset-kakao-HlJFG-197956750"
+      ],
+      "resultIds": [],
+      "recordSelections": []
+    },
+    {
+      "id": "event:event-kakao-HlJFG-115401794-f7e664c7a81f:category:benov_ranking",
+      "eventId": "event-kakao-HlJFG-115401794-f7e664c7a81f",
+      "categoryId": "benov_ranking",
+      "entryListIds": [],
+      "courseMapIds": [],
+      "resultIds": [
+        "asset-kakao-HlJFG-197959056",
+        "asset-kakao-HlJFG-197962333",
+        "asset-kakao-HlJFG-197965136",
+        "asset-kakao-HlJFG-197968289"
+      ],
+      "recordSelections": []
+    },
     {
       "id": "event:event-kakao-HlJFG-115394593-8da29fe9f2cb:category:jpag_ranking",
       "eventId": "event-kakao-HlJFG-115394593-8da29fe9f2cb",
@@ -173922,6 +174447,33 @@
     }
   ],
   "dateGroups": [
+    {
+      "id": "date:2026-11-29",
+      "date": "2026-11-29",
+      "label": "2026-11-29",
+      "eventIds": [
+        "event-kakao-HlJFG-115401331-a95ed3e42806",
+        "event-kakao-HlJFG-115401794-f7e664c7a81f"
+      ],
+      "competitionGroupIds": [
+        "event:event-kakao-HlJFG-115401331-a95ed3e42806:category:benov_ranking",
+        "event:event-kakao-HlJFG-115401794-f7e664c7a81f:category:benov_ranking"
+      ],
+      "entryListIds": [],
+      "courseMapIds": [
+        "asset-kakao-HlJFG-197956747",
+        "asset-kakao-HlJFG-197956748",
+        "asset-kakao-HlJFG-197956749",
+        "asset-kakao-HlJFG-197956750"
+      ],
+      "resultIds": [
+        "asset-kakao-HlJFG-197959056",
+        "asset-kakao-HlJFG-197962333",
+        "asset-kakao-HlJFG-197965136",
+        "asset-kakao-HlJFG-197968289"
+      ],
+      "unassignedAssetIds": []
+    },
     {
       "id": "date:2026-11-28",
       "date": "2026-11-28",
