@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "20261130.1",
-  "updatedAt": "2026-11-30T03:32:46+09:00",
+  "dataVersion": "20261201.1",
+  "updatedAt": "2026-12-01T02:52:29+09:00",
   "channels": [
     {
       "id": "_BfHUb",
@@ -2707,6 +2707,134 @@
         "postTitle": "26.11.29 LEEZ 어질리티 국가대표 선발전 기록",
         "postUrl": "https://pf.kakao.com/_HlJFG/115401794",
         "publishedAt": "2026-11-29T10:26:41+09:00",
+        "imageOrder": 4
+      }
+    },
+    {
+      "id": "asset-kakao-HlJFG-197956160",
+      "kind": "entry_list",
+      "title": "26.11.29 LEEZ DOG SPORTS 가든파이브 출진표 · 1",
+      "eventIds": [
+        "event-kakao-HlJFG-115401794-f7e664c7a81f"
+      ],
+      "mapCategories": [],
+      "categoryIds": [
+        "benov_ranking"
+      ],
+      "categoryScope": "asset",
+      "notice": null,
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/WGNSC/dJMcaddbIy1/BV1aQB6qmklE6p2J6qor7K/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/WGNSC/dJMcaddbIy1/BV1aQB6qmklE6p2J6qor7K/img_s.jpg",
+        "width": 972,
+        "height": 1648,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_HlJFG",
+        "channelName": "리즈",
+        "postId": "115401224",
+        "mediaId": "197956160",
+        "postTitle": "26.11.29 LEEZ DOG SPORTS 가든파이브 출진표",
+        "postUrl": "https://pf.kakao.com/_HlJFG/115401224",
+        "publishedAt": "2026-11-29T07:48:00+09:00",
+        "imageOrder": 1
+      }
+    },
+    {
+      "id": "asset-kakao-HlJFG-197956157",
+      "kind": "entry_list",
+      "title": "26.11.29 LEEZ DOG SPORTS 가든파이브 출진표 · 2",
+      "eventIds": [
+        "event-kakao-HlJFG-115401794-f7e664c7a81f"
+      ],
+      "mapCategories": [],
+      "categoryIds": [
+        "benov_ranking"
+      ],
+      "categoryScope": "asset",
+      "notice": null,
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/brBbby/dJMcacyI8h6/gvz0oUh9lvbWpMdzet7VWk/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/brBbby/dJMcacyI8h6/gvz0oUh9lvbWpMdzet7VWk/img_s.jpg",
+        "width": 967,
+        "height": 1647,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_HlJFG",
+        "channelName": "리즈",
+        "postId": "115401224",
+        "mediaId": "197956157",
+        "postTitle": "26.11.29 LEEZ DOG SPORTS 가든파이브 출진표",
+        "postUrl": "https://pf.kakao.com/_HlJFG/115401224",
+        "publishedAt": "2026-11-29T07:48:00+09:00",
+        "imageOrder": 2
+      }
+    },
+    {
+      "id": "asset-kakao-HlJFG-197956158",
+      "kind": "entry_list",
+      "title": "26.11.29 LEEZ DOG SPORTS 가든파이브 출진표 · 3",
+      "eventIds": [
+        "event-kakao-HlJFG-115401794-f7e664c7a81f"
+      ],
+      "mapCategories": [],
+      "categoryIds": [
+        "benov_ranking"
+      ],
+      "categoryScope": "asset",
+      "notice": null,
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/jE2E1/dJMcaiTlTZb/DKlsqdK6L74GJ1fBjCv6Y0/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/jE2E1/dJMcaiTlTZb/DKlsqdK6L74GJ1fBjCv6Y0/img_s.jpg",
+        "width": 980,
+        "height": 1607,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_HlJFG",
+        "channelName": "리즈",
+        "postId": "115401224",
+        "mediaId": "197956158",
+        "postTitle": "26.11.29 LEEZ DOG SPORTS 가든파이브 출진표",
+        "postUrl": "https://pf.kakao.com/_HlJFG/115401224",
+        "publishedAt": "2026-11-29T07:48:00+09:00",
+        "imageOrder": 3
+      }
+    },
+    {
+      "id": "asset-kakao-HlJFG-197956159",
+      "kind": "entry_list",
+      "title": "26.11.29 LEEZ DOG SPORTS 가든파이브 출진표 · 4",
+      "eventIds": [
+        "event-kakao-HlJFG-115401794-f7e664c7a81f"
+      ],
+      "mapCategories": [],
+      "categoryIds": [
+        "benov_ranking"
+      ],
+      "categoryScope": "asset",
+      "notice": null,
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/jux0B/dJMcabs2ena/oChUoZa2Ck7kXimsSPNQIk/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/jux0B/dJMcabs2ena/oChUoZa2Ck7kXimsSPNQIk/img_s.jpg",
+        "width": 990,
+        "height": 1634,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_HlJFG",
+        "channelName": "리즈",
+        "postId": "115401224",
+        "mediaId": "197956159",
+        "postTitle": "26.11.29 LEEZ DOG SPORTS 가든파이브 출진표",
+        "postUrl": "https://pf.kakao.com/_HlJFG/115401224",
+        "publishedAt": "2026-11-29T07:48:00+09:00",
         "imageOrder": 4
       }
     },
@@ -158868,7 +158996,12 @@
     },
     {
       "eventId": "event-kakao-HlJFG-115401794-f7e664c7a81f",
-      "entryListIds": [],
+      "entryListIds": [
+        "asset-kakao-HlJFG-197956157",
+        "asset-kakao-HlJFG-197956158",
+        "asset-kakao-HlJFG-197956159",
+        "asset-kakao-HlJFG-197956160"
+      ],
       "courseMapIds": [],
       "resultIds": [
         "asset-kakao-HlJFG-197959056",
@@ -158879,7 +159012,9 @@
       "categoryIds": [
         "benov_ranking"
       ],
-      "entryListCategoryIds": [],
+      "entryListCategoryIds": [
+        "benov_ranking"
+      ],
       "courseMapCategoryIds": [],
       "resultCategoryIds": [
         "benov_ranking"
@@ -166544,7 +166679,12 @@
       "id": "event:event-kakao-HlJFG-115401794-f7e664c7a81f:category:benov_ranking",
       "eventId": "event-kakao-HlJFG-115401794-f7e664c7a81f",
       "categoryId": "benov_ranking",
-      "entryListIds": [],
+      "entryListIds": [
+        "asset-kakao-HlJFG-197956160",
+        "asset-kakao-HlJFG-197956157",
+        "asset-kakao-HlJFG-197956158",
+        "asset-kakao-HlJFG-197956159"
+      ],
       "courseMapIds": [],
       "resultIds": [
         "asset-kakao-HlJFG-197959056",
@@ -174459,7 +174599,12 @@
         "event:event-kakao-HlJFG-115401331-a95ed3e42806:category:benov_ranking",
         "event:event-kakao-HlJFG-115401794-f7e664c7a81f:category:benov_ranking"
       ],
-      "entryListIds": [],
+      "entryListIds": [
+        "asset-kakao-HlJFG-197956160",
+        "asset-kakao-HlJFG-197956157",
+        "asset-kakao-HlJFG-197956158",
+        "asset-kakao-HlJFG-197956159"
+      ],
       "courseMapIds": [
         "asset-kakao-HlJFG-197956747",
         "asset-kakao-HlJFG-197956748",
