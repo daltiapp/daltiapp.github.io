@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "20261201.1",
-  "updatedAt": "2026-12-01T02:52:29+09:00",
+  "dataVersion": "20261208.1",
+  "updatedAt": "2026-12-08T03:18:00+09:00",
   "channels": [
     {
       "id": "_BfHUb",
@@ -71,6 +71,28 @@
     }
   ],
   "events": [
+    {
+      "id": "event-kakao-BfHUb-115511089-a13de971464e",
+      "name": "제 82회 KKF KAC 점어 승급전",
+      "startDate": "2026-12-13",
+      "endDate": "2026-12-13",
+      "competitionGroup": "OFFICIAL_PROMOTION",
+      "organizer": null,
+      "categoryIds": [
+        "jpag_promotion"
+      ]
+    },
+    {
+      "id": "event-kakao-BfHUb-115511043-8dec24e998df",
+      "name": "제 28회 KKF KAC 비노 승급전",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12",
+      "competitionGroup": "UNOFFICIAL_PROMOTION_EVENT",
+      "organizer": null,
+      "categoryIds": [
+        "benov_promotion"
+      ]
+    },
     {
       "id": "event-kakao-HlJFG-115401331-a95ed3e42806",
       "name": "2026.11.29 LEEZ DOG SPORTS 가든파이브 노비스·어드밴스드",
@@ -2430,6 +2452,326 @@
     }
   ],
   "assets": [
+    {
+      "id": "asset-kakao-BfHUb-198508081",
+      "kind": "entry_list",
+      "title": "12월 13일(일) 제 82회 KKF KAC 점어 승급전 출진표 · 1",
+      "eventIds": [
+        "event-kakao-BfHUb-115511089-a13de971464e"
+      ],
+      "mapCategories": [],
+      "categoryIds": [
+        "jpag_promotion"
+      ],
+      "categoryScope": "asset",
+      "notice": "수정사항은 카카오 채널 1대1 채팅주시면 종합 후 수정하겠습니다🫡",
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/vV7GY/dJMcadqXxfB/1kXVBSyjOzjX8uqPqLX1Ok/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/vV7GY/dJMcadqXxfB/1kXVBSyjOzjX8uqPqLX1Ok/img_s.jpg",
+        "width": 989,
+        "height": 1077,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_BfHUb",
+        "channelName": "코리아어질리티",
+        "postId": "115511089",
+        "mediaId": "198508081",
+        "postTitle": "12월 13일(일) 제 82회 KKF KAC 점어 승급전 출진표",
+        "postUrl": "https://pf.kakao.com/_BfHUb/115511089",
+        "publishedAt": "2026-12-07T18:42:29+09:00",
+        "imageOrder": 1
+      }
+    },
+    {
+      "id": "asset-kakao-BfHUb-198508082",
+      "kind": "entry_list",
+      "title": "12월 13일(일) 제 82회 KKF KAC 점어 승급전 출진표 · 2",
+      "eventIds": [
+        "event-kakao-BfHUb-115511089-a13de971464e"
+      ],
+      "mapCategories": [],
+      "categoryIds": [
+        "jpag_promotion"
+      ],
+      "categoryScope": "asset",
+      "notice": "수정사항은 카카오 채널 1대1 채팅주시면 종합 후 수정하겠습니다🫡",
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/hjRpH/dJMcab082KY/rXBnKrxjKTp4Z8tqYt3rYk/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/hjRpH/dJMcab082KY/rXBnKrxjKTp4Z8tqYt3rYk/img_s.jpg",
+        "width": 1005,
+        "height": 1144,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_BfHUb",
+        "channelName": "코리아어질리티",
+        "postId": "115511089",
+        "mediaId": "198508082",
+        "postTitle": "12월 13일(일) 제 82회 KKF KAC 점어 승급전 출진표",
+        "postUrl": "https://pf.kakao.com/_BfHUb/115511089",
+        "publishedAt": "2026-12-07T18:42:29+09:00",
+        "imageOrder": 2
+      }
+    },
+    {
+      "id": "asset-kakao-BfHUb-198508084",
+      "kind": "entry_list",
+      "title": "12월 13일(일) 제 82회 KKF KAC 점어 승급전 출진표 · 3",
+      "eventIds": [
+        "event-kakao-BfHUb-115511089-a13de971464e"
+      ],
+      "mapCategories": [],
+      "categoryIds": [
+        "jpag_promotion"
+      ],
+      "categoryScope": "asset",
+      "notice": "수정사항은 카카오 채널 1대1 채팅주시면 종합 후 수정하겠습니다🫡",
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/zYazk/dJMcab082K2/g8qWqwIrmUsGoSeHTD2n40/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/zYazk/dJMcab082K2/g8qWqwIrmUsGoSeHTD2n40/img_s.jpg",
+        "width": 1003,
+        "height": 921,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_BfHUb",
+        "channelName": "코리아어질리티",
+        "postId": "115511089",
+        "mediaId": "198508084",
+        "postTitle": "12월 13일(일) 제 82회 KKF KAC 점어 승급전 출진표",
+        "postUrl": "https://pf.kakao.com/_BfHUb/115511089",
+        "publishedAt": "2026-12-07T18:42:29+09:00",
+        "imageOrder": 3
+      }
+    },
+    {
+      "id": "asset-kakao-BfHUb-198508087",
+      "kind": "entry_list",
+      "title": "12월 13일(일) 제 82회 KKF KAC 점어 승급전 출진표 · 4",
+      "eventIds": [
+        "event-kakao-BfHUb-115511089-a13de971464e"
+      ],
+      "mapCategories": [],
+      "categoryIds": [
+        "jpag_promotion"
+      ],
+      "categoryScope": "asset",
+      "notice": "수정사항은 카카오 채널 1대1 채팅주시면 종합 후 수정하겠습니다🫡",
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/XlRS9/dJMcah07vxL/m0Qk57TE9HGnEUzK5ELRT0/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/XlRS9/dJMcah07vxL/m0Qk57TE9HGnEUzK5ELRT0/img_s.jpg",
+        "width": 1008,
+        "height": 1041,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_BfHUb",
+        "channelName": "코리아어질리티",
+        "postId": "115511089",
+        "mediaId": "198508087",
+        "postTitle": "12월 13일(일) 제 82회 KKF KAC 점어 승급전 출진표",
+        "postUrl": "https://pf.kakao.com/_BfHUb/115511089",
+        "publishedAt": "2026-12-07T18:42:29+09:00",
+        "imageOrder": 4
+      }
+    },
+    {
+      "id": "asset-kakao-BfHUb-198508096",
+      "kind": "entry_list",
+      "title": "12월 13일(일) 제 82회 KKF KAC 점어 승급전 출진표 · 5",
+      "eventIds": [
+        "event-kakao-BfHUb-115511089-a13de971464e"
+      ],
+      "mapCategories": [],
+      "categoryIds": [
+        "jpag_promotion"
+      ],
+      "categoryScope": "asset",
+      "notice": "수정사항은 카카오 채널 1대1 채팅주시면 종합 후 수정하겠습니다🫡",
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/b7E8LR/dJMcadxxoo2/t4cWKnxE2iztn0eN3KAtMk/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/b7E8LR/dJMcadxxoo2/t4cWKnxE2iztn0eN3KAtMk/img_s.jpg",
+        "width": 1011,
+        "height": 1085,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_BfHUb",
+        "channelName": "코리아어질리티",
+        "postId": "115511089",
+        "mediaId": "198508096",
+        "postTitle": "12월 13일(일) 제 82회 KKF KAC 점어 승급전 출진표",
+        "postUrl": "https://pf.kakao.com/_BfHUb/115511089",
+        "publishedAt": "2026-12-07T18:42:29+09:00",
+        "imageOrder": 5
+      }
+    },
+    {
+      "id": "asset-kakao-BfHUb-198508098",
+      "kind": "entry_list",
+      "title": "12월 13일(일) 제 82회 KKF KAC 점어 승급전 출진표 · 6",
+      "eventIds": [
+        "event-kakao-BfHUb-115511089-a13de971464e"
+      ],
+      "mapCategories": [],
+      "categoryIds": [
+        "jpag_promotion"
+      ],
+      "categoryScope": "asset",
+      "notice": "수정사항은 카카오 채널 1대1 채팅주시면 종합 후 수정하겠습니다🫡",
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/c55uC9/dJMcab082Lb/a3nvaiOw2Bfk3sUZPkDjq1/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/c55uC9/dJMcab082Lb/a3nvaiOw2Bfk3sUZPkDjq1/img_s.jpg",
+        "width": 1006,
+        "height": 1125,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_BfHUb",
+        "channelName": "코리아어질리티",
+        "postId": "115511089",
+        "mediaId": "198508098",
+        "postTitle": "12월 13일(일) 제 82회 KKF KAC 점어 승급전 출진표",
+        "postUrl": "https://pf.kakao.com/_BfHUb/115511089",
+        "publishedAt": "2026-12-07T18:42:29+09:00",
+        "imageOrder": 6
+      }
+    },
+    {
+      "id": "asset-kakao-BfHUb-198507840",
+      "kind": "entry_list",
+      "title": "12.12일(토) 제 28회 KAC 비노 승급전 출진표 · 1",
+      "eventIds": [
+        "event-kakao-BfHUb-115511043-8dec24e998df"
+      ],
+      "mapCategories": [],
+      "categoryIds": [
+        "benov_promotion"
+      ],
+      "categoryScope": "asset",
+      "notice": "수정사항은 카카오 채널 1대1 채팅주시면 종합 후 수정하겠습니다🫡",
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/caYmcu/dJMcacFLFoY/WObVzFtHR2KGmPAZqgJsck/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/caYmcu/dJMcacFLFoY/WObVzFtHR2KGmPAZqgJsck/img_s.jpg",
+        "width": 920,
+        "height": 1370,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_BfHUb",
+        "channelName": "코리아어질리티",
+        "postId": "115511043",
+        "mediaId": "198507840",
+        "postTitle": "12.12일(토) 제 28회 KAC 비노 승급전 출진표",
+        "postUrl": "https://pf.kakao.com/_BfHUb/115511043",
+        "publishedAt": "2026-12-07T18:38:45+09:00",
+        "imageOrder": 1
+      }
+    },
+    {
+      "id": "asset-kakao-BfHUb-198507841",
+      "kind": "entry_list",
+      "title": "12.12일(토) 제 28회 KAC 비노 승급전 출진표 · 2",
+      "eventIds": [
+        "event-kakao-BfHUb-115511043-8dec24e998df"
+      ],
+      "mapCategories": [],
+      "categoryIds": [
+        "benov_promotion"
+      ],
+      "categoryScope": "asset",
+      "notice": "수정사항은 카카오 채널 1대1 채팅주시면 종합 후 수정하겠습니다🫡",
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/dJcnzi/dJMcaceuNUW/HtaKE9kBAXWiY81KgGIZN1/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/dJcnzi/dJMcaceuNUW/HtaKE9kBAXWiY81KgGIZN1/img_s.jpg",
+        "width": 948,
+        "height": 1363,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_BfHUb",
+        "channelName": "코리아어질리티",
+        "postId": "115511043",
+        "mediaId": "198507841",
+        "postTitle": "12.12일(토) 제 28회 KAC 비노 승급전 출진표",
+        "postUrl": "https://pf.kakao.com/_BfHUb/115511043",
+        "publishedAt": "2026-12-07T18:38:45+09:00",
+        "imageOrder": 2
+      }
+    },
+    {
+      "id": "asset-kakao-BfHUb-198507842",
+      "kind": "entry_list",
+      "title": "12.12일(토) 제 28회 KAC 비노 승급전 출진표 · 3",
+      "eventIds": [
+        "event-kakao-BfHUb-115511043-8dec24e998df"
+      ],
+      "mapCategories": [],
+      "categoryIds": [
+        "benov_promotion"
+      ],
+      "categoryScope": "asset",
+      "notice": "수정사항은 카카오 채널 1대1 채팅주시면 종합 후 수정하겠습니다🫡",
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/bfcQRq/dJMcahGROYr/Y9wmSF7SmNlpMsz8uXW1fK/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/bfcQRq/dJMcahGROYr/Y9wmSF7SmNlpMsz8uXW1fK/img_s.jpg",
+        "width": 873,
+        "height": 841,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_BfHUb",
+        "channelName": "코리아어질리티",
+        "postId": "115511043",
+        "mediaId": "198507842",
+        "postTitle": "12.12일(토) 제 28회 KAC 비노 승급전 출진표",
+        "postUrl": "https://pf.kakao.com/_BfHUb/115511043",
+        "publishedAt": "2026-12-07T18:38:45+09:00",
+        "imageOrder": 3
+      }
+    },
+    {
+      "id": "asset-kakao-BfHUb-198507844",
+      "kind": "entry_list",
+      "title": "12.12일(토) 제 28회 KAC 비노 승급전 출진표 · 4",
+      "eventIds": [
+        "event-kakao-BfHUb-115511043-8dec24e998df"
+      ],
+      "mapCategories": [],
+      "categoryIds": [
+        "benov_promotion"
+      ],
+      "categoryScope": "asset",
+      "notice": "수정사항은 카카오 채널 1대1 채팅주시면 종합 후 수정하겠습니다🫡",
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/cqClNM/dJMcacFLFo1/6SGUQLSk8UKTatypicdSk0/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/cqClNM/dJMcacFLFo1/6SGUQLSk8UKTatypicdSk0/img_s.jpg",
+        "width": 875,
+        "height": 848,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_BfHUb",
+        "channelName": "코리아어질리티",
+        "postId": "115511043",
+        "mediaId": "198507844",
+        "postTitle": "12.12일(토) 제 28회 KAC 비노 승급전 출진표",
+        "postUrl": "https://pf.kakao.com/_BfHUb/115511043",
+        "publishedAt": "2026-12-07T18:38:45+09:00",
+        "imageOrder": 4
+      }
+    },
     {
       "id": "asset-kakao-HlJFG-197956747",
       "kind": "course_map",
@@ -158976,6 +159318,46 @@
   ],
   "eventGroups": [
     {
+      "eventId": "event-kakao-BfHUb-115511089-a13de971464e",
+      "entryListIds": [
+        "asset-kakao-BfHUb-198508081",
+        "asset-kakao-BfHUb-198508082",
+        "asset-kakao-BfHUb-198508084",
+        "asset-kakao-BfHUb-198508087",
+        "asset-kakao-BfHUb-198508096",
+        "asset-kakao-BfHUb-198508098"
+      ],
+      "courseMapIds": [],
+      "resultIds": [],
+      "categoryIds": [
+        "jpag_promotion"
+      ],
+      "entryListCategoryIds": [
+        "jpag_promotion"
+      ],
+      "courseMapCategoryIds": [],
+      "resultCategoryIds": []
+    },
+    {
+      "eventId": "event-kakao-BfHUb-115511043-8dec24e998df",
+      "entryListIds": [
+        "asset-kakao-BfHUb-198507840",
+        "asset-kakao-BfHUb-198507841",
+        "asset-kakao-BfHUb-198507842",
+        "asset-kakao-BfHUb-198507844"
+      ],
+      "courseMapIds": [],
+      "resultIds": [],
+      "categoryIds": [
+        "benov_promotion"
+      ],
+      "entryListCategoryIds": [
+        "benov_promotion"
+      ],
+      "courseMapCategoryIds": [],
+      "resultCategoryIds": []
+    },
+    {
       "eventId": "event-kakao-HlJFG-115401331-a95ed3e42806",
       "entryListIds": [],
       "courseMapIds": [
@@ -166661,6 +167043,36 @@
     }
   ],
   "competitionGroups": [
+    {
+      "id": "event:event-kakao-BfHUb-115511089-a13de971464e:category:jpag_promotion",
+      "eventId": "event-kakao-BfHUb-115511089-a13de971464e",
+      "categoryId": "jpag_promotion",
+      "entryListIds": [
+        "asset-kakao-BfHUb-198508081",
+        "asset-kakao-BfHUb-198508082",
+        "asset-kakao-BfHUb-198508084",
+        "asset-kakao-BfHUb-198508087",
+        "asset-kakao-BfHUb-198508096",
+        "asset-kakao-BfHUb-198508098"
+      ],
+      "courseMapIds": [],
+      "resultIds": [],
+      "recordSelections": []
+    },
+    {
+      "id": "event:event-kakao-BfHUb-115511043-8dec24e998df:category:benov_promotion",
+      "eventId": "event-kakao-BfHUb-115511043-8dec24e998df",
+      "categoryId": "benov_promotion",
+      "entryListIds": [
+        "asset-kakao-BfHUb-198507840",
+        "asset-kakao-BfHUb-198507841",
+        "asset-kakao-BfHUb-198507842",
+        "asset-kakao-BfHUb-198507844"
+      ],
+      "courseMapIds": [],
+      "resultIds": [],
+      "recordSelections": []
+    },
     {
       "id": "event:event-kakao-HlJFG-115401331-a95ed3e42806:category:benov_ranking",
       "eventId": "event-kakao-HlJFG-115401331-a95ed3e42806",
@@ -174587,6 +174999,48 @@
     }
   ],
   "dateGroups": [
+    {
+      "id": "date:2026-12-13",
+      "date": "2026-12-13",
+      "label": "2026-12-13",
+      "eventIds": [
+        "event-kakao-BfHUb-115511089-a13de971464e"
+      ],
+      "competitionGroupIds": [
+        "event:event-kakao-BfHUb-115511089-a13de971464e:category:jpag_promotion"
+      ],
+      "entryListIds": [
+        "asset-kakao-BfHUb-198508081",
+        "asset-kakao-BfHUb-198508082",
+        "asset-kakao-BfHUb-198508084",
+        "asset-kakao-BfHUb-198508087",
+        "asset-kakao-BfHUb-198508096",
+        "asset-kakao-BfHUb-198508098"
+      ],
+      "courseMapIds": [],
+      "resultIds": [],
+      "unassignedAssetIds": []
+    },
+    {
+      "id": "date:2026-12-12",
+      "date": "2026-12-12",
+      "label": "2026-12-12",
+      "eventIds": [
+        "event-kakao-BfHUb-115511043-8dec24e998df"
+      ],
+      "competitionGroupIds": [
+        "event:event-kakao-BfHUb-115511043-8dec24e998df:category:benov_promotion"
+      ],
+      "entryListIds": [
+        "asset-kakao-BfHUb-198507840",
+        "asset-kakao-BfHUb-198507841",
+        "asset-kakao-BfHUb-198507842",
+        "asset-kakao-BfHUb-198507844"
+      ],
+      "courseMapIds": [],
+      "resultIds": [],
+      "unassignedAssetIds": []
+    },
     {
       "id": "date:2026-11-29",
       "date": "2026-11-29",
