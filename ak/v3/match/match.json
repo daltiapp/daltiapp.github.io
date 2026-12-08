@@ -2176,6 +2176,31 @@
       "applicationEndAt": "2026-12-05T23:59:59",
       "applicationStartAt": "2026-11-28T00:00:00",
       "club": "한국애견연맹",
+      "detailNotice": "KKF 어질리티위원회가 개최하는 제1회 MERRY TROPHY 48의 12월 13일 어질리티 OPEN 부문입니다. 장소는 소노펫 어질리티 센터(구 골프연습장, 강원특별자치도 홍천군 서면 한치골길 262)입니다.\n14:30–15:00 개회식, 15:00–16:00 어질리티 OPEN 경기, 16:00–17:00 KAM 시상식. 현장 상황에 따라 시간이 달라질 수 있으므로 경기 시작 1시간 전까지 출진 준비를 마쳐 주세요.\n한국애견연맹 정회원이 참가할 수 있으며 참가비는 종목당 2만 원입니다. 일요일 어질리티 OPEN에는 별도의 출진 제한이 없으며 장애물 구성은 심사위원 재량입니다.\n허들 높이는 타이니 15–20cm, 스몰 25–30cm, 미듐 35–40cm, 라지 45–50cm입니다. 선회지수는 같은 체급 순으로 4.3·4.8·4.8·5.3m/s이며 FCI 어질리티 규정을 적용합니다.\n체급별 1–3위에게 KKF 공식 레인보우 트로피(RED EDITION)를 수여합니다. 접수는 11월 28일~12월 5일 KKF 어질리티위원회 신청 링크 또는 QR로 진행되며, 취소·변경은 12월 6일까지 가능합니다.",
+      "detailStatus": "detail_ready",
+      "endAt": "2026-12-13T16:00:00",
+      "eventType": "랭킹전",
+      "judge": [
+        "하승호"
+      ],
+      "location": "소노골프장",
+      "matchTypes": [
+        "어질리티 OPEN"
+      ],
+      "name": "제1회 2026 MERRY TROPHY 48 어질리티 OPEN 랭킹전",
+      "startAt": "2026-12-13T14:30:00",
+      "url": "https://www.instagram.com/kkf.agility.official/p/DgPvz5ukx0Zxm0kLzcm4nRxy7DwOte4VaQ6lj80/",
+      "detailImages": [
+        "https://drive.google.com/uc?export=view&id=1Jziur9oDgPcXJDcYx1tpk4dNwmYlCoo8",
+        "https://drive.google.com/uc?export=view&id=1WjAzk_em6Md-Kwp7xa5hs76OLhes9rc7",
+        "https://drive.google.com/uc?export=view&id=1W2qgbpYCADatwiYvQ8OGAaFL3gJnKew1",
+        "https://drive.google.com/uc?export=view&id=1zYtwyiSPYPuD3gU_Lj_i7UBkCIJ5Z3UQ"
+      ]
+    },
+    {
+      "applicationEndAt": "2026-12-05T23:59:59",
+      "applicationStartAt": "2026-11-28T00:00:00",
+      "club": "한국애견연맹",
       "detailNotice": "제1회 MERRY TROPHY 48의 12월 12일 어드밴스드 OPEN 부문입니다. 12:00–12:30 개회식 후 12:30–16:00에 노비스·어드밴스드·점핑 OPEN이 진행됩니다. 어드밴스드 OPEN의 개별 시작 시각은 공지되지 않았습니다.\n한국애견연맹 정회원이 참가할 수 있으며 참가비는 종목당 2만 원입니다. 토요일 3개 종목 중 최대 2개에 출진할 수 있습니다. 어드밴스드 OPEN 장애물은 허들과 터널입니다.\n체고와 허들 높이: 타이니 28cm 미만 / 15–20cm, 스몰 28cm 이상 35cm 미만 / 25–30cm, 미듐 35cm 이상 43cm 미만 / 35–40cm, 라지 43cm 이상 / 45–50cm.\n선회지수(타이니·스몰·미듐·라지 순)는 4.3·4.8·4.8·5.3m/s입니다. 체급별 1–3위에게 KKF 공식 레인보우 트로피(RED EDITION)를 수여합니다.\n승급전과 별도로 KKF 어질리티위원회 신청 링크로 신청하며, 취소 및 변경은 12월 6일까지 가능합니다. 장소는 소노펫 어질리티 센터(소노 비발디파크 실외골프장)입니다.",
       "detailStatus": "detail_ready",
       "endAt": "2026-12-12T16:00:00",
