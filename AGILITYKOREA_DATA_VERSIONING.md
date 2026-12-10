@@ -61,6 +61,12 @@ endAt, eventType, judge, location, matchTypes, name, startAt, url
 - 원문에 레벨이 없는 점핑·어질리티 대회는 `점핑`, `어질리티`를 사용한다. 원문에 별도 종목명이 명확히 적힌 경우에만 그 명칭을 그대로 보존한다.
 - 이 규칙은 기존 일정의 표기와 다음 Instagram·공식 게시판 수집 결과를 v2·v3에 반영할 때 모두 적용한다.
 
+## 해외 대회 규칙
+
+- 해외 대회는 manifest의 `files.globalMatch`가 가리키는 JSON의 `globalmatch` 배열에 등록한다.
+- 날짜는 현지 기준 `YYYY-MM-DD`이며, 기존 2026년 항목과 동일하게 `url`은 공식 안내 주소다.
+- 선택 필드 `detailNotice`에 앱 상세에서 표시하는 텍스트를 넣고 문단은 빈 줄로 구분한다. 이 필드를 지원하지 않는 앱은 기존의 공식 안내 링크를 사용한다.
+
 ## 자료실 규칙
 
 - 자료실은 manifest의 `files.library`로 제공하며 앱은 `basePath + files.library`로 로드한다. 최초 경로는 `library/library.json`이다.
