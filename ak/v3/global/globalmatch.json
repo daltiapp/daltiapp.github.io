@@ -69,6 +69,126 @@
       "location": "Kongsvingerhallen",
       "country": "Norway",
       "url": "https://norwegian-open.com"
+    },
+    {
+      "id": "westminster-masters-agility-2027",
+      "name": "Westminster Masters Agility Championship",
+      "federation": "Westminster Kennel Club",
+      "startDate": "2027-01-30",
+      "endDate": "2027-01-30",
+      "location": "Javits Center, New York",
+      "country": "United States",
+      "url": "https://www.westminsterkennelclub.org/tickets/purchase/"
+    },
+    {
+      "id": "polish-open-2027",
+      "name": "Polish Open",
+      "federation": "Polish Open",
+      "startDate": "2027-02-12",
+      "endDate": "2027-02-14",
+      "location": "ul. Hangarowa, Legnica",
+      "country": "Poland",
+      "url": "https://polishopen.dog/"
+    },
+    {
+      "id": "japan-agility-open-2027",
+      "name": "Agility Japan Open",
+      "federation": "Japan Kennel Club",
+      "startDate": "2027-02-23",
+      "endDate": "2027-02-23",
+      "location": "Kaizuka Drone and Cricket Field, Osaka",
+      "country": "Japan",
+      "url": "https://www.jkc.or.jp/events/agility/news_agility20261113/"
+    },
+    {
+      "id": "crufts-2027",
+      "name": "Crufts 2027",
+      "federation": "Royal Kennel Club",
+      "startDate": "2027-03-04",
+      "endDate": "2027-03-07",
+      "location": "NEC Birmingham",
+      "country": "United Kingdom",
+      "url": "https://www.royalkennelclub.com/about-us/resources/media-centre/2026/october/crufts-2027-main-events-announced-as-entries-set-to-open-in-november/"
+    },
+    {
+      "id": "americas-caribbean-agility-2027",
+      "name": "Americas & Caribbean Agility Championship",
+      "federation": "FCI Americas & Caribbean",
+      "startDate": "2027-04-08",
+      "endDate": "2027-04-11",
+      "location": "세부 개최지 미확인",
+      "country": "Colombia",
+      "url": "https://ayc2027.com/home-en/"
+    },
+    {
+      "id": "wac-ifcs-2027",
+      "name": "World Agility Championship",
+      "federation": "IFCS",
+      "startDate": "2027-04-27",
+      "endDate": "2027-05-02",
+      "location": "Centro Ippico Le Ginestre, Magnago",
+      "country": "Italy",
+      "url": "https://www.ifcsdogsports.org/wac"
+    },
+    {
+      "id": "wao-2027",
+      "name": "World Agility Open",
+      "federation": "WAO",
+      "startDate": "2027-05-12",
+      "endDate": "2027-05-16",
+      "location": "National Hippic Centre (KNHS), Ermelo",
+      "country": "Netherlands",
+      "url": "https://worldagilityopen.com/event-information/"
+    },
+    {
+      "id": "moravia-open-2027",
+      "name": "Moravia Open",
+      "federation": "Moravia Open",
+      "startDate": "2027-07-02",
+      "endDate": "2027-07-04",
+      "location": "Rožnov pod Radhoštěm",
+      "country": "Czech Republic",
+      "url": "https://www.moraviaopen.cz/en/"
+    },
+    {
+      "id": "eo-2027",
+      "name": "European Open",
+      "federation": "FCI",
+      "startDate": "2027-07-14",
+      "endDate": "2027-07-18",
+      "location": "National Equestrian Centre, Ermelo",
+      "country": "Netherlands",
+      "url": "https://agility.oekv.at/de/termine/"
+    },
+    {
+      "id": "jao-2027",
+      "name": "Junior & Senior Agility Open",
+      "federation": "FCI",
+      "startDate": "2027-07-23",
+      "endDate": "2027-07-25",
+      "location": "Neustädter Gestüte, Neustadt (Dosse)",
+      "country": "Germany",
+      "url": "https://www.dvg-hundesport.de/home/service/top-termine.b.de.html"
+    },
+    {
+      "id": "iaf-2027",
+      "name": "International Agility Festival",
+      "federation": "Royal Kennel Club",
+      "startDate": "2027-08-12",
+      "endDate": "2027-08-15",
+      "location": "Rutland Showground",
+      "country": "United Kingdom",
+      "url": "https://www.royalkennelclub.com/iaf"
+    },
+    {
+      "id": "awc-fci-2027",
+      "name": "Agility World Championship",
+      "federation": "FCI",
+      "startDate": "2027-10-05",
+      "endDate": "2027-10-10",
+      "location": "Palazzo del Turismo, Lido di Jesolo",
+      "country": "Italy",
+      "url": "https://awc2027.it/"
     }
   ]
 }
