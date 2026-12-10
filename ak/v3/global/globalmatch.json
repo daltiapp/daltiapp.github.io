@@ -78,7 +78,7 @@
       "endDate": "2027-01-30",
       "location": "Javits Center, New York",
       "country": "United States",
-      "url": "https://www.westminsterkennelclub.org/tickets/purchase/"
+      "url": "https://daltiapp.github.io/overseas-agility/2027.html#westminster-masters-agility-2027"
     },
     {
       "id": "polish-open-2027",
@@ -88,7 +88,7 @@
       "endDate": "2027-02-14",
       "location": "ul. Hangarowa, Legnica",
       "country": "Poland",
-      "url": "https://polishopen.dog/"
+      "url": "https://daltiapp.github.io/overseas-agility/2027.html#polish-open-2027"
     },
     {
       "id": "japan-agility-open-2027",
@@ -98,7 +98,7 @@
       "endDate": "2027-02-23",
       "location": "Kaizuka Drone and Cricket Field, Osaka",
       "country": "Japan",
-      "url": "https://www.jkc.or.jp/events/agility/news_agility20261113/"
+      "url": "https://daltiapp.github.io/overseas-agility/2027.html#japan-agility-open-2027"
     },
     {
       "id": "crufts-2027",
@@ -108,7 +108,7 @@
       "endDate": "2027-03-07",
       "location": "NEC Birmingham",
       "country": "United Kingdom",
-      "url": "https://www.royalkennelclub.com/about-us/resources/media-centre/2026/october/crufts-2027-main-events-announced-as-entries-set-to-open-in-november/"
+      "url": "https://daltiapp.github.io/overseas-agility/2027.html#crufts-2027"
     },
     {
       "id": "americas-caribbean-agility-2027",
@@ -118,7 +118,7 @@
       "endDate": "2027-04-11",
       "location": "세부 개최지 미확인",
       "country": "Colombia",
-      "url": "https://ayc2027.com/home-en/"
+      "url": "https://daltiapp.github.io/overseas-agility/2027.html#americas-caribbean-agility-2027"
     },
     {
       "id": "wac-ifcs-2027",
@@ -128,7 +128,7 @@
       "endDate": "2027-05-02",
       "location": "Centro Ippico Le Ginestre, Magnago",
       "country": "Italy",
-      "url": "https://www.ifcsdogsports.org/wac"
+      "url": "https://daltiapp.github.io/overseas-agility/2027.html#wac-ifcs-2027"
     },
     {
       "id": "wao-2027",
@@ -138,7 +138,7 @@
       "endDate": "2027-05-16",
       "location": "National Hippic Centre (KNHS), Ermelo",
       "country": "Netherlands",
-      "url": "https://worldagilityopen.com/event-information/"
+      "url": "https://daltiapp.github.io/overseas-agility/2027.html#wao-2027"
     },
     {
       "id": "moravia-open-2027",
@@ -148,17 +148,17 @@
       "endDate": "2027-07-04",
       "location": "Rožnov pod Radhoštěm",
       "country": "Czech Republic",
-      "url": "https://www.moraviaopen.cz/en/"
+      "url": "https://daltiapp.github.io/overseas-agility/2027.html#moravia-open-2027"
     },
     {
       "id": "eo-2027",
       "name": "European Open",
       "federation": "FCI",
-      "startDate": "2027-07-14",
+      "startDate": "2027-07-15",
       "endDate": "2027-07-18",
       "location": "National Equestrian Centre, Ermelo",
       "country": "Netherlands",
-      "url": "https://agility.oekv.at/de/termine/"
+      "url": "https://daltiapp.github.io/overseas-agility/2027.html#eo-2027"
     },
     {
       "id": "jao-2027",
@@ -168,7 +168,7 @@
       "endDate": "2027-07-25",
       "location": "Neustädter Gestüte, Neustadt (Dosse)",
       "country": "Germany",
-      "url": "https://www.dvg-hundesport.de/home/service/top-termine.b.de.html"
+      "url": "https://daltiapp.github.io/overseas-agility/2027.html#jao-2027"
     },
     {
       "id": "iaf-2027",
@@ -178,7 +178,7 @@
       "endDate": "2027-08-15",
       "location": "Rutland Showground",
       "country": "United Kingdom",
-      "url": "https://www.royalkennelclub.com/iaf"
+      "url": "https://daltiapp.github.io/overseas-agility/2027.html#iaf-2027"
     },
     {
       "id": "awc-fci-2027",
@@ -188,7 +188,7 @@
       "endDate": "2027-10-10",
       "location": "Palazzo del Turismo, Lido di Jesolo",
       "country": "Italy",
-      "url": "https://awc2027.it/"
+      "url": "https://daltiapp.github.io/overseas-agility/2027.html#awc-fci-2027"
     }
   ]
 }
