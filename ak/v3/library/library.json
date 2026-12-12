@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "20261208.1",
-  "updatedAt": "2026-12-08T03:18:00+09:00",
+  "dataVersion": "20261213.1",
+  "updatedAt": "2026-12-13T03:09:36+09:00",
   "channels": [
     {
       "id": "_BfHUb",
@@ -83,6 +83,17 @@
       ]
     },
     {
+      "id": "event-kakao-GptxdX-115520678-9c5dd3f6921d",
+      "name": "제1회 KKF MERRY TROPHY 48 OPEN 랭킹전 - 어질리티",
+      "startDate": "2026-12-13",
+      "endDate": "2026-12-13",
+      "competitionGroup": "RANKING_EVENT",
+      "organizer": null,
+      "categoryIds": [
+        "jpag_ranking"
+      ]
+    },
+    {
       "id": "event-kakao-BfHUb-115511043-8dec24e998df",
       "name": "제 28회 KKF KAC 비노 승급전",
       "startDate": "2026-12-12",
@@ -91,6 +102,39 @@
       "organizer": null,
       "categoryIds": [
         "benov_promotion"
+      ]
+    },
+    {
+      "id": "event-kakao-GptxdX-115573795-27f541d50ef5",
+      "name": "제1회 KKF MERRY /TROPHY 48 OPEN 랭킹전 - 점핑",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12",
+      "competitionGroup": "RANKING_EVENT",
+      "organizer": null,
+      "categoryIds": [
+        "jpag_ranking"
+      ]
+    },
+    {
+      "id": "event-kakao-GptxdX-115573795-512e477411ef",
+      "name": "제1회 KKF MERRY /TROPHY 48 OPEN 랭킹전 - 어드밴스드",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12",
+      "competitionGroup": "RANKING_EVENT",
+      "organizer": null,
+      "categoryIds": [
+        "benov_ranking"
+      ]
+    },
+    {
+      "id": "event-kakao-GptxdX-115573795-c13973fe33b0",
+      "name": "제1회 KKF MERRY /TROPHY 48 OPEN 랭킹전 - 노비스",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12",
+      "competitionGroup": "RANKING_EVENT",
+      "organizer": null,
+      "categoryIds": [
+        "benov_ranking"
       ]
     },
     {
@@ -2645,6 +2689,318 @@
       }
     },
     {
+      "id": "asset-kakao-GptxdX-198559567",
+      "kind": "entry_list",
+      "title": "12월  12일 - 13일 MERRY TROPHY48 OPEN 출진표 · 4",
+      "eventIds": [
+        "event-kakao-GptxdX-115520678-9c5dd3f6921d"
+      ],
+      "mapCategories": [],
+      "categoryIds": [
+        "jpag_ranking"
+      ],
+      "categoryScope": "asset",
+      "notice": "수정사항은 카카오 채널 1대1 채팅주시면 종합 후 수정하겠습니다🫡",
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/PWtty/dJMcah077wX/bBjaLIBtL8f13Ydl3PZxZK/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/PWtty/dJMcah077wX/bBjaLIBtL8f13Ydl3PZxZK/img_s.jpg",
+        "width": 1015,
+        "height": 1308,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_GptxdX",
+        "channelName": "KKF어질리티위원회",
+        "postId": "115520678",
+        "mediaId": "198559567",
+        "postTitle": "12월  12일 - 13일 MERRY TROPHY48 OPEN 출진표",
+        "postUrl": "https://pf.kakao.com/_GptxdX/115520678",
+        "publishedAt": "2026-12-08T14:33:59+09:00",
+        "imageOrder": 4
+      }
+    },
+    {
+      "id": "asset-kakao-BfHUb-198826253",
+      "kind": "result",
+      "resultType": "image",
+      "title": "12.12일(토) 제 28회 KAC 비노 승급전 기록 · 1",
+      "eventIds": [
+        "event-kakao-BfHUb-115511043-8dec24e998df"
+      ],
+      "mapCategories": [],
+      "categoryIds": [
+        "benov_promotion"
+      ],
+      "categoryScope": "asset",
+      "notice": null,
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/67Hoc/dJMcafvBsqN/PRUHErX7ZalymC8KJOxC1K/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/67Hoc/dJMcafvBsqN/PRUHErX7ZalymC8KJOxC1K/img_s.jpg",
+        "width": 1146,
+        "height": 1530,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_BfHUb",
+        "channelName": "코리아어질리티",
+        "postId": "115571869",
+        "mediaId": "198826253",
+        "postTitle": "12.12일(토) 제 28회 KAC 비노 승급전 기록",
+        "postUrl": "https://pf.kakao.com/_BfHUb/115571869",
+        "publishedAt": "2026-12-12T10:00:09+09:00",
+        "imageOrder": 1
+      }
+    },
+    {
+      "id": "asset-kakao-BfHUb-198829245",
+      "kind": "result",
+      "resultType": "image",
+      "title": "12.12일(토) 제 28회 KAC 비노 승급전 기록 · 2",
+      "eventIds": [
+        "event-kakao-BfHUb-115511043-8dec24e998df"
+      ],
+      "mapCategories": [],
+      "categoryIds": [
+        "benov_promotion"
+      ],
+      "categoryScope": "asset",
+      "notice": null,
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/emJARD/dJMcafP6F5V/ZS1usw29HhL407okptZNW0/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/emJARD/dJMcafP6F5V/ZS1usw29HhL407okptZNW0/img_s.jpg",
+        "width": 1143,
+        "height": 1525,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_BfHUb",
+        "channelName": "코리아어질리티",
+        "postId": "115571869",
+        "mediaId": "198829245",
+        "postTitle": "12.12일(토) 제 28회 KAC 비노 승급전 기록",
+        "postUrl": "https://pf.kakao.com/_BfHUb/115571869",
+        "publishedAt": "2026-12-12T10:00:09+09:00",
+        "imageOrder": 2
+      }
+    },
+    {
+      "id": "asset-kakao-BfHUb-198831846",
+      "kind": "result",
+      "resultType": "image",
+      "title": "12.12일(토) 제 28회 KAC 비노 승급전 기록 · 3",
+      "eventIds": [
+        "event-kakao-BfHUb-115511043-8dec24e998df"
+      ],
+      "mapCategories": [],
+      "categoryIds": [
+        "benov_promotion"
+      ],
+      "categoryScope": "asset",
+      "notice": null,
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/cbMOyw/dJMcaiTvFZa/ZD4O3yacmkf2ukkory4kx1/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/cbMOyw/dJMcaiTvFZa/ZD4O3yacmkf2ukkory4kx1/img_s.jpg",
+        "width": 1145,
+        "height": 910,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_BfHUb",
+        "channelName": "코리아어질리티",
+        "postId": "115571869",
+        "mediaId": "198831846",
+        "postTitle": "12.12일(토) 제 28회 KAC 비노 승급전 기록",
+        "postUrl": "https://pf.kakao.com/_BfHUb/115571869",
+        "publishedAt": "2026-12-12T10:00:09+09:00",
+        "imageOrder": 3
+      }
+    },
+    {
+      "id": "asset-kakao-BfHUb-198834135",
+      "kind": "result",
+      "resultType": "image",
+      "title": "12.12일(토) 제 28회 KAC 비노 승급전 기록 · 4",
+      "eventIds": [
+        "event-kakao-BfHUb-115511043-8dec24e998df"
+      ],
+      "mapCategories": [],
+      "categoryIds": [
+        "benov_promotion"
+      ],
+      "categoryScope": "asset",
+      "notice": null,
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/V9Y0g/dJMcaf3l1Si/OSZMYM0dVIvDPYR5m29KQ1/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/V9Y0g/dJMcaf3l1Si/OSZMYM0dVIvDPYR5m29KQ1/img_s.jpg",
+        "width": 1143,
+        "height": 908,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_BfHUb",
+        "channelName": "코리아어질리티",
+        "postId": "115571869",
+        "mediaId": "198834135",
+        "postTitle": "12.12일(토) 제 28회 KAC 비노 승급전 기록",
+        "postUrl": "https://pf.kakao.com/_BfHUb/115571869",
+        "publishedAt": "2026-12-12T10:00:09+09:00",
+        "imageOrder": 4
+      }
+    },
+    {
+      "id": "asset-kakao-BfHUb-198823345",
+      "kind": "course_map",
+      "title": "12.12일(토) 제 28회 KAC 비노 승급전 코스 · 1",
+      "eventIds": [
+        "event-kakao-BfHUb-115511043-8dec24e998df"
+      ],
+      "mapCategories": [
+        "promotion"
+      ],
+      "courseMapCategoryIds": [
+        "benov_promotion"
+      ],
+      "categoryIds": [
+        "benov_promotion"
+      ],
+      "categoryScope": "asset",
+      "notice": null,
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/cSxwpd/dJMcab1cAjX/qg5hjBx0bHDB8AkkStzko0/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/cSxwpd/dJMcab1cAjX/qg5hjBx0bHDB8AkkStzko0/img_s.jpg",
+        "width": 1652,
+        "height": 1080,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_BfHUb",
+        "channelName": "코리아어질리티",
+        "postId": "115571307",
+        "mediaId": "198823345",
+        "postTitle": "12.12일(토) 제 28회 KAC 비노 승급전 코스",
+        "postUrl": "https://pf.kakao.com/_BfHUb/115571307",
+        "publishedAt": "2026-12-12T08:18:04+09:00",
+        "imageOrder": 1
+      }
+    },
+    {
+      "id": "asset-kakao-BfHUb-198823346",
+      "kind": "course_map",
+      "title": "12.12일(토) 제 28회 KAC 비노 승급전 코스 · 2",
+      "eventIds": [
+        "event-kakao-BfHUb-115511043-8dec24e998df"
+      ],
+      "mapCategories": [
+        "promotion"
+      ],
+      "courseMapCategoryIds": [
+        "benov_promotion"
+      ],
+      "categoryIds": [
+        "benov_promotion"
+      ],
+      "categoryScope": "asset",
+      "notice": null,
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/bmzaDM/dJMb993fZ7y/mIkbziZklvaeo8NCPnMeL0/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/bmzaDM/dJMb993fZ7y/mIkbziZklvaeo8NCPnMeL0/img_s.jpg",
+        "width": 1652,
+        "height": 1080,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_BfHUb",
+        "channelName": "코리아어질리티",
+        "postId": "115571307",
+        "mediaId": "198823346",
+        "postTitle": "12.12일(토) 제 28회 KAC 비노 승급전 코스",
+        "postUrl": "https://pf.kakao.com/_BfHUb/115571307",
+        "publishedAt": "2026-12-12T08:18:04+09:00",
+        "imageOrder": 2
+      }
+    },
+    {
+      "id": "asset-kakao-BfHUb-198823351",
+      "kind": "course_map",
+      "title": "12.12일(토) 제 28회 KAC 비노 승급전 코스 · 3",
+      "eventIds": [
+        "event-kakao-BfHUb-115511043-8dec24e998df"
+      ],
+      "mapCategories": [
+        "promotion"
+      ],
+      "courseMapCategoryIds": [
+        "benov_promotion"
+      ],
+      "categoryIds": [
+        "benov_promotion"
+      ],
+      "categoryScope": "asset",
+      "notice": null,
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/PSLJw/dJMcab1cAjZ/qKZe4EA4yWiblG4CLi5D5K/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/PSLJw/dJMcab1cAjZ/qKZe4EA4yWiblG4CLi5D5K/img_s.jpg",
+        "width": 1652,
+        "height": 1080,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_BfHUb",
+        "channelName": "코리아어질리티",
+        "postId": "115571307",
+        "mediaId": "198823351",
+        "postTitle": "12.12일(토) 제 28회 KAC 비노 승급전 코스",
+        "postUrl": "https://pf.kakao.com/_BfHUb/115571307",
+        "publishedAt": "2026-12-12T08:18:04+09:00",
+        "imageOrder": 3
+      }
+    },
+    {
+      "id": "asset-kakao-BfHUb-198823352",
+      "kind": "course_map",
+      "title": "12.12일(토) 제 28회 KAC 비노 승급전 코스 · 4",
+      "eventIds": [
+        "event-kakao-BfHUb-115511043-8dec24e998df"
+      ],
+      "mapCategories": [
+        "promotion"
+      ],
+      "courseMapCategoryIds": [
+        "benov_promotion"
+      ],
+      "categoryIds": [
+        "benov_promotion"
+      ],
+      "categoryScope": "asset",
+      "notice": null,
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/c81TXd/dJMcacZXp1Y/OuJa83Jgq3Z6lcLeOrVVH1/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/c81TXd/dJMcacZXp1Y/OuJa83Jgq3Z6lcLeOrVVH1/img_s.jpg",
+        "width": 1652,
+        "height": 1080,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_BfHUb",
+        "channelName": "코리아어질리티",
+        "postId": "115571307",
+        "mediaId": "198823352",
+        "postTitle": "12.12일(토) 제 28회 KAC 비노 승급전 코스",
+        "postUrl": "https://pf.kakao.com/_BfHUb/115571307",
+        "publishedAt": "2026-12-12T08:18:04+09:00",
+        "imageOrder": 4
+      }
+    },
+    {
       "id": "asset-kakao-BfHUb-198507840",
       "kind": "entry_list",
       "title": "12.12일(토) 제 28회 KAC 비노 승급전 출진표 · 1",
@@ -2770,6 +3126,312 @@
         "postUrl": "https://pf.kakao.com/_BfHUb/115511043",
         "publishedAt": "2026-12-07T18:38:45+09:00",
         "imageOrder": 4
+      }
+    },
+    {
+      "id": "asset-kakao-GptxdX-198837886",
+      "kind": "result",
+      "resultType": "image",
+      "title": "12월 12일(토) MERRY TROPHY48 OPEN 기록 · 1",
+      "eventIds": [
+        "event-kakao-GptxdX-115573795-27f541d50ef5"
+      ],
+      "mapCategories": [],
+      "categoryIds": [
+        "jpag_ranking"
+      ],
+      "categoryScope": "asset",
+      "notice": null,
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/b5b8Ns/dJMcajq4VTK/keB6LnBy4oPr8TCKxxd6k0/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/b5b8Ns/dJMcajq4VTK/keB6LnBy4oPr8TCKxxd6k0/img_s.jpg",
+        "width": 1139,
+        "height": 1115,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_GptxdX",
+        "channelName": "KKF어질리티위원회",
+        "postId": "115573795",
+        "mediaId": "198837886",
+        "postTitle": "12월 12일(토) MERRY TROPHY48 OPEN 기록",
+        "postUrl": "https://pf.kakao.com/_GptxdX/115573795",
+        "publishedAt": "2026-12-12T13:43:12+09:00",
+        "imageOrder": 1
+      }
+    },
+    {
+      "id": "asset-kakao-GptxdX-198824158",
+      "kind": "course_map",
+      "title": "12월  12일 MERRY TROPHY48 OPEN 코스 · 3",
+      "eventIds": [
+        "event-kakao-GptxdX-115573795-27f541d50ef5"
+      ],
+      "mapCategories": [
+        "ranking"
+      ],
+      "courseMapCategoryIds": [
+        "jpag_ranking"
+      ],
+      "categoryIds": [
+        "jpag_ranking"
+      ],
+      "categoryScope": "asset",
+      "notice": null,
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/M99rc/dJMcahAdN06/IT9o0M6BDh9sevHitGnwi1/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/M99rc/dJMcahAdN06/IT9o0M6BDh9sevHitGnwi1/img_s.jpg",
+        "width": 1652,
+        "height": 1080,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_GptxdX",
+        "channelName": "KKF어질리티위원회",
+        "postId": "115571459",
+        "mediaId": "198824158",
+        "postTitle": "12월  12일 MERRY TROPHY48 OPEN 코스",
+        "postUrl": "https://pf.kakao.com/_GptxdX/115571459",
+        "publishedAt": "2026-12-12T08:54:28+09:00",
+        "imageOrder": 3
+      }
+    },
+    {
+      "id": "asset-kakao-GptxdX-198559564",
+      "kind": "entry_list",
+      "title": "12월  12일 - 13일 MERRY TROPHY48 OPEN 출진표 · 3",
+      "eventIds": [
+        "event-kakao-GptxdX-115573795-27f541d50ef5"
+      ],
+      "mapCategories": [],
+      "categoryIds": [
+        "jpag_ranking"
+      ],
+      "categoryScope": "asset",
+      "notice": "수정사항은 카카오 채널 1대1 채팅주시면 종합 후 수정하겠습니다🫡",
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/bltL6S/dJMcaizbX0X/eN8U1vKMQYK7LggRSHuMg1/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/bltL6S/dJMcaizbX0X/eN8U1vKMQYK7LggRSHuMg1/img_s.jpg",
+        "width": 995,
+        "height": 1073,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_GptxdX",
+        "channelName": "KKF어질리티위원회",
+        "postId": "115520678",
+        "mediaId": "198559564",
+        "postTitle": "12월  12일 - 13일 MERRY TROPHY48 OPEN 출진표",
+        "postUrl": "https://pf.kakao.com/_GptxdX/115520678",
+        "publishedAt": "2026-12-08T14:33:59+09:00",
+        "imageOrder": 3
+      }
+    },
+    {
+      "id": "asset-kakao-GptxdX-198845166",
+      "kind": "result",
+      "resultType": "image",
+      "title": "12월 12일(토) MERRY TROPHY48 OPEN 기록 · 3",
+      "eventIds": [
+        "event-kakao-GptxdX-115573795-512e477411ef"
+      ],
+      "mapCategories": [],
+      "categoryIds": [
+        "benov_ranking"
+      ],
+      "categoryScope": "asset",
+      "notice": null,
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/d1p6HA/dJMcafoZc4w/mkbJWJPabWNhHqb6VGRz81/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/d1p6HA/dJMcafoZc4w/mkbJWJPabWNhHqb6VGRz81/img_s.jpg",
+        "width": 1139,
+        "height": 1609,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_GptxdX",
+        "channelName": "KKF어질리티위원회",
+        "postId": "115573795",
+        "mediaId": "198845166",
+        "postTitle": "12월 12일(토) MERRY TROPHY48 OPEN 기록",
+        "postUrl": "https://pf.kakao.com/_GptxdX/115573795",
+        "publishedAt": "2026-12-12T13:43:12+09:00",
+        "imageOrder": 3
+      }
+    },
+    {
+      "id": "asset-kakao-GptxdX-198824157",
+      "kind": "course_map",
+      "title": "12월  12일 MERRY TROPHY48 OPEN 코스 · 2",
+      "eventIds": [
+        "event-kakao-GptxdX-115573795-512e477411ef"
+      ],
+      "mapCategories": [
+        "ranking"
+      ],
+      "courseMapCategoryIds": [
+        "benov_ranking"
+      ],
+      "categoryIds": [
+        "benov_ranking"
+      ],
+      "categoryScope": "asset",
+      "notice": null,
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/cQ6KnR/dJMcahAdN05/zSSz7pomOLPZS4JIsB1K0k/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/cQ6KnR/dJMcahAdN05/zSSz7pomOLPZS4JIsB1K0k/img_s.jpg",
+        "width": 1652,
+        "height": 1080,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_GptxdX",
+        "channelName": "KKF어질리티위원회",
+        "postId": "115571459",
+        "mediaId": "198824157",
+        "postTitle": "12월  12일 MERRY TROPHY48 OPEN 코스",
+        "postUrl": "https://pf.kakao.com/_GptxdX/115571459",
+        "publishedAt": "2026-12-12T08:54:28+09:00",
+        "imageOrder": 2
+      }
+    },
+    {
+      "id": "asset-kakao-GptxdX-198559551",
+      "kind": "entry_list",
+      "title": "12월  12일 - 13일 MERRY TROPHY48 OPEN 출진표 · 2",
+      "eventIds": [
+        "event-kakao-GptxdX-115573795-512e477411ef"
+      ],
+      "mapCategories": [],
+      "categoryIds": [
+        "benov_ranking"
+      ],
+      "categoryScope": "asset",
+      "notice": "수정사항은 카카오 채널 1대1 채팅주시면 종합 후 수정하겠습니다🫡",
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/NlXfM/dJMcaizbX0g/9qcgiJW1iF3myp7YJj0D9K/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/NlXfM/dJMcaizbX0g/9qcgiJW1iF3myp7YJj0D9K/img_s.jpg",
+        "width": 1022,
+        "height": 1415,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_GptxdX",
+        "channelName": "KKF어질리티위원회",
+        "postId": "115520678",
+        "mediaId": "198559551",
+        "postTitle": "12월  12일 - 13일 MERRY TROPHY48 OPEN 출진표",
+        "postUrl": "https://pf.kakao.com/_GptxdX/115520678",
+        "publishedAt": "2026-12-08T14:33:59+09:00",
+        "imageOrder": 2
+      }
+    },
+    {
+      "id": "asset-kakao-GptxdX-198841604",
+      "kind": "result",
+      "resultType": "image",
+      "title": "12월 12일(토) MERRY TROPHY48 OPEN 기록 · 2",
+      "eventIds": [
+        "event-kakao-GptxdX-115573795-c13973fe33b0"
+      ],
+      "mapCategories": [],
+      "categoryIds": [
+        "benov_ranking"
+      ],
+      "categoryScope": "asset",
+      "notice": null,
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/HPOcw/dJMcag82HUS/4pwMZyjsQcxXCivlIc8afK/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/HPOcw/dJMcag82HUS/4pwMZyjsQcxXCivlIc8afK/img_s.jpg",
+        "width": 1146,
+        "height": 1703,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_GptxdX",
+        "channelName": "KKF어질리티위원회",
+        "postId": "115573795",
+        "mediaId": "198841604",
+        "postTitle": "12월 12일(토) MERRY TROPHY48 OPEN 기록",
+        "postUrl": "https://pf.kakao.com/_GptxdX/115573795",
+        "publishedAt": "2026-12-12T13:43:12+09:00",
+        "imageOrder": 2
+      }
+    },
+    {
+      "id": "asset-kakao-GptxdX-198824156",
+      "kind": "course_map",
+      "title": "12월  12일 MERRY TROPHY48 OPEN 코스 · 1",
+      "eventIds": [
+        "event-kakao-GptxdX-115573795-c13973fe33b0"
+      ],
+      "mapCategories": [
+        "ranking"
+      ],
+      "courseMapCategoryIds": [
+        "benov_ranking"
+      ],
+      "categoryIds": [
+        "benov_ranking"
+      ],
+      "categoryScope": "asset",
+      "notice": null,
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/h51A6/dJMcaddkBYA/7O90cKC7omncEERGZZumbK/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/h51A6/dJMcaddkBYA/7O90cKC7omncEERGZZumbK/img_s.jpg",
+        "width": 1652,
+        "height": 1080,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_GptxdX",
+        "channelName": "KKF어질리티위원회",
+        "postId": "115571459",
+        "mediaId": "198824156",
+        "postTitle": "12월  12일 MERRY TROPHY48 OPEN 코스",
+        "postUrl": "https://pf.kakao.com/_GptxdX/115571459",
+        "publishedAt": "2026-12-12T08:54:28+09:00",
+        "imageOrder": 1
+      }
+    },
+    {
+      "id": "asset-kakao-GptxdX-198559542",
+      "kind": "entry_list",
+      "title": "12월  12일 - 13일 MERRY TROPHY48 OPEN 출진표 · 1",
+      "eventIds": [
+        "event-kakao-GptxdX-115573795-c13973fe33b0"
+      ],
+      "mapCategories": [],
+      "categoryIds": [
+        "benov_ranking"
+      ],
+      "categoryScope": "asset",
+      "notice": "수정사항은 카카오 채널 1대1 채팅주시면 종합 후 수정하겠습니다🫡",
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/L3jtx/dJMcafCkZXC/biALn2UEC2V8Y36kpyY9JK/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/L3jtx/dJMcafCkZXC/biALn2UEC2V8Y36kpyY9JK/img_s.jpg",
+        "width": 1000,
+        "height": 1500,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_GptxdX",
+        "channelName": "KKF어질리티위원회",
+        "postId": "115520678",
+        "mediaId": "198559542",
+        "postTitle": "12월  12일 - 13일 MERRY TROPHY48 OPEN 출진표",
+        "postUrl": "https://pf.kakao.com/_GptxdX/115520678",
+        "publishedAt": "2026-12-08T14:33:59+09:00",
+        "imageOrder": 1
       }
     },
     {
@@ -123439,6 +124101,301 @@
   ],
   "courseMapGroups": [
     {
+      "id": "event:event-kakao-BfHUb-115511043-8dec24e998df",
+      "eventId": "event-kakao-BfHUb-115511043-8dec24e998df",
+      "maps": [
+        {
+          "id": "asset-kakao-BfHUb-198823345",
+          "kind": "course_map",
+          "title": "12.12일(토) 제 28회 KAC 비노 승급전 코스 · 1",
+          "eventIds": [
+            "event-kakao-BfHUb-115511043-8dec24e998df"
+          ],
+          "mapCategories": [
+            "promotion"
+          ],
+          "courseMapCategoryIds": [
+            "benov_promotion"
+          ],
+          "categoryIds": [
+            "benov_promotion"
+          ],
+          "categoryScope": "asset",
+          "notice": null,
+          "image": {
+            "url": "https://k.kakaocdn.net/dn/cSxwpd/dJMcab1cAjX/qg5hjBx0bHDB8AkkStzko0/img_xl.jpg",
+            "thumbnailUrl": "https://k.kakaocdn.net/dn/cSxwpd/dJMcab1cAjX/qg5hjBx0bHDB8AkkStzko0/img_s.jpg",
+            "width": 1652,
+            "height": 1080,
+            "mimeType": "image/jpeg"
+          },
+          "source": {
+            "provider": "kakao",
+            "channelId": "_BfHUb",
+            "channelName": "코리아어질리티",
+            "postId": "115571307",
+            "mediaId": "198823345",
+            "postTitle": "12.12일(토) 제 28회 KAC 비노 승급전 코스",
+            "postUrl": "https://pf.kakao.com/_BfHUb/115571307",
+            "publishedAt": "2026-12-12T08:18:04+09:00",
+            "imageOrder": 1
+          }
+        },
+        {
+          "id": "asset-kakao-BfHUb-198823346",
+          "kind": "course_map",
+          "title": "12.12일(토) 제 28회 KAC 비노 승급전 코스 · 2",
+          "eventIds": [
+            "event-kakao-BfHUb-115511043-8dec24e998df"
+          ],
+          "mapCategories": [
+            "promotion"
+          ],
+          "courseMapCategoryIds": [
+            "benov_promotion"
+          ],
+          "categoryIds": [
+            "benov_promotion"
+          ],
+          "categoryScope": "asset",
+          "notice": null,
+          "image": {
+            "url": "https://k.kakaocdn.net/dn/bmzaDM/dJMb993fZ7y/mIkbziZklvaeo8NCPnMeL0/img_xl.jpg",
+            "thumbnailUrl": "https://k.kakaocdn.net/dn/bmzaDM/dJMb993fZ7y/mIkbziZklvaeo8NCPnMeL0/img_s.jpg",
+            "width": 1652,
+            "height": 1080,
+            "mimeType": "image/jpeg"
+          },
+          "source": {
+            "provider": "kakao",
+            "channelId": "_BfHUb",
+            "channelName": "코리아어질리티",
+            "postId": "115571307",
+            "mediaId": "198823346",
+            "postTitle": "12.12일(토) 제 28회 KAC 비노 승급전 코스",
+            "postUrl": "https://pf.kakao.com/_BfHUb/115571307",
+            "publishedAt": "2026-12-12T08:18:04+09:00",
+            "imageOrder": 2
+          }
+        },
+        {
+          "id": "asset-kakao-BfHUb-198823351",
+          "kind": "course_map",
+          "title": "12.12일(토) 제 28회 KAC 비노 승급전 코스 · 3",
+          "eventIds": [
+            "event-kakao-BfHUb-115511043-8dec24e998df"
+          ],
+          "mapCategories": [
+            "promotion"
+          ],
+          "courseMapCategoryIds": [
+            "benov_promotion"
+          ],
+          "categoryIds": [
+            "benov_promotion"
+          ],
+          "categoryScope": "asset",
+          "notice": null,
+          "image": {
+            "url": "https://k.kakaocdn.net/dn/PSLJw/dJMcab1cAjZ/qKZe4EA4yWiblG4CLi5D5K/img_xl.jpg",
+            "thumbnailUrl": "https://k.kakaocdn.net/dn/PSLJw/dJMcab1cAjZ/qKZe4EA4yWiblG4CLi5D5K/img_s.jpg",
+            "width": 1652,
+            "height": 1080,
+            "mimeType": "image/jpeg"
+          },
+          "source": {
+            "provider": "kakao",
+            "channelId": "_BfHUb",
+            "channelName": "코리아어질리티",
+            "postId": "115571307",
+            "mediaId": "198823351",
+            "postTitle": "12.12일(토) 제 28회 KAC 비노 승급전 코스",
+            "postUrl": "https://pf.kakao.com/_BfHUb/115571307",
+            "publishedAt": "2026-12-12T08:18:04+09:00",
+            "imageOrder": 3
+          }
+        },
+        {
+          "id": "asset-kakao-BfHUb-198823352",
+          "kind": "course_map",
+          "title": "12.12일(토) 제 28회 KAC 비노 승급전 코스 · 4",
+          "eventIds": [
+            "event-kakao-BfHUb-115511043-8dec24e998df"
+          ],
+          "mapCategories": [
+            "promotion"
+          ],
+          "courseMapCategoryIds": [
+            "benov_promotion"
+          ],
+          "categoryIds": [
+            "benov_promotion"
+          ],
+          "categoryScope": "asset",
+          "notice": null,
+          "image": {
+            "url": "https://k.kakaocdn.net/dn/c81TXd/dJMcacZXp1Y/OuJa83Jgq3Z6lcLeOrVVH1/img_xl.jpg",
+            "thumbnailUrl": "https://k.kakaocdn.net/dn/c81TXd/dJMcacZXp1Y/OuJa83Jgq3Z6lcLeOrVVH1/img_s.jpg",
+            "width": 1652,
+            "height": 1080,
+            "mimeType": "image/jpeg"
+          },
+          "source": {
+            "provider": "kakao",
+            "channelId": "_BfHUb",
+            "channelName": "코리아어질리티",
+            "postId": "115571307",
+            "mediaId": "198823352",
+            "postTitle": "12.12일(토) 제 28회 KAC 비노 승급전 코스",
+            "postUrl": "https://pf.kakao.com/_BfHUb/115571307",
+            "publishedAt": "2026-12-12T08:18:04+09:00",
+            "imageOrder": 4
+          }
+        }
+      ],
+      "categoryIds": [
+        "benov_promotion"
+      ]
+    },
+    {
+      "id": "event:event-kakao-GptxdX-115573795-27f541d50ef5",
+      "eventId": "event-kakao-GptxdX-115573795-27f541d50ef5",
+      "maps": [
+        {
+          "id": "asset-kakao-GptxdX-198824158",
+          "kind": "course_map",
+          "title": "12월  12일 MERRY TROPHY48 OPEN 코스 · 3",
+          "eventIds": [
+            "event-kakao-GptxdX-115573795-27f541d50ef5"
+          ],
+          "mapCategories": [
+            "ranking"
+          ],
+          "courseMapCategoryIds": [
+            "jpag_ranking"
+          ],
+          "categoryIds": [
+            "jpag_ranking"
+          ],
+          "categoryScope": "asset",
+          "notice": null,
+          "image": {
+            "url": "https://k.kakaocdn.net/dn/M99rc/dJMcahAdN06/IT9o0M6BDh9sevHitGnwi1/img_xl.jpg",
+            "thumbnailUrl": "https://k.kakaocdn.net/dn/M99rc/dJMcahAdN06/IT9o0M6BDh9sevHitGnwi1/img_s.jpg",
+            "width": 1652,
+            "height": 1080,
+            "mimeType": "image/jpeg"
+          },
+          "source": {
+            "provider": "kakao",
+            "channelId": "_GptxdX",
+            "channelName": "KKF어질리티위원회",
+            "postId": "115571459",
+            "mediaId": "198824158",
+            "postTitle": "12월  12일 MERRY TROPHY48 OPEN 코스",
+            "postUrl": "https://pf.kakao.com/_GptxdX/115571459",
+            "publishedAt": "2026-12-12T08:54:28+09:00",
+            "imageOrder": 3
+          }
+        }
+      ],
+      "categoryIds": [
+        "jpag_ranking"
+      ]
+    },
+    {
+      "id": "event:event-kakao-GptxdX-115573795-512e477411ef",
+      "eventId": "event-kakao-GptxdX-115573795-512e477411ef",
+      "maps": [
+        {
+          "id": "asset-kakao-GptxdX-198824157",
+          "kind": "course_map",
+          "title": "12월  12일 MERRY TROPHY48 OPEN 코스 · 2",
+          "eventIds": [
+            "event-kakao-GptxdX-115573795-512e477411ef"
+          ],
+          "mapCategories": [
+            "ranking"
+          ],
+          "courseMapCategoryIds": [
+            "benov_ranking"
+          ],
+          "categoryIds": [
+            "benov_ranking"
+          ],
+          "categoryScope": "asset",
+          "notice": null,
+          "image": {
+            "url": "https://k.kakaocdn.net/dn/cQ6KnR/dJMcahAdN05/zSSz7pomOLPZS4JIsB1K0k/img_xl.jpg",
+            "thumbnailUrl": "https://k.kakaocdn.net/dn/cQ6KnR/dJMcahAdN05/zSSz7pomOLPZS4JIsB1K0k/img_s.jpg",
+            "width": 1652,
+            "height": 1080,
+            "mimeType": "image/jpeg"
+          },
+          "source": {
+            "provider": "kakao",
+            "channelId": "_GptxdX",
+            "channelName": "KKF어질리티위원회",
+            "postId": "115571459",
+            "mediaId": "198824157",
+            "postTitle": "12월  12일 MERRY TROPHY48 OPEN 코스",
+            "postUrl": "https://pf.kakao.com/_GptxdX/115571459",
+            "publishedAt": "2026-12-12T08:54:28+09:00",
+            "imageOrder": 2
+          }
+        }
+      ],
+      "categoryIds": [
+        "benov_ranking"
+      ]
+    },
+    {
+      "id": "event:event-kakao-GptxdX-115573795-c13973fe33b0",
+      "eventId": "event-kakao-GptxdX-115573795-c13973fe33b0",
+      "maps": [
+        {
+          "id": "asset-kakao-GptxdX-198824156",
+          "kind": "course_map",
+          "title": "12월  12일 MERRY TROPHY48 OPEN 코스 · 1",
+          "eventIds": [
+            "event-kakao-GptxdX-115573795-c13973fe33b0"
+          ],
+          "mapCategories": [
+            "ranking"
+          ],
+          "courseMapCategoryIds": [
+            "benov_ranking"
+          ],
+          "categoryIds": [
+            "benov_ranking"
+          ],
+          "categoryScope": "asset",
+          "notice": null,
+          "image": {
+            "url": "https://k.kakaocdn.net/dn/h51A6/dJMcaddkBYA/7O90cKC7omncEERGZZumbK/img_xl.jpg",
+            "thumbnailUrl": "https://k.kakaocdn.net/dn/h51A6/dJMcaddkBYA/7O90cKC7omncEERGZZumbK/img_s.jpg",
+            "width": 1652,
+            "height": 1080,
+            "mimeType": "image/jpeg"
+          },
+          "source": {
+            "provider": "kakao",
+            "channelId": "_GptxdX",
+            "channelName": "KKF어질리티위원회",
+            "postId": "115571459",
+            "mediaId": "198824156",
+            "postTitle": "12월  12일 MERRY TROPHY48 OPEN 코스",
+            "postUrl": "https://pf.kakao.com/_GptxdX/115571459",
+            "publishedAt": "2026-12-12T08:54:28+09:00",
+            "imageOrder": 1
+          }
+        }
+      ],
+      "categoryIds": [
+        "benov_ranking"
+      ]
+    },
+    {
       "id": "event:event-kakao-HlJFG-115401331-a95ed3e42806",
       "eventId": "event-kakao-HlJFG-115401331-a95ed3e42806",
       "maps": [
@@ -159339,6 +160296,22 @@
       "resultCategoryIds": []
     },
     {
+      "eventId": "event-kakao-GptxdX-115520678-9c5dd3f6921d",
+      "entryListIds": [
+        "asset-kakao-GptxdX-198559567"
+      ],
+      "courseMapIds": [],
+      "resultIds": [],
+      "categoryIds": [
+        "jpag_ranking"
+      ],
+      "entryListCategoryIds": [
+        "jpag_ranking"
+      ],
+      "courseMapCategoryIds": [],
+      "resultCategoryIds": []
+    },
+    {
       "eventId": "event-kakao-BfHUb-115511043-8dec24e998df",
       "entryListIds": [
         "asset-kakao-BfHUb-198507840",
@@ -159346,16 +160319,102 @@
         "asset-kakao-BfHUb-198507842",
         "asset-kakao-BfHUb-198507844"
       ],
-      "courseMapIds": [],
-      "resultIds": [],
+      "courseMapIds": [
+        "asset-kakao-BfHUb-198823345",
+        "asset-kakao-BfHUb-198823346",
+        "asset-kakao-BfHUb-198823351",
+        "asset-kakao-BfHUb-198823352"
+      ],
+      "resultIds": [
+        "asset-kakao-BfHUb-198826253",
+        "asset-kakao-BfHUb-198829245",
+        "asset-kakao-BfHUb-198831846",
+        "asset-kakao-BfHUb-198834135"
+      ],
       "categoryIds": [
         "benov_promotion"
       ],
       "entryListCategoryIds": [
         "benov_promotion"
       ],
-      "courseMapCategoryIds": [],
-      "resultCategoryIds": []
+      "courseMapCategoryIds": [
+        "benov_promotion"
+      ],
+      "resultCategoryIds": [
+        "benov_promotion"
+      ]
+    },
+    {
+      "eventId": "event-kakao-GptxdX-115573795-27f541d50ef5",
+      "entryListIds": [
+        "asset-kakao-GptxdX-198559564"
+      ],
+      "courseMapIds": [
+        "asset-kakao-GptxdX-198824158"
+      ],
+      "resultIds": [
+        "asset-kakao-GptxdX-198837886"
+      ],
+      "categoryIds": [
+        "jpag_ranking"
+      ],
+      "entryListCategoryIds": [
+        "jpag_ranking"
+      ],
+      "courseMapCategoryIds": [
+        "jpag_ranking"
+      ],
+      "resultCategoryIds": [
+        "jpag_ranking"
+      ]
+    },
+    {
+      "eventId": "event-kakao-GptxdX-115573795-512e477411ef",
+      "entryListIds": [
+        "asset-kakao-GptxdX-198559551"
+      ],
+      "courseMapIds": [
+        "asset-kakao-GptxdX-198824157"
+      ],
+      "resultIds": [
+        "asset-kakao-GptxdX-198845166"
+      ],
+      "categoryIds": [
+        "benov_ranking"
+      ],
+      "entryListCategoryIds": [
+        "benov_ranking"
+      ],
+      "courseMapCategoryIds": [
+        "benov_ranking"
+      ],
+      "resultCategoryIds": [
+        "benov_ranking"
+      ]
+    },
+    {
+      "eventId": "event-kakao-GptxdX-115573795-c13973fe33b0",
+      "entryListIds": [
+        "asset-kakao-GptxdX-198559542"
+      ],
+      "courseMapIds": [
+        "asset-kakao-GptxdX-198824156"
+      ],
+      "resultIds": [
+        "asset-kakao-GptxdX-198841604"
+      ],
+      "categoryIds": [
+        "benov_ranking"
+      ],
+      "entryListCategoryIds": [
+        "benov_ranking"
+      ],
+      "courseMapCategoryIds": [
+        "benov_ranking"
+      ],
+      "resultCategoryIds": [
+        "benov_ranking"
+      ]
     },
     {
       "eventId": "event-kakao-HlJFG-115401331-a95ed3e42806",
@@ -167060,6 +168119,17 @@
       "recordSelections": []
     },
     {
+      "id": "event:event-kakao-GptxdX-115520678-9c5dd3f6921d:category:jpag_ranking",
+      "eventId": "event-kakao-GptxdX-115520678-9c5dd3f6921d",
+      "categoryId": "jpag_ranking",
+      "entryListIds": [
+        "asset-kakao-GptxdX-198559567"
+      ],
+      "courseMapIds": [],
+      "resultIds": [],
+      "recordSelections": []
+    },
+    {
       "id": "event:event-kakao-BfHUb-115511043-8dec24e998df:category:benov_promotion",
       "eventId": "event-kakao-BfHUb-115511043-8dec24e998df",
       "categoryId": "benov_promotion",
@@ -167069,8 +168139,63 @@
         "asset-kakao-BfHUb-198507842",
         "asset-kakao-BfHUb-198507844"
       ],
-      "courseMapIds": [],
-      "resultIds": [],
+      "courseMapIds": [
+        "asset-kakao-BfHUb-198823345",
+        "asset-kakao-BfHUb-198823346",
+        "asset-kakao-BfHUb-198823351",
+        "asset-kakao-BfHUb-198823352"
+      ],
+      "resultIds": [
+        "asset-kakao-BfHUb-198826253",
+        "asset-kakao-BfHUb-198829245",
+        "asset-kakao-BfHUb-198831846",
+        "asset-kakao-BfHUb-198834135"
+      ],
+      "recordSelections": []
+    },
+    {
+      "id": "event:event-kakao-GptxdX-115573795-27f541d50ef5:category:jpag_ranking",
+      "eventId": "event-kakao-GptxdX-115573795-27f541d50ef5",
+      "categoryId": "jpag_ranking",
+      "entryListIds": [
+        "asset-kakao-GptxdX-198559564"
+      ],
+      "courseMapIds": [
+        "asset-kakao-GptxdX-198824158"
+      ],
+      "resultIds": [
+        "asset-kakao-GptxdX-198837886"
+      ],
+      "recordSelections": []
+    },
+    {
+      "id": "event:event-kakao-GptxdX-115573795-512e477411ef:category:benov_ranking",
+      "eventId": "event-kakao-GptxdX-115573795-512e477411ef",
+      "categoryId": "benov_ranking",
+      "entryListIds": [
+        "asset-kakao-GptxdX-198559551"
+      ],
+      "courseMapIds": [
+        "asset-kakao-GptxdX-198824157"
+      ],
+      "resultIds": [
+        "asset-kakao-GptxdX-198845166"
+      ],
+      "recordSelections": []
+    },
+    {
+      "id": "event:event-kakao-GptxdX-115573795-c13973fe33b0:category:benov_ranking",
+      "eventId": "event-kakao-GptxdX-115573795-c13973fe33b0",
+      "categoryId": "benov_ranking",
+      "entryListIds": [
+        "asset-kakao-GptxdX-198559542"
+      ],
+      "courseMapIds": [
+        "asset-kakao-GptxdX-198824156"
+      ],
+      "resultIds": [
+        "asset-kakao-GptxdX-198841604"
+      ],
       "recordSelections": []
     },
     {
@@ -175004,10 +176129,12 @@
       "date": "2026-12-13",
       "label": "2026-12-13",
       "eventIds": [
-        "event-kakao-BfHUb-115511089-a13de971464e"
+        "event-kakao-BfHUb-115511089-a13de971464e",
+        "event-kakao-GptxdX-115520678-9c5dd3f6921d"
       ],
       "competitionGroupIds": [
-        "event:event-kakao-BfHUb-115511089-a13de971464e:category:jpag_promotion"
+        "event:event-kakao-BfHUb-115511089-a13de971464e:category:jpag_promotion",
+        "event:event-kakao-GptxdX-115520678-9c5dd3f6921d:category:jpag_ranking"
       ],
       "entryListIds": [
         "asset-kakao-BfHUb-198508081",
@@ -175015,7 +176142,8 @@
         "asset-kakao-BfHUb-198508084",
         "asset-kakao-BfHUb-198508087",
         "asset-kakao-BfHUb-198508096",
-        "asset-kakao-BfHUb-198508098"
+        "asset-kakao-BfHUb-198508098",
+        "asset-kakao-GptxdX-198559567"
       ],
       "courseMapIds": [],
       "resultIds": [],
@@ -175026,19 +176154,44 @@
       "date": "2026-12-12",
       "label": "2026-12-12",
       "eventIds": [
-        "event-kakao-BfHUb-115511043-8dec24e998df"
+        "event-kakao-BfHUb-115511043-8dec24e998df",
+        "event-kakao-GptxdX-115573795-27f541d50ef5",
+        "event-kakao-GptxdX-115573795-512e477411ef",
+        "event-kakao-GptxdX-115573795-c13973fe33b0"
       ],
       "competitionGroupIds": [
-        "event:event-kakao-BfHUb-115511043-8dec24e998df:category:benov_promotion"
+        "event:event-kakao-BfHUb-115511043-8dec24e998df:category:benov_promotion",
+        "event:event-kakao-GptxdX-115573795-27f541d50ef5:category:jpag_ranking",
+        "event:event-kakao-GptxdX-115573795-512e477411ef:category:benov_ranking",
+        "event:event-kakao-GptxdX-115573795-c13973fe33b0:category:benov_ranking"
       ],
       "entryListIds": [
         "asset-kakao-BfHUb-198507840",
         "asset-kakao-BfHUb-198507841",
         "asset-kakao-BfHUb-198507842",
-        "asset-kakao-BfHUb-198507844"
+        "asset-kakao-BfHUb-198507844",
+        "asset-kakao-GptxdX-198559564",
+        "asset-kakao-GptxdX-198559551",
+        "asset-kakao-GptxdX-198559542"
       ],
-      "courseMapIds": [],
-      "resultIds": [],
+      "courseMapIds": [
+        "asset-kakao-BfHUb-198823345",
+        "asset-kakao-BfHUb-198823346",
+        "asset-kakao-BfHUb-198823351",
+        "asset-kakao-BfHUb-198823352",
+        "asset-kakao-GptxdX-198824158",
+        "asset-kakao-GptxdX-198824157",
+        "asset-kakao-GptxdX-198824156"
+      ],
+      "resultIds": [
+        "asset-kakao-BfHUb-198826253",
+        "asset-kakao-BfHUb-198829245",
+        "asset-kakao-BfHUb-198831846",
+        "asset-kakao-BfHUb-198834135",
+        "asset-kakao-GptxdX-198837886",
+        "asset-kakao-GptxdX-198845166",
+        "asset-kakao-GptxdX-198841604"
+      ],
       "unassignedAssetIds": []
     },
     {
