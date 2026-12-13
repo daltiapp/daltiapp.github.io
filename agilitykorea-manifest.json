@@ -1,10 +1,10 @@
 {
   "service": "agilitykorea",
   "schemaVersion": 2,
-  "dataVersion": "20261213.1",
-  "forceRefreshKey": "v3:20261213.1",
+  "dataVersion": "20261214.1",
+  "forceRefreshKey": "v3:20261214.1",
   "basePath": "/ak/v3",
-  "updatedAt": "2026-12-13T03:09:36+09:00",
+  "updatedAt": "2026-12-14T00:35:55+09:00",
   "files": {
     "club": "club/club.json",
     "clubs": "club/clubs.json",
