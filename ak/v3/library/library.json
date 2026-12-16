@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "20261216.5",
-  "updatedAt": "2026-12-16T22:31:04+09:00",
+  "dataVersion": "20261216.7",
+  "updatedAt": "2026-12-16T22:34:34+09:00",
   "channels": [
     {
       "id": "_BfHUb",
@@ -476,7 +476,7 @@
     },
     {
       "id": "event-leez-league3-jpag-20260531",
-      "name": "LEEZ 3차 어질리티 챔피언쉽 점핑·어질리티",
+      "name": "2026 소노 LEEZ 3차 어질리티 랭킹전 점핑·어질리티",
       "startDate": "2026-05-31",
       "endDate": "2026-05-31",
       "competitionGroup": "RANKING_EVENT",
@@ -487,7 +487,7 @@
     },
     {
       "id": "event-leez-league3-benov-20260530",
-      "name": "LEEZ 3차 어질리티 챔피언쉽 비기너·노비스",
+      "name": "2026 소노 LEEZ 3차 어질리티 랭킹전 비기너·노비스",
       "startDate": "2026-05-30",
       "endDate": "2026-05-30",
       "competitionGroup": "RANKING_EVENT",
@@ -498,7 +498,7 @@
     },
     {
       "id": "event-leez-league3-selection-20260530",
-      "name": "LEEZ 대표팀 결정전",
+      "name": "2026 소노 LEEZ 3차 어질리티 랭킹전 대표팀 결정전",
       "startDate": "2026-05-30",
       "endDate": "2026-05-30",
       "competitionGroup": "RANKING_EVENT",
@@ -1289,7 +1289,7 @@
     },
     {
       "id": "event-leez-samil-20250301",
-      "name": "삼일절 기념 LEEZ 어질리티 대회",
+      "name": "LEEZ 삼일절 기념 어질리티 대회",
       "startDate": "2025-03-01",
       "endDate": "2025-03-01",
       "competitionGroup": "RANKING_EVENT",
@@ -1301,7 +1301,7 @@
     },
     {
       "id": "event-leez-samil-ama-20250301",
-      "name": "삼일절 LEEZ AMA 경기",
+      "name": "LEEZ 삼일절 기념 어질리티 대회 AMA 경기",
       "startDate": "2025-03-01",
       "endDate": "2025-03-01",
       "competitionGroup": "RANKING_EVENT",
