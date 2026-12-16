@@ -981,6 +981,29 @@
       "url": "https://www.agility.co.kr"
     },
     {
+      "applicationEndAt": "2026-03-01T23:59:59",
+      "applicationStartAt": "2026-02-02T00:00:00",
+      "club": "한국애견연맹",
+      "detailNotice": "강동구 오스카상가 루프탑에서 진행한 반려견 유치원 등록견 대상 경기입니다. 포스터에 오전 10시와 오후 1시 두 시각이 안내되어 있습니다. 오후 1시는 두 번째 안내 시각이며 실제 종료 시각과 접수 시각은 공지에 없습니다.",
+      "detailStatus": "detail_ready",
+      "endAt": "2026-03-15T13:00:00",
+      "eventType": "대회",
+      "judge": [],
+      "location": "한국반려견교육센터 강동점",
+      "matchTypes": [
+        "비기너 1",
+        "비기너 2",
+        "노비스 1",
+        "노비스 2"
+      ],
+      "name": "2026 제1회 KKF 전국 반려견 유치원 대항 어질리티 대회",
+      "startAt": "2026-03-15T10:00:00",
+      "url": "https://www.thekkf.or.kr/new_home/calendar/detail.php?TableName=seminar&seq=847&lang=",
+      "detailImages": [
+        "https://drive.google.com/uc?export=view&id=1imwE9xk-HZjlCqlOQ9ZCcIbGj8Lp30xt"
+      ]
+    },
+    {
       "applicationEndAt": "2026-02-20T23:59:59",
       "applicationStartAt": "2026-02-06T00:00:00",
       "club": "한국애견연맹",
@@ -1370,6 +1393,59 @@
         "https://drive.google.com/uc?export=view&id=1wSLoE9lYm7m3vCjmm48-EOh-OvLMNoa9",
         "https://drive.google.com/uc?export=view&id=1GUxFuzTRpENs4uoo1smwtn3eWQDE8oIW",
         "https://drive.google.com/uc?export=view&id=1ZZD5uzILicv0e3naocGpXchH3FO2UPSA"
+      ]
+    },
+    {
+      "applicationEndAt": "",
+      "applicationStartAt": "",
+      "club": "오디너리독스 × PDC",
+      "detailNotice": "이미 종료된 경기입니다. PDC 출진표·코스맵·기록에서 개최일과 종목을 확인했습니다. 장소와 시각은 확인되지 않았습니다. 대회 결과 https://pf.kakao.com/_MPeBn/113583699",
+      "detailStatus": "detail_pending",
+      "endAt": "2026-06-07T00:00:00",
+      "eventType": "대회",
+      "judge": [],
+      "location": "미정",
+      "matchTypes": [
+        "비기너 1",
+        "비기너 2",
+        "노비스 1",
+        "노비스 2",
+        "어드밴스드 1",
+        "어드밴스드 2"
+      ],
+      "name": "제1회 오디너리독스배 어질리티 대회",
+      "startAt": "2026-06-07T00:00:00",
+      "url": "https://pf.kakao.com/_MPeBn/113582931",
+      "detailImages": [
+        "https://drive.google.com/uc?export=view&id=1StNOiFbfvJBCH9mLcStHwHKGHQnT79gx",
+        "https://drive.google.com/uc?export=view&id=1G_jXBegtv-TjFW4bl-StrQgwfdC0KksG",
+        "https://drive.google.com/uc?export=view&id=1MWrPa9hZpLJNkiu0ANveO_FmorPSVz25",
+        "https://drive.google.com/uc?export=view&id=1gzaVFyEEvY93I2mTBA2JRY0ndJJa5qOP",
+        "https://drive.google.com/uc?export=view&id=1s8PDfaadAmHSP568yu9DEkjIUZeAzYmH",
+        "https://drive.google.com/uc?export=view&id=1LmEfLQxMHLGF0tBdSAfp4_3ImI2fw-Ea"
+      ]
+    },
+    {
+      "applicationEndAt": "",
+      "applicationStartAt": "",
+      "club": "SONY & PDC",
+      "detailNotice": "양평 팔레드차밍에서 진행한 어질리티 경기 및 촬영 행사입니다. 안내 이미지의 모집 및 신청 기간은 촬영 참가자용입니다. 경기 시각과 선수 접수 기간은 확인되지 않았습니다. 경기 기록 https://pf.kakao.com/_MPeBn/113717255",
+      "detailStatus": "detail_ready",
+      "endAt": "2026-06-20T00:00:00",
+      "eventType": "대회",
+      "judge": [],
+      "location": "팔레드차밍",
+      "matchTypes": [
+        "비기너",
+        "노비스",
+        "점핑 1",
+        "점핑 2"
+      ],
+      "name": "SONY & PDC 어질리티 이벤트",
+      "startAt": "2026-06-20T00:00:00",
+      "url": "https://pf.kakao.com/_MPeBn/113713693",
+      "detailImages": [
+        "https://drive.google.com/uc?export=view&id=1FG8F_XaePiEyb_JLyWu7XVQFNO9xIzW5"
       ]
     },
     {
@@ -2304,6 +2380,42 @@
       "name": "제1회 KAS 어질리티 챔피언십 안산대학교 총장배",
       "startAt": "2026-11-25T09:00:00",
       "url": "https://www.kscacs.com/events/ansan-agility-2026"
+    },
+    {
+      "applicationEndAt": "",
+      "applicationStartAt": "",
+      "club": "LEEZ DOG SPORTS",
+      "detailNotice": "서울 송파구 가든파이브라이프 메인광장에서 열린 2027년 대표 선발전입니다. 경기일은 2026년입니다. 경기 시각과 접수 기간은 확인되지 않았습니다. 점핑과 어질리티를 각각 2라운드씩 진행했습니다. 11월 28일 기록 https://pf.kakao.com/_HlJFG/115396104",
+      "detailStatus": "detail_ready",
+      "endAt": "2026-11-28T00:00:00",
+      "eventType": "선발전",
+      "judge": [],
+      "location": "가든파이브",
+      "matchTypes": [
+        "점핑",
+        "어질리티"
+      ],
+      "name": "2027 LEEZ 도그스포츠 어질리티 국가대표 선발전",
+      "startAt": "2026-11-28T00:00:00",
+      "url": "https://pf.kakao.com/_HlJFG/115394677"
+    },
+    {
+      "applicationEndAt": "",
+      "applicationStartAt": "",
+      "club": "LEEZ DOG SPORTS",
+      "detailNotice": "서울 송파구 가든파이브라이프 메인광장에서 열린 2027년 대표 선발전입니다. 경기일은 2026년입니다. 경기 시각과 접수 기간은 확인되지 않았습니다. 노비스와 어드밴스드를 각각 2라운드씩 진행했습니다. 11월 29일 기록 https://pf.kakao.com/_HlJFG/115401794",
+      "detailStatus": "detail_ready",
+      "endAt": "2026-11-29T00:00:00",
+      "eventType": "선발전",
+      "judge": [],
+      "location": "가든파이브",
+      "matchTypes": [
+        "노비스",
+        "어드밴스드"
+      ],
+      "name": "2027 LEEZ 도그스포츠 어질리티 국가대표 선발전",
+      "startAt": "2026-11-29T00:00:00",
+      "url": "https://pf.kakao.com/_HlJFG/115394677"
     },
     {
       "applicationEndAt": "2026-12-05T23:59:59",
