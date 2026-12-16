@@ -1091,6 +1091,72 @@
       "url": "https://www.instagram.com/p/DUE31MFEtUB/?img_index=1"
     },
     {
+      "applicationEndAt": "2026-03-08T23:59:59",
+      "applicationStartAt": "2026-03-01T00:00:00",
+      "club": "키스포츠",
+      "detailNotice": "대구 엑스코 서관 1·2홀에서 열렸습니다. 키스포츠 주최, APM 주관, 한국어질리티연합 협력. 접수 시각은 공지에 기재되지 않았습니다. 변경·취소 기한은 3월 15일입니다.\n오전에는 점핑 ST·MS, 오후에는 어질리티 ST·MS, 점핑·어질리티 대표팀 결정전과 점핑 릴레이를 진행했습니다.",
+      "detailStatus": "detail_ready",
+      "endAt": "2026-04-11T18:00:00",
+      "eventType": "랭킹전",
+      "judge": [
+        "이재룡"
+      ],
+      "location": "대구 엑스코 서관",
+      "matchTypes": [
+        "점핑",
+        "어질리티",
+        "점핑 릴레이"
+      ],
+      "name": "2026 키스포츠 LEEZ 2차 어질리티 랭킹전",
+      "startAt": "2026-04-11T08:00:00",
+      "url": "https://www.agility.kr/17/?bmode=view&idx=170208836&t=board",
+      "detailImages": [
+        "https://drive.google.com/uc?export=view&id=1clYCwGPwWazcOpMPNpTR-PwzsC5MQUVZ",
+        "https://drive.google.com/uc?export=view&id=1tFkHWlOBAZFU4xp9sZAP7b3FYudk0F6U",
+        "https://drive.google.com/uc?export=view&id=1I-dg1VozQLoWjOxi5jA7shmjXQaVgd2s",
+        "https://drive.google.com/uc?export=view&id=1Y9Y4B21FxzjX52Vo92leZvz-GqYKY4MP",
+        "https://drive.google.com/uc?export=view&id=1HfFK0rbsk19DN7zB7tUERZTfGBaBUqK-",
+        "https://drive.google.com/uc?export=view&id=1skk9iXlvs_2XJ0P2W2yK6g3McSSNKRUf",
+        "https://drive.google.com/uc?export=view&id=1pNR3z6N0SGO4ly9iLcYzd89eE-f2Rh36",
+        "https://drive.google.com/uc?export=view&id=1FUEdKkoCVNgjfFqCeRjjrfim7nsOrnGT",
+        "https://drive.google.com/uc?export=view&id=1HzHN0dIxcP0FGDb4kmwFQEj8TMUNDqwF",
+        "https://drive.google.com/uc?export=view&id=1hR2SPIl4GdQUBhdRp2VmfvOt03wQxYsV"
+      ]
+    },
+    {
+      "applicationEndAt": "2026-03-08T23:59:59",
+      "applicationStartAt": "2026-03-01T00:00:00",
+      "club": "키스포츠",
+      "detailNotice": "대구 엑스코 서관 1·2홀에서 열렸습니다. 키스포츠 주최, APM 주관, 한국어질리티연합 협력. 접수 시각은 공지에 기재되지 않았습니다. 변경·취소 기한은 3월 15일입니다.\n비기너와 노비스는 각각 두 경기를 진행했습니다. 위브폴 릴레이와 비기너·노비스 대표팀 결정전이 함께 열렸습니다.",
+      "detailStatus": "detail_ready",
+      "endAt": "2026-04-12T17:00:00",
+      "eventType": "랭킹전",
+      "judge": [
+        "허정빈"
+      ],
+      "location": "대구 엑스코 서관",
+      "matchTypes": [
+        "비기너",
+        "위브폴 릴레이",
+        "노비스"
+      ],
+      "name": "2026 키스포츠 LEEZ 2차 어질리티 랭킹전",
+      "startAt": "2026-04-12T08:00:00",
+      "url": "https://www.agility.kr/17/?bmode=view&idx=170208836&t=board",
+      "detailImages": [
+        "https://drive.google.com/uc?export=view&id=1clYCwGPwWazcOpMPNpTR-PwzsC5MQUVZ",
+        "https://drive.google.com/uc?export=view&id=1tFkHWlOBAZFU4xp9sZAP7b3FYudk0F6U",
+        "https://drive.google.com/uc?export=view&id=1I-dg1VozQLoWjOxi5jA7shmjXQaVgd2s",
+        "https://drive.google.com/uc?export=view&id=1Y9Y4B21FxzjX52Vo92leZvz-GqYKY4MP",
+        "https://drive.google.com/uc?export=view&id=1HfFK0rbsk19DN7zB7tUERZTfGBaBUqK-",
+        "https://drive.google.com/uc?export=view&id=1skk9iXlvs_2XJ0P2W2yK6g3McSSNKRUf",
+        "https://drive.google.com/uc?export=view&id=1pNR3z6N0SGO4ly9iLcYzd89eE-f2Rh36",
+        "https://drive.google.com/uc?export=view&id=1FUEdKkoCVNgjfFqCeRjjrfim7nsOrnGT",
+        "https://drive.google.com/uc?export=view&id=1HzHN0dIxcP0FGDb4kmwFQEj8TMUNDqwF",
+        "https://drive.google.com/uc?export=view&id=1hR2SPIl4GdQUBhdRp2VmfvOt03wQxYsV"
+      ]
+    },
+    {
       "applicationEndAt": "2026-04-10T23:59:59",
       "applicationStartAt": "2026-03-30T00:00:00",
       "club": "하이스트",
@@ -1237,6 +1303,73 @@
         "https://drive.google.com/uc?export=view&id=11EPsA8EUM6vYx-zK7o1CNoGKZnJ3vaaK",
         "https://drive.google.com/uc?export=view&id=1GhJ--ZFvKZMCqGENqqX5w0jRgcoxu8l3",
         "https://drive.google.com/uc?export=view&id=1A3o_kJoeMFaKWt1fXUhtOBNjUhmQzAuB"
+      ]
+    },
+    {
+      "applicationEndAt": "2026-05-17T23:59:59",
+      "applicationStartAt": "2026-05-11T00:00:00",
+      "club": "코리아어질리티매거진",
+      "detailNotice": "홍천 소노벨 비발디파크 메인센터에서 열렸습니다. 코리아어질리티매거진 주최, LEEZ DS프로덕션 주관, 한국어질리티연합 협력. 접수 시각은 공지에 기재되지 않았습니다. 변경·취소 기한은 5월 17일입니다.\n비기너·노비스 랭킹전은 유정민 심사위원이 맡았습니다. 오후 국가대표 최종 결정전은 김민성 심사위원이 점핑·어질리티를, 유정민 심사위원이 비기너·노비스를 심사했습니다.",
+      "detailStatus": "detail_ready",
+      "endAt": "2026-05-30T18:00:00",
+      "eventType": "랭킹전",
+      "judge": [
+        "유정민",
+        "김민성"
+      ],
+      "location": "소노벨 비발디파크메인센터",
+      "matchTypes": [
+        "비기너",
+        "노비스",
+        "점핑",
+        "어질리티"
+      ],
+      "name": "2026 소노 LEEZ 3차 어질리티 랭킹전",
+      "startAt": "2026-05-30T08:00:00",
+      "url": "https://www.agility.kr/17/?bmode=view&idx=171215816&t=board",
+      "detailImages": [
+        "https://drive.google.com/uc?export=view&id=1V5fr8zQLbSlk3Asb5twHot6nYzOWWWf7",
+        "https://drive.google.com/uc?export=view&id=1sjezGBcDhwLVe2-Y4-OjJnQAEpBtY_ly",
+        "https://drive.google.com/uc?export=view&id=1A0nohC1FJlWvBjNWCOaelEyl1eiltFx9",
+        "https://drive.google.com/uc?export=view&id=15eNMslFwVExB53FIfj1oTEodtvryCXNy",
+        "https://drive.google.com/uc?export=view&id=1_d5_li7hBh-jMj_SIw23OvL619jGwgHx",
+        "https://drive.google.com/uc?export=view&id=1F5bCLR99F2F0aWsSDcu2PesM2oRtR2F_",
+        "https://drive.google.com/uc?export=view&id=1p2QNgGBIZsbITHboO2uMu3bM9TBZHT80",
+        "https://drive.google.com/uc?export=view&id=1wSLoE9lYm7m3vCjmm48-EOh-OvLMNoa9",
+        "https://drive.google.com/uc?export=view&id=1GUxFuzTRpENs4uoo1smwtn3eWQDE8oIW",
+        "https://drive.google.com/uc?export=view&id=1ZZD5uzILicv0e3naocGpXchH3FO2UPSA"
+      ]
+    },
+    {
+      "applicationEndAt": "2026-05-17T23:59:59",
+      "applicationStartAt": "2026-05-11T00:00:00",
+      "club": "코리아어질리티매거진",
+      "detailNotice": "홍천 소노벨 비발디파크 메인센터에서 열렸습니다. 코리아어질리티매거진 주최, LEEZ DS프로덕션 주관, 한국어질리티연합 협력. 접수 시각은 공지에 기재되지 않았습니다. 변경·취소 기한은 5월 17일입니다.\n오전에는 점핑 MS·ST, 오후에는 어질리티 MS·ST 경기를 진행했습니다.",
+      "detailStatus": "detail_ready",
+      "endAt": "2026-05-31T17:00:00",
+      "eventType": "랭킹전",
+      "judge": [
+        "김민성"
+      ],
+      "location": "소노벨 비발디파크메인센터",
+      "matchTypes": [
+        "점핑",
+        "어질리티"
+      ],
+      "name": "2026 소노 LEEZ 3차 어질리티 랭킹전",
+      "startAt": "2026-05-31T08:00:00",
+      "url": "https://www.agility.kr/17/?bmode=view&idx=171215816&t=board",
+      "detailImages": [
+        "https://drive.google.com/uc?export=view&id=1V5fr8zQLbSlk3Asb5twHot6nYzOWWWf7",
+        "https://drive.google.com/uc?export=view&id=1sjezGBcDhwLVe2-Y4-OjJnQAEpBtY_ly",
+        "https://drive.google.com/uc?export=view&id=1A0nohC1FJlWvBjNWCOaelEyl1eiltFx9",
+        "https://drive.google.com/uc?export=view&id=15eNMslFwVExB53FIfj1oTEodtvryCXNy",
+        "https://drive.google.com/uc?export=view&id=1_d5_li7hBh-jMj_SIw23OvL619jGwgHx",
+        "https://drive.google.com/uc?export=view&id=1F5bCLR99F2F0aWsSDcu2PesM2oRtR2F_",
+        "https://drive.google.com/uc?export=view&id=1p2QNgGBIZsbITHboO2uMu3bM9TBZHT80",
+        "https://drive.google.com/uc?export=view&id=1wSLoE9lYm7m3vCjmm48-EOh-OvLMNoa9",
+        "https://drive.google.com/uc?export=view&id=1GUxFuzTRpENs4uoo1smwtn3eWQDE8oIW",
+        "https://drive.google.com/uc?export=view&id=1ZZD5uzILicv0e3naocGpXchH3FO2UPSA"
       ]
     },
     {

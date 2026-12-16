@@ -271,6 +271,16 @@
         "longitude": 126.8753136
       },
       "photos": []
+    },
+    {
+      "name": "대구 엑스코 서관",
+      "location": {
+        "name": "대구 엑스코 서관",
+        "address": "대구광역시 북구 엑스코로 10",
+        "latitude": 35.907137909,
+        "longitude": 128.61313407
+      },
+      "photos": []
     }
   ]
 }
