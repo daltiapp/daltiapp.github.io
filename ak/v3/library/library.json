@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "20261214.1",
-  "updatedAt": "2026-12-14T00:35:55+09:00",
+  "dataVersion": "20261216.1",
+  "updatedAt": "2026-12-16T21:34:46+09:00",
   "channels": [
     {
       "id": "_BfHUb",
@@ -2677,6 +2677,39 @@
       }
     },
     {
+      "id": "asset-kakao-BfHUb-199020022",
+      "kind": "result",
+      "resultType": "image",
+      "title": "12.13일(일) 제 82회 KAC 점/어 승급전 기록 · 6",
+      "eventIds": [
+        "event-kakao-BfHUb-115511089-a13de971464e"
+      ],
+      "mapCategories": [],
+      "categoryIds": [
+        "jpag_promotion"
+      ],
+      "categoryScope": "asset",
+      "notice": null,
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/N5e3T/dJMcaiFZnCn/nVtqSNvgB00yKkI2fw4JHK/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/N5e3T/dJMcaiFZnCn/nVtqSNvgB00yKkI2fw4JHK/img_s.jpg",
+        "width": 1294,
+        "height": 1146,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_BfHUb",
+        "channelName": "코리아어질리티",
+        "postId": "115578145",
+        "mediaId": "199020022",
+        "postTitle": "12.13일(일) 제 82회 KAC 점/어 승급전 기록",
+        "postUrl": "https://pf.kakao.com/_BfHUb/115578145",
+        "publishedAt": "2026-12-13T09:42:33+09:00",
+        "imageOrder": 6
+      }
+    },
+    {
       "id": "asset-kakao-BfHUb-198857612",
       "kind": "course_map",
       "title": "12.13일(일) 제 82회 KAC 점/어 승급전 코스 · 1",
@@ -3128,6 +3161,105 @@
       }
     },
     {
+      "id": "asset-kakao-GptxdX-199022031",
+      "kind": "result",
+      "resultType": "image",
+      "title": "12월 12일(토)-13일(일) MERRY TROPHY48 OPEN 기록 · 4",
+      "eventIds": [
+        "event-kakao-GptxdX-115520678-9c5dd3f6921d"
+      ],
+      "mapCategories": [],
+      "categoryIds": [
+        "jpag_ranking"
+      ],
+      "categoryScope": "asset",
+      "notice": null,
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/dPLFnB/dJMcaaVkCep/2uLTda8ulncacfdSr39jTk/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/dPLFnB/dJMcaaVkCep/2uLTda8ulncacfdSr39jTk/img_s.jpg",
+        "width": 1139,
+        "height": 679,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_GptxdX",
+        "channelName": "KKF어질리티위원회",
+        "postId": "115573795",
+        "mediaId": "199022031",
+        "postTitle": "12월 12일(토)-13일(일) MERRY TROPHY48 OPEN 기록",
+        "postUrl": "https://pf.kakao.com/_GptxdX/115573795",
+        "publishedAt": "2026-12-12T13:43:12+09:00",
+        "imageOrder": 4
+      }
+    },
+    {
+      "id": "asset-kakao-GptxdX-199022029",
+      "kind": "result",
+      "resultType": "image",
+      "title": "12월 12일(토)-13일(일) MERRY TROPHY48 OPEN 기록 · 5",
+      "eventIds": [
+        "event-kakao-GptxdX-115520678-9c5dd3f6921d"
+      ],
+      "mapCategories": [],
+      "categoryIds": [
+        "jpag_ranking"
+      ],
+      "categoryScope": "asset",
+      "notice": null,
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/4dMT1/dJMcajyasnb/D2oCL1D9h1mwD9TW7C2AY0/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/4dMT1/dJMcajyasnb/D2oCL1D9h1mwD9TW7C2AY0/img_s.jpg",
+        "width": 1130,
+        "height": 232,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_GptxdX",
+        "channelName": "KKF어질리티위원회",
+        "postId": "115573795",
+        "mediaId": "199022029",
+        "postTitle": "12월 12일(토)-13일(일) MERRY TROPHY48 OPEN 기록",
+        "postUrl": "https://pf.kakao.com/_GptxdX/115573795",
+        "publishedAt": "2026-12-12T13:43:12+09:00",
+        "imageOrder": 5
+      }
+    },
+    {
+      "id": "asset-kakao-GptxdX-199022030",
+      "kind": "result",
+      "resultType": "image",
+      "title": "12월 12일(토)-13일(일) MERRY TROPHY48 OPEN 기록 · 6",
+      "eventIds": [
+        "event-kakao-GptxdX-115520678-9c5dd3f6921d"
+      ],
+      "mapCategories": [],
+      "categoryIds": [
+        "jpag_ranking"
+      ],
+      "categoryScope": "asset",
+      "notice": null,
+      "image": {
+        "url": "https://k.kakaocdn.net/dn/LN3bK/dJMcagBkeK7/4jkyhQTcizpSkL7CinUJEK/img_xl.jpg",
+        "thumbnailUrl": "https://k.kakaocdn.net/dn/LN3bK/dJMcagBkeK7/4jkyhQTcizpSkL7CinUJEK/img_s.jpg",
+        "width": 1138,
+        "height": 623,
+        "mimeType": "image/jpeg"
+      },
+      "source": {
+        "provider": "kakao",
+        "channelId": "_GptxdX",
+        "channelName": "KKF어질리티위원회",
+        "postId": "115573795",
+        "mediaId": "199022030",
+        "postTitle": "12월 12일(토)-13일(일) MERRY TROPHY48 OPEN 기록",
+        "postUrl": "https://pf.kakao.com/_GptxdX/115573795",
+        "publishedAt": "2026-12-12T13:43:12+09:00",
+        "imageOrder": 6
+      }
+    },
+    {
       "id": "asset-kakao-GptxdX-198559567",
       "kind": "entry_list",
       "title": "12월  12일 - 13일 MERRY TROPHY48 OPEN 출진표 · 4",
@@ -3571,7 +3703,7 @@
       "id": "asset-kakao-GptxdX-198837886",
       "kind": "result",
       "resultType": "image",
-      "title": "12월 12일(토) MERRY TROPHY48 OPEN 기록 · 1",
+      "title": "12월 12일(토)-13일(일) MERRY TROPHY48 OPEN 기록 · 1",
       "eventIds": [
         "event-kakao-GptxdX-115573795-27f541d50ef5"
       ],
@@ -3594,7 +3726,7 @@
         "channelName": "KKF어질리티위원회",
         "postId": "115573795",
         "mediaId": "198837886",
-        "postTitle": "12월 12일(토) MERRY TROPHY48 OPEN 기록",
+        "postTitle": "12월 12일(토)-13일(일) MERRY TROPHY48 OPEN 기록",
         "postUrl": "https://pf.kakao.com/_GptxdX/115573795",
         "publishedAt": "2026-12-12T13:43:12+09:00",
         "imageOrder": 1
@@ -3673,7 +3805,7 @@
       "id": "asset-kakao-GptxdX-198845166",
       "kind": "result",
       "resultType": "image",
-      "title": "12월 12일(토) MERRY TROPHY48 OPEN 기록 · 3",
+      "title": "12월 12일(토)-13일(일) MERRY TROPHY48 OPEN 기록 · 3",
       "eventIds": [
         "event-kakao-GptxdX-115573795-512e477411ef"
       ],
@@ -3696,7 +3828,7 @@
         "channelName": "KKF어질리티위원회",
         "postId": "115573795",
         "mediaId": "198845166",
-        "postTitle": "12월 12일(토) MERRY TROPHY48 OPEN 기록",
+        "postTitle": "12월 12일(토)-13일(일) MERRY TROPHY48 OPEN 기록",
         "postUrl": "https://pf.kakao.com/_GptxdX/115573795",
         "publishedAt": "2026-12-12T13:43:12+09:00",
         "imageOrder": 3
@@ -3775,7 +3907,7 @@
       "id": "asset-kakao-GptxdX-198841604",
       "kind": "result",
       "resultType": "image",
-      "title": "12월 12일(토) MERRY TROPHY48 OPEN 기록 · 2",
+      "title": "12월 12일(토)-13일(일) MERRY TROPHY48 OPEN 기록 · 2",
       "eventIds": [
         "event-kakao-GptxdX-115573795-c13973fe33b0"
       ],
@@ -3798,7 +3930,7 @@
         "channelName": "KKF어질리티위원회",
         "postId": "115573795",
         "mediaId": "198841604",
-        "postTitle": "12월 12일(토) MERRY TROPHY48 OPEN 기록",
+        "postTitle": "12월 12일(토)-13일(일) MERRY TROPHY48 OPEN 기록",
         "postUrl": "https://pf.kakao.com/_GptxdX/115573795",
         "publishedAt": "2026-12-12T13:43:12+09:00",
         "imageOrder": 2
@@ -161141,7 +161273,8 @@
         "asset-kakao-BfHUb-198860545",
         "asset-kakao-BfHUb-198862989",
         "asset-kakao-BfHUb-198865001",
-        "asset-kakao-BfHUb-198866739"
+        "asset-kakao-BfHUb-198866739",
+        "asset-kakao-BfHUb-199020022"
       ],
       "categoryIds": [
         "jpag_promotion"
@@ -161164,7 +161297,11 @@
       "courseMapIds": [
         "asset-kakao-GptxdX-198861562"
       ],
-      "resultIds": [],
+      "resultIds": [
+        "asset-kakao-GptxdX-199022029",
+        "asset-kakao-GptxdX-199022030",
+        "asset-kakao-GptxdX-199022031"
+      ],
       "categoryIds": [
         "jpag_ranking"
       ],
@@ -161174,7 +161311,9 @@
       "courseMapCategoryIds": [
         "jpag_ranking"
       ],
-      "resultCategoryIds": []
+      "resultCategoryIds": [
+        "jpag_ranking"
+      ]
     },
     {
       "eventId": "event-kakao-BfHUb-115511043-8dec24e998df",
@@ -169007,7 +169146,8 @@
         "asset-kakao-BfHUb-198860545",
         "asset-kakao-BfHUb-198862989",
         "asset-kakao-BfHUb-198865001",
-        "asset-kakao-BfHUb-198866739"
+        "asset-kakao-BfHUb-198866739",
+        "asset-kakao-BfHUb-199020022"
       ],
       "recordSelections": []
     },
@@ -169021,7 +169161,11 @@
       "courseMapIds": [
         "asset-kakao-GptxdX-198861562"
       ],
-      "resultIds": [],
+      "resultIds": [
+        "asset-kakao-GptxdX-199022031",
+        "asset-kakao-GptxdX-199022029",
+        "asset-kakao-GptxdX-199022030"
+      ],
       "recordSelections": []
     },
     {
@@ -177054,7 +177198,11 @@
         "asset-kakao-BfHUb-198860545",
         "asset-kakao-BfHUb-198862989",
         "asset-kakao-BfHUb-198865001",
-        "asset-kakao-BfHUb-198866739"
+        "asset-kakao-BfHUb-198866739",
+        "asset-kakao-BfHUb-199020022",
+        "asset-kakao-GptxdX-199022031",
+        "asset-kakao-GptxdX-199022029",
+        "asset-kakao-GptxdX-199022030"
       ],
       "unassignedAssetIds": []
     },
