@@ -137,6 +137,79 @@
       "url": "https://waldbow.com/agilityOpen.do"
     },
     {
+      "applicationEndAt": "2025-02-16T23:59:59",
+      "applicationStartAt": "2025-02-09T00:00:00",
+      "club": "한국어질리티연합",
+      "detailNotice": "접수 시작 시각 미기재. 경기 진행 상황에 따라 시간표가 일부 수정될 수 있습니다.",
+      "detailStatus": "detail_ready",
+      "endAt": "2025-03-01T18:00:00",
+      "eventType": "랭킹전",
+      "judge": [
+        "김민성",
+        "김란아"
+      ],
+      "location": "소노골프장",
+      "matchTypes": [
+        "점핑",
+        "어질리티",
+        "비기너",
+        "노비스",
+        "Final"
+      ],
+      "name": "LEEZ 삼일절 기념 어질리티 대회",
+      "startAt": "2025-03-01T08:00:00",
+      "url": "https://www.agility.kr/17/?bmode=view&idx=149481499&t=board",
+      "detailImages": [
+        "https://drive.google.com/uc?export=view&id=1UU-5Bs-5gXwQLGR7Ml2BfZ3UqTxy-QTv",
+        "https://drive.google.com/uc?export=view&id=1YkiX3ZnWaewqCfuVxtbXWDYHcbmqnAdh",
+        "https://drive.google.com/uc?export=view&id=1qkErjJhplS11J0wJCQPJcAE_ZRES5tKq",
+        "https://drive.google.com/uc?export=view&id=1-YL4IwTMz0mcqU6Uhr62390C30jsIZgE",
+        "https://drive.google.com/uc?export=view&id=1LIt9R7YhLFy68361yYn1nGTxYqXlZd8D",
+        "https://drive.google.com/uc?export=view&id=16b01AuDIBFq30CTFScRQ0ZKfQTQoYn1g",
+        "https://drive.google.com/uc?export=view&id=1MveJME9MC_L4r5Dbf45ldy_1qsdZ7lwH",
+        "https://drive.google.com/uc?export=view&id=1V9gCbuRO3cAEZU-QxwT9hNTttnqttcU6",
+        "https://drive.google.com/uc?export=view&id=1vCRwYyH7FSlVm7L8Dn_D2z3VvXjtGTcH",
+        "https://drive.google.com/uc?export=view&id=1ZWm9EkabtPj_5ocZM93pApmlCYUy3EsY",
+        "https://drive.google.com/uc?export=view&id=1ZO3SqDXxPjKd1-AgQq2Xuq2wfB1T3acd",
+        "https://drive.google.com/uc?export=view&id=1rNAaBcC1-uV6rkk9X67ggzKjpP4SIM1P"
+      ]
+    },
+    {
+      "applicationEndAt": "2025-02-16T23:59:59",
+      "applicationStartAt": "2025-02-09T00:00:00",
+      "club": "한국어질리티연합",
+      "detailNotice": "접수 시작 시각 미기재. 경기 진행 상황에 따라 시간표가 일부 수정될 수 있습니다.",
+      "detailStatus": "detail_ready",
+      "endAt": "2025-03-02T16:30:00",
+      "eventType": "승급전",
+      "judge": [
+        "이지훈"
+      ],
+      "location": "소노골프장",
+      "matchTypes": [
+        "LV1",
+        "LV2",
+        "LV3"
+      ],
+      "name": "KKF 승급전",
+      "startAt": "2025-03-02T08:00:00",
+      "url": "https://www.agility.kr/17/?bmode=view&idx=149481499&t=board",
+      "detailImages": [
+        "https://drive.google.com/uc?export=view&id=1UU-5Bs-5gXwQLGR7Ml2BfZ3UqTxy-QTv",
+        "https://drive.google.com/uc?export=view&id=1YkiX3ZnWaewqCfuVxtbXWDYHcbmqnAdh",
+        "https://drive.google.com/uc?export=view&id=1qkErjJhplS11J0wJCQPJcAE_ZRES5tKq",
+        "https://drive.google.com/uc?export=view&id=1-YL4IwTMz0mcqU6Uhr62390C30jsIZgE",
+        "https://drive.google.com/uc?export=view&id=1LIt9R7YhLFy68361yYn1nGTxYqXlZd8D",
+        "https://drive.google.com/uc?export=view&id=16b01AuDIBFq30CTFScRQ0ZKfQTQoYn1g",
+        "https://drive.google.com/uc?export=view&id=1MveJME9MC_L4r5Dbf45ldy_1qsdZ7lwH",
+        "https://drive.google.com/uc?export=view&id=1V9gCbuRO3cAEZU-QxwT9hNTttnqttcU6",
+        "https://drive.google.com/uc?export=view&id=1vCRwYyH7FSlVm7L8Dn_D2z3VvXjtGTcH",
+        "https://drive.google.com/uc?export=view&id=1ZWm9EkabtPj_5ocZM93pApmlCYUy3EsY",
+        "https://drive.google.com/uc?export=view&id=1ZO3SqDXxPjKd1-AgQq2Xuq2wfB1T3acd",
+        "https://drive.google.com/uc?export=view&id=1rNAaBcC1-uV6rkk9X67ggzKjpP4SIM1P"
+      ]
+    },
+    {
       "applicationEndAt": "2025-03-17T23:59:59",
       "applicationStartAt": "2025-03-09T00:00:00",
       "club": "발트바우",
