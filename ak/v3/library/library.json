@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "20261216.7",
-  "updatedAt": "2026-12-16T22:34:34+09:00",
+  "dataVersion": "20261219.1",
+  "updatedAt": "2026-12-19T01:25:52+09:00",
   "channels": [
     {
       "id": "_BfHUb",
@@ -56,6 +56,12 @@
       "name": "KAS",
       "url": "https://kscacs.com/records",
       "provider": "manual"
+    },
+    {
+      "id": "kkc",
+      "name": "한국애견협회",
+      "provider": "manual",
+      "url": "https://kkc.or.kr/261114_kkc-%EC%96%B4%EC%A7%88%EB%A6%AC%ED%8B%B0-%EC%B1%94%ED%94%BC%EC%96%B8%EC%8B%AD-%EC%B6%9C%EC%A7%84%EB%AA%A9%EB%A1%9D/"
     }
   ],
   "mapCategories": [
@@ -195,6 +201,15 @@
       "categoryIds": [
         "benov_ranking"
       ]
+    },
+    {
+      "name": "2026 KKC 어질리티 경기대회 & 2027 IFCS 국가대표 선발전",
+      "startDate": "2026-11-14",
+      "endDate": "2026-11-14",
+      "competitionGroup": "OTHER_EVENT",
+      "organizer": "한국애견협회",
+      "id": "event-calendar-afd73140459fcbf31230",
+      "categoryIds": []
     },
     {
       "id": "event-dongsa-kao-20261108",
@@ -6578,6 +6593,636 @@
         "publishedAt": "2026-11-14T12:50:11+09:00",
         "imageOrder": 2
       }
+    },
+    {
+      "id": "asset-entry-be66efb0060deb1aa171c4ab",
+      "kind": "entry_list",
+      "title": "261114_KKC 어질리티 챔피언십 출진목록 · 1",
+      "eventIds": [
+        "event-calendar-afd73140459fcbf31230"
+      ],
+      "mapCategories": [],
+      "notice": "첨부 파일을 다운로드하여 확인하시고, 아래 대회 시작 시간 및 장소를 반드시 확인해 주시기 바랍니다. 일시 : 2026년 11월 14일(토) 오전 8시 장소 : 충주 탄금공원 돌미로 앞 잔디광장 (충북 충주시 남한강로 40) 주차장 안내 https://naver.me/5Bc7Jo3b KKC 행사 안내 텐트, 테이블, 의자 등은 참가자가 직접 준비 및 설치해야 합니다. 임대 희망시 행사팀(02-2272-1426)으로 사전 요청 바랍니다. 📁 첨부파일 (1) 📄 261114_어질리티 출진목록.pdf",
+      "image": {
+        "url": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/889a58d2144aaf93bf19a97d7a5e7d7aa29f205a4205773089ce93681c56f6a1.png",
+        "thumbnailUrl": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/b4a251a116c58e98c4facc43c71a28c362bfbed8e723cc0d616288d4be7bfb10.webp",
+        "width": 1488,
+        "height": 2103,
+        "mimeType": "image/png"
+      },
+      "source": {
+        "provider": "manual",
+        "channelId": "kkc",
+        "channelName": "한국애견협회",
+        "postId": "wp-258296",
+        "mediaId": "page-01",
+        "postTitle": "261114_KKC 어질리티 챔피언십 출진목록",
+        "postUrl": "https://kkc.or.kr/261114_kkc-%EC%96%B4%EC%A7%88%EB%A6%AC%ED%8B%B0-%EC%B1%94%ED%94%BC%EC%96%B8%EC%8B%AD-%EC%B6%9C%EC%A7%84%EB%AA%A9%EB%A1%9D/",
+        "publishedAt": null,
+        "imageOrder": 1
+      },
+      "categoryIds": [],
+      "categoryScope": "unclassified"
+    },
+    {
+      "id": "asset-entry-b4e693e85d2edde27f718a11",
+      "kind": "entry_list",
+      "title": "261114_KKC 어질리티 챔피언십 출진목록 · 2",
+      "eventIds": [
+        "event-calendar-afd73140459fcbf31230"
+      ],
+      "mapCategories": [],
+      "notice": "첨부 파일을 다운로드하여 확인하시고, 아래 대회 시작 시간 및 장소를 반드시 확인해 주시기 바랍니다. 일시 : 2026년 11월 14일(토) 오전 8시 장소 : 충주 탄금공원 돌미로 앞 잔디광장 (충북 충주시 남한강로 40) 주차장 안내 https://naver.me/5Bc7Jo3b KKC 행사 안내 텐트, 테이블, 의자 등은 참가자가 직접 준비 및 설치해야 합니다. 임대 희망시 행사팀(02-2272-1426)으로 사전 요청 바랍니다. 📁 첨부파일 (1) 📄 261114_어질리티 출진목록.pdf",
+      "image": {
+        "url": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/51f953f239c1f5fa9f6af4f25efbfaca8043e78b545f95ffac263b8b076e9778.png",
+        "thumbnailUrl": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/2d92583714e56a8795ae7604fb711a635824a477e2a04f6e821e18747255d095.webp",
+        "width": 1488,
+        "height": 2103,
+        "mimeType": "image/png"
+      },
+      "source": {
+        "provider": "manual",
+        "channelId": "kkc",
+        "channelName": "한국애견협회",
+        "postId": "wp-258296",
+        "mediaId": "page-02",
+        "postTitle": "261114_KKC 어질리티 챔피언십 출진목록",
+        "postUrl": "https://kkc.or.kr/261114_kkc-%EC%96%B4%EC%A7%88%EB%A6%AC%ED%8B%B0-%EC%B1%94%ED%94%BC%EC%96%B8%EC%8B%AD-%EC%B6%9C%EC%A7%84%EB%AA%A9%EB%A1%9D/",
+        "publishedAt": null,
+        "imageOrder": 2
+      },
+      "categoryIds": [],
+      "categoryScope": "unclassified"
+    },
+    {
+      "id": "asset-entry-a0483310fbac51083a16ed15",
+      "kind": "entry_list",
+      "title": "261114_KKC 어질리티 챔피언십 출진목록 · 3",
+      "eventIds": [
+        "event-calendar-afd73140459fcbf31230"
+      ],
+      "mapCategories": [],
+      "notice": "첨부 파일을 다운로드하여 확인하시고, 아래 대회 시작 시간 및 장소를 반드시 확인해 주시기 바랍니다. 일시 : 2026년 11월 14일(토) 오전 8시 장소 : 충주 탄금공원 돌미로 앞 잔디광장 (충북 충주시 남한강로 40) 주차장 안내 https://naver.me/5Bc7Jo3b KKC 행사 안내 텐트, 테이블, 의자 등은 참가자가 직접 준비 및 설치해야 합니다. 임대 희망시 행사팀(02-2272-1426)으로 사전 요청 바랍니다. 📁 첨부파일 (1) 📄 261114_어질리티 출진목록.pdf",
+      "image": {
+        "url": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/a66791dfb3b8b60fb0f1a6bdc635dc2cde6f49f24d980ce20fffe452c3a3eafe.png",
+        "thumbnailUrl": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/122c9f3433047e8255ffd784a7a6e7d38f5c68b314d62f18cbb0db0370d8b84e.webp",
+        "width": 1488,
+        "height": 2103,
+        "mimeType": "image/png"
+      },
+      "source": {
+        "provider": "manual",
+        "channelId": "kkc",
+        "channelName": "한국애견협회",
+        "postId": "wp-258296",
+        "mediaId": "page-03",
+        "postTitle": "261114_KKC 어질리티 챔피언십 출진목록",
+        "postUrl": "https://kkc.or.kr/261114_kkc-%EC%96%B4%EC%A7%88%EB%A6%AC%ED%8B%B0-%EC%B1%94%ED%94%BC%EC%96%B8%EC%8B%AD-%EC%B6%9C%EC%A7%84%EB%AA%A9%EB%A1%9D/",
+        "publishedAt": null,
+        "imageOrder": 3
+      },
+      "categoryIds": [],
+      "categoryScope": "unclassified"
+    },
+    {
+      "id": "asset-entry-6bdb83fd4f779d73fee8d620",
+      "kind": "entry_list",
+      "title": "261114_KKC 어질리티 챔피언십 출진목록 · 4",
+      "eventIds": [
+        "event-calendar-afd73140459fcbf31230"
+      ],
+      "mapCategories": [],
+      "notice": "첨부 파일을 다운로드하여 확인하시고, 아래 대회 시작 시간 및 장소를 반드시 확인해 주시기 바랍니다. 일시 : 2026년 11월 14일(토) 오전 8시 장소 : 충주 탄금공원 돌미로 앞 잔디광장 (충북 충주시 남한강로 40) 주차장 안내 https://naver.me/5Bc7Jo3b KKC 행사 안내 텐트, 테이블, 의자 등은 참가자가 직접 준비 및 설치해야 합니다. 임대 희망시 행사팀(02-2272-1426)으로 사전 요청 바랍니다. 📁 첨부파일 (1) 📄 261114_어질리티 출진목록.pdf",
+      "image": {
+        "url": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/f88538b41ccf97d53f3d1f3694d591a695ee31038cb591825e71431f09023658.png",
+        "thumbnailUrl": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/1f83d6aa725a37a5cf9eb7d05a1c6296acbf842ec3144f56b52e6c2f4f0a7365.webp",
+        "width": 1488,
+        "height": 2103,
+        "mimeType": "image/png"
+      },
+      "source": {
+        "provider": "manual",
+        "channelId": "kkc",
+        "channelName": "한국애견협회",
+        "postId": "wp-258296",
+        "mediaId": "page-04",
+        "postTitle": "261114_KKC 어질리티 챔피언십 출진목록",
+        "postUrl": "https://kkc.or.kr/261114_kkc-%EC%96%B4%EC%A7%88%EB%A6%AC%ED%8B%B0-%EC%B1%94%ED%94%BC%EC%96%B8%EC%8B%AD-%EC%B6%9C%EC%A7%84%EB%AA%A9%EB%A1%9D/",
+        "publishedAt": null,
+        "imageOrder": 4
+      },
+      "categoryIds": [],
+      "categoryScope": "unclassified"
+    },
+    {
+      "id": "asset-entry-a55a3e8bb133010ccd795c36",
+      "kind": "entry_list",
+      "title": "261114_KKC 어질리티 챔피언십 출진목록 · 5",
+      "eventIds": [
+        "event-calendar-afd73140459fcbf31230"
+      ],
+      "mapCategories": [],
+      "notice": "첨부 파일을 다운로드하여 확인하시고, 아래 대회 시작 시간 및 장소를 반드시 확인해 주시기 바랍니다. 일시 : 2026년 11월 14일(토) 오전 8시 장소 : 충주 탄금공원 돌미로 앞 잔디광장 (충북 충주시 남한강로 40) 주차장 안내 https://naver.me/5Bc7Jo3b KKC 행사 안내 텐트, 테이블, 의자 등은 참가자가 직접 준비 및 설치해야 합니다. 임대 희망시 행사팀(02-2272-1426)으로 사전 요청 바랍니다. 📁 첨부파일 (1) 📄 261114_어질리티 출진목록.pdf",
+      "image": {
+        "url": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/dbdf1c8bcdd2f538f5bcb4d03d3f0deb695a881968220e44ace77c1351c025d6.png",
+        "thumbnailUrl": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/4bc3d76b0d7fe686478b15074f4cfd700a2b70434496931aa924ad5ae0b9ee9f.webp",
+        "width": 1488,
+        "height": 2103,
+        "mimeType": "image/png"
+      },
+      "source": {
+        "provider": "manual",
+        "channelId": "kkc",
+        "channelName": "한국애견협회",
+        "postId": "wp-258296",
+        "mediaId": "page-05",
+        "postTitle": "261114_KKC 어질리티 챔피언십 출진목록",
+        "postUrl": "https://kkc.or.kr/261114_kkc-%EC%96%B4%EC%A7%88%EB%A6%AC%ED%8B%B0-%EC%B1%94%ED%94%BC%EC%96%B8%EC%8B%AD-%EC%B6%9C%EC%A7%84%EB%AA%A9%EB%A1%9D/",
+        "publishedAt": null,
+        "imageOrder": 5
+      },
+      "categoryIds": [],
+      "categoryScope": "unclassified"
+    },
+    {
+      "id": "asset-entry-df5115c5ed08addd936b5205",
+      "kind": "entry_list",
+      "title": "261114_KKC 어질리티 챔피언십 출진목록 · 6",
+      "eventIds": [
+        "event-calendar-afd73140459fcbf31230"
+      ],
+      "mapCategories": [],
+      "notice": "첨부 파일을 다운로드하여 확인하시고, 아래 대회 시작 시간 및 장소를 반드시 확인해 주시기 바랍니다. 일시 : 2026년 11월 14일(토) 오전 8시 장소 : 충주 탄금공원 돌미로 앞 잔디광장 (충북 충주시 남한강로 40) 주차장 안내 https://naver.me/5Bc7Jo3b KKC 행사 안내 텐트, 테이블, 의자 등은 참가자가 직접 준비 및 설치해야 합니다. 임대 희망시 행사팀(02-2272-1426)으로 사전 요청 바랍니다. 📁 첨부파일 (1) 📄 261114_어질리티 출진목록.pdf",
+      "image": {
+        "url": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/cddf1c6cbd05d9b774fe2dbc5613bcb93c8b9b9b2e959d7b28e8115f9e2ecfe1.png",
+        "thumbnailUrl": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/bc271abb8abfbc1da1f937f5bb5bb603628b39841617a38d4320157fae5721d3.webp",
+        "width": 1488,
+        "height": 2103,
+        "mimeType": "image/png"
+      },
+      "source": {
+        "provider": "manual",
+        "channelId": "kkc",
+        "channelName": "한국애견협회",
+        "postId": "wp-258296",
+        "mediaId": "page-06",
+        "postTitle": "261114_KKC 어질리티 챔피언십 출진목록",
+        "postUrl": "https://kkc.or.kr/261114_kkc-%EC%96%B4%EC%A7%88%EB%A6%AC%ED%8B%B0-%EC%B1%94%ED%94%BC%EC%96%B8%EC%8B%AD-%EC%B6%9C%EC%A7%84%EB%AA%A9%EB%A1%9D/",
+        "publishedAt": null,
+        "imageOrder": 6
+      },
+      "categoryIds": [],
+      "categoryScope": "unclassified"
+    },
+    {
+      "id": "asset-entry-b0c32ce42ed79245c62a9a30",
+      "kind": "entry_list",
+      "title": "261114_KKC 어질리티 챔피언십 출진목록 · 7",
+      "eventIds": [
+        "event-calendar-afd73140459fcbf31230"
+      ],
+      "mapCategories": [],
+      "notice": "첨부 파일을 다운로드하여 확인하시고, 아래 대회 시작 시간 및 장소를 반드시 확인해 주시기 바랍니다. 일시 : 2026년 11월 14일(토) 오전 8시 장소 : 충주 탄금공원 돌미로 앞 잔디광장 (충북 충주시 남한강로 40) 주차장 안내 https://naver.me/5Bc7Jo3b KKC 행사 안내 텐트, 테이블, 의자 등은 참가자가 직접 준비 및 설치해야 합니다. 임대 희망시 행사팀(02-2272-1426)으로 사전 요청 바랍니다. 📁 첨부파일 (1) 📄 261114_어질리티 출진목록.pdf",
+      "image": {
+        "url": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/a21f3e36d3c37ca79c21331498a10f790a5148a25ae10ab4a8102f00e24d67c4.png",
+        "thumbnailUrl": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/6bccf6b92eafeb8be937a6dd525a661f8b0d30c6794f07004f3096068b06c8aa.webp",
+        "width": 1488,
+        "height": 2103,
+        "mimeType": "image/png"
+      },
+      "source": {
+        "provider": "manual",
+        "channelId": "kkc",
+        "channelName": "한국애견협회",
+        "postId": "wp-258296",
+        "mediaId": "page-07",
+        "postTitle": "261114_KKC 어질리티 챔피언십 출진목록",
+        "postUrl": "https://kkc.or.kr/261114_kkc-%EC%96%B4%EC%A7%88%EB%A6%AC%ED%8B%B0-%EC%B1%94%ED%94%BC%EC%96%B8%EC%8B%AD-%EC%B6%9C%EC%A7%84%EB%AA%A9%EB%A1%9D/",
+        "publishedAt": null,
+        "imageOrder": 7
+      },
+      "categoryIds": [],
+      "categoryScope": "unclassified"
+    },
+    {
+      "id": "asset-entry-d36a60efc449033227ea456f",
+      "kind": "entry_list",
+      "title": "261114_KKC 어질리티 챔피언십 출진목록 · 8",
+      "eventIds": [
+        "event-calendar-afd73140459fcbf31230"
+      ],
+      "mapCategories": [],
+      "notice": "첨부 파일을 다운로드하여 확인하시고, 아래 대회 시작 시간 및 장소를 반드시 확인해 주시기 바랍니다. 일시 : 2026년 11월 14일(토) 오전 8시 장소 : 충주 탄금공원 돌미로 앞 잔디광장 (충북 충주시 남한강로 40) 주차장 안내 https://naver.me/5Bc7Jo3b KKC 행사 안내 텐트, 테이블, 의자 등은 참가자가 직접 준비 및 설치해야 합니다. 임대 희망시 행사팀(02-2272-1426)으로 사전 요청 바랍니다. 📁 첨부파일 (1) 📄 261114_어질리티 출진목록.pdf",
+      "image": {
+        "url": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/14eb486cf204f1ad76fd5af62811dc273b5d66e3e5d65454c9c874cb8c709ec2.png",
+        "thumbnailUrl": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/490da968dbf1749fcb4583b5a90a8e04a6a85cd78fe67accbb06fc71d3a1602c.webp",
+        "width": 1488,
+        "height": 2103,
+        "mimeType": "image/png"
+      },
+      "source": {
+        "provider": "manual",
+        "channelId": "kkc",
+        "channelName": "한국애견협회",
+        "postId": "wp-258296",
+        "mediaId": "page-08",
+        "postTitle": "261114_KKC 어질리티 챔피언십 출진목록",
+        "postUrl": "https://kkc.or.kr/261114_kkc-%EC%96%B4%EC%A7%88%EB%A6%AC%ED%8B%B0-%EC%B1%94%ED%94%BC%EC%96%B8%EC%8B%AD-%EC%B6%9C%EC%A7%84%EB%AA%A9%EB%A1%9D/",
+        "publishedAt": null,
+        "imageOrder": 8
+      },
+      "categoryIds": [],
+      "categoryScope": "unclassified"
+    },
+    {
+      "id": "asset-entry-ffce4abfd2d66e24875f7b99",
+      "kind": "entry_list",
+      "title": "261114_KKC 어질리티 챔피언십 출진목록 · 9",
+      "eventIds": [
+        "event-calendar-afd73140459fcbf31230"
+      ],
+      "mapCategories": [],
+      "notice": "첨부 파일을 다운로드하여 확인하시고, 아래 대회 시작 시간 및 장소를 반드시 확인해 주시기 바랍니다. 일시 : 2026년 11월 14일(토) 오전 8시 장소 : 충주 탄금공원 돌미로 앞 잔디광장 (충북 충주시 남한강로 40) 주차장 안내 https://naver.me/5Bc7Jo3b KKC 행사 안내 텐트, 테이블, 의자 등은 참가자가 직접 준비 및 설치해야 합니다. 임대 희망시 행사팀(02-2272-1426)으로 사전 요청 바랍니다. 📁 첨부파일 (1) 📄 261114_어질리티 출진목록.pdf",
+      "image": {
+        "url": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/000d7c58e64b14cd33e20c72f4d05973da461aab5db217efad4b2b733541f2d9.png",
+        "thumbnailUrl": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/bbe30bcc601795ad1fd605eec18cb919e9ec2456291d51798f05193bc8601a8f.webp",
+        "width": 1488,
+        "height": 2103,
+        "mimeType": "image/png"
+      },
+      "source": {
+        "provider": "manual",
+        "channelId": "kkc",
+        "channelName": "한국애견협회",
+        "postId": "wp-258296",
+        "mediaId": "page-09",
+        "postTitle": "261114_KKC 어질리티 챔피언십 출진목록",
+        "postUrl": "https://kkc.or.kr/261114_kkc-%EC%96%B4%EC%A7%88%EB%A6%AC%ED%8B%B0-%EC%B1%94%ED%94%BC%EC%96%B8%EC%8B%AD-%EC%B6%9C%EC%A7%84%EB%AA%A9%EB%A1%9D/",
+        "publishedAt": null,
+        "imageOrder": 9
+      },
+      "categoryIds": [],
+      "categoryScope": "unclassified"
+    },
+    {
+      "id": "asset-entry-93102d9fae5126a6b316d04b",
+      "kind": "entry_list",
+      "title": "261114_KKC 어질리티 챔피언십 출진목록 · 10",
+      "eventIds": [
+        "event-calendar-afd73140459fcbf31230"
+      ],
+      "mapCategories": [],
+      "notice": "첨부 파일을 다운로드하여 확인하시고, 아래 대회 시작 시간 및 장소를 반드시 확인해 주시기 바랍니다. 일시 : 2026년 11월 14일(토) 오전 8시 장소 : 충주 탄금공원 돌미로 앞 잔디광장 (충북 충주시 남한강로 40) 주차장 안내 https://naver.me/5Bc7Jo3b KKC 행사 안내 텐트, 테이블, 의자 등은 참가자가 직접 준비 및 설치해야 합니다. 임대 희망시 행사팀(02-2272-1426)으로 사전 요청 바랍니다. 📁 첨부파일 (1) 📄 261114_어질리티 출진목록.pdf",
+      "image": {
+        "url": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/90a2803787decba4209c10746d56543dccd6af7f0a036e80fdcb5b7b4d107cb8.png",
+        "thumbnailUrl": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/28f6dddd2175d2dd5d5c9685df7913cb094f8aa2daccdb09d8f49c85b8d7070f.webp",
+        "width": 1488,
+        "height": 2103,
+        "mimeType": "image/png"
+      },
+      "source": {
+        "provider": "manual",
+        "channelId": "kkc",
+        "channelName": "한국애견협회",
+        "postId": "wp-258296",
+        "mediaId": "page-10",
+        "postTitle": "261114_KKC 어질리티 챔피언십 출진목록",
+        "postUrl": "https://kkc.or.kr/261114_kkc-%EC%96%B4%EC%A7%88%EB%A6%AC%ED%8B%B0-%EC%B1%94%ED%94%BC%EC%96%B8%EC%8B%AD-%EC%B6%9C%EC%A7%84%EB%AA%A9%EB%A1%9D/",
+        "publishedAt": null,
+        "imageOrder": 10
+      },
+      "categoryIds": [],
+      "categoryScope": "unclassified"
+    },
+    {
+      "id": "asset-entry-c0eae8300ca5537831bbc1c1",
+      "kind": "entry_list",
+      "title": "261114_KKC 어질리티 챔피언십 출진목록 · 11",
+      "eventIds": [
+        "event-calendar-afd73140459fcbf31230"
+      ],
+      "mapCategories": [],
+      "notice": "첨부 파일을 다운로드하여 확인하시고, 아래 대회 시작 시간 및 장소를 반드시 확인해 주시기 바랍니다. 일시 : 2026년 11월 14일(토) 오전 8시 장소 : 충주 탄금공원 돌미로 앞 잔디광장 (충북 충주시 남한강로 40) 주차장 안내 https://naver.me/5Bc7Jo3b KKC 행사 안내 텐트, 테이블, 의자 등은 참가자가 직접 준비 및 설치해야 합니다. 임대 희망시 행사팀(02-2272-1426)으로 사전 요청 바랍니다. 📁 첨부파일 (1) 📄 261114_어질리티 출진목록.pdf",
+      "image": {
+        "url": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/1cc27847c57d8032290eddef0f199be9dbcc10f628b766d925e03b0a87eeb14f.png",
+        "thumbnailUrl": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/b894c75b1d88ac145344ecee6e11bcdc76e24a4ecd7d17bba737297ce487457f.webp",
+        "width": 1488,
+        "height": 2103,
+        "mimeType": "image/png"
+      },
+      "source": {
+        "provider": "manual",
+        "channelId": "kkc",
+        "channelName": "한국애견협회",
+        "postId": "wp-258296",
+        "mediaId": "page-11",
+        "postTitle": "261114_KKC 어질리티 챔피언십 출진목록",
+        "postUrl": "https://kkc.or.kr/261114_kkc-%EC%96%B4%EC%A7%88%EB%A6%AC%ED%8B%B0-%EC%B1%94%ED%94%BC%EC%96%B8%EC%8B%AD-%EC%B6%9C%EC%A7%84%EB%AA%A9%EB%A1%9D/",
+        "publishedAt": null,
+        "imageOrder": 11
+      },
+      "categoryIds": [],
+      "categoryScope": "unclassified"
+    },
+    {
+      "id": "asset-entry-4f43cd7d1bc1469275437a7e",
+      "kind": "entry_list",
+      "title": "261114_KKC 어질리티 챔피언십 출진목록 · 12",
+      "eventIds": [
+        "event-calendar-afd73140459fcbf31230"
+      ],
+      "mapCategories": [],
+      "notice": "첨부 파일을 다운로드하여 확인하시고, 아래 대회 시작 시간 및 장소를 반드시 확인해 주시기 바랍니다. 일시 : 2026년 11월 14일(토) 오전 8시 장소 : 충주 탄금공원 돌미로 앞 잔디광장 (충북 충주시 남한강로 40) 주차장 안내 https://naver.me/5Bc7Jo3b KKC 행사 안내 텐트, 테이블, 의자 등은 참가자가 직접 준비 및 설치해야 합니다. 임대 희망시 행사팀(02-2272-1426)으로 사전 요청 바랍니다. 📁 첨부파일 (1) 📄 261114_어질리티 출진목록.pdf",
+      "image": {
+        "url": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/91123489a09b9798d97851bcda12ac1d9f2b095242465975cf42d7e31df6390e.png",
+        "thumbnailUrl": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/fdbfa02c2604bf2f4b45ad2257a0358d6dbb061ab299bd8a245b261109b8adff.webp",
+        "width": 1488,
+        "height": 2103,
+        "mimeType": "image/png"
+      },
+      "source": {
+        "provider": "manual",
+        "channelId": "kkc",
+        "channelName": "한국애견협회",
+        "postId": "wp-258296",
+        "mediaId": "page-12",
+        "postTitle": "261114_KKC 어질리티 챔피언십 출진목록",
+        "postUrl": "https://kkc.or.kr/261114_kkc-%EC%96%B4%EC%A7%88%EB%A6%AC%ED%8B%B0-%EC%B1%94%ED%94%BC%EC%96%B8%EC%8B%AD-%EC%B6%9C%EC%A7%84%EB%AA%A9%EB%A1%9D/",
+        "publishedAt": null,
+        "imageOrder": 12
+      },
+      "categoryIds": [],
+      "categoryScope": "unclassified"
+    },
+    {
+      "id": "asset-entry-c62501e124e5b99d487de81c",
+      "kind": "entry_list",
+      "title": "261114_KKC 어질리티 챔피언십 출진목록 · 13",
+      "eventIds": [
+        "event-calendar-afd73140459fcbf31230"
+      ],
+      "mapCategories": [],
+      "notice": "첨부 파일을 다운로드하여 확인하시고, 아래 대회 시작 시간 및 장소를 반드시 확인해 주시기 바랍니다. 일시 : 2026년 11월 14일(토) 오전 8시 장소 : 충주 탄금공원 돌미로 앞 잔디광장 (충북 충주시 남한강로 40) 주차장 안내 https://naver.me/5Bc7Jo3b KKC 행사 안내 텐트, 테이블, 의자 등은 참가자가 직접 준비 및 설치해야 합니다. 임대 희망시 행사팀(02-2272-1426)으로 사전 요청 바랍니다. 📁 첨부파일 (1) 📄 261114_어질리티 출진목록.pdf",
+      "image": {
+        "url": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/40b4c63e79a8c59dfbcceed379c5958f6c1944e7e1dc8ac4fea3e3684bda3643.png",
+        "thumbnailUrl": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/351033ef941542fc7944a3c5035dd403c8442d88b977ae9ab458a3cc34f3bae2.webp",
+        "width": 1488,
+        "height": 2103,
+        "mimeType": "image/png"
+      },
+      "source": {
+        "provider": "manual",
+        "channelId": "kkc",
+        "channelName": "한국애견협회",
+        "postId": "wp-258296",
+        "mediaId": "page-13",
+        "postTitle": "261114_KKC 어질리티 챔피언십 출진목록",
+        "postUrl": "https://kkc.or.kr/261114_kkc-%EC%96%B4%EC%A7%88%EB%A6%AC%ED%8B%B0-%EC%B1%94%ED%94%BC%EC%96%B8%EC%8B%AD-%EC%B6%9C%EC%A7%84%EB%AA%A9%EB%A1%9D/",
+        "publishedAt": null,
+        "imageOrder": 13
+      },
+      "categoryIds": [],
+      "categoryScope": "unclassified"
+    },
+    {
+      "id": "asset-entry-fc007520db32d5f129ab5483",
+      "kind": "entry_list",
+      "title": "261114_KKC 어질리티 챔피언십 출진목록 · 14",
+      "eventIds": [
+        "event-calendar-afd73140459fcbf31230"
+      ],
+      "mapCategories": [],
+      "notice": "첨부 파일을 다운로드하여 확인하시고, 아래 대회 시작 시간 및 장소를 반드시 확인해 주시기 바랍니다. 일시 : 2026년 11월 14일(토) 오전 8시 장소 : 충주 탄금공원 돌미로 앞 잔디광장 (충북 충주시 남한강로 40) 주차장 안내 https://naver.me/5Bc7Jo3b KKC 행사 안내 텐트, 테이블, 의자 등은 참가자가 직접 준비 및 설치해야 합니다. 임대 희망시 행사팀(02-2272-1426)으로 사전 요청 바랍니다. 📁 첨부파일 (1) 📄 261114_어질리티 출진목록.pdf",
+      "image": {
+        "url": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/1249560038d912b2ac2e0a19cc1dda48739ad1f45474b4228322866eb7e63711.png",
+        "thumbnailUrl": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/e42629bf91ed516e0fcb430632fec3dbfec81093f81a0e725252dce693a26cdd.webp",
+        "width": 1488,
+        "height": 2103,
+        "mimeType": "image/png"
+      },
+      "source": {
+        "provider": "manual",
+        "channelId": "kkc",
+        "channelName": "한국애견협회",
+        "postId": "wp-258296",
+        "mediaId": "page-14",
+        "postTitle": "261114_KKC 어질리티 챔피언십 출진목록",
+        "postUrl": "https://kkc.or.kr/261114_kkc-%EC%96%B4%EC%A7%88%EB%A6%AC%ED%8B%B0-%EC%B1%94%ED%94%BC%EC%96%B8%EC%8B%AD-%EC%B6%9C%EC%A7%84%EB%AA%A9%EB%A1%9D/",
+        "publishedAt": null,
+        "imageOrder": 14
+      },
+      "categoryIds": [],
+      "categoryScope": "unclassified"
+    },
+    {
+      "id": "asset-entry-2ebc6ce9ff9476cf0d3f13e7",
+      "kind": "entry_list",
+      "title": "261114_KKC 어질리티 챔피언십 출진목록 · 15",
+      "eventIds": [
+        "event-calendar-afd73140459fcbf31230"
+      ],
+      "mapCategories": [],
+      "notice": "첨부 파일을 다운로드하여 확인하시고, 아래 대회 시작 시간 및 장소를 반드시 확인해 주시기 바랍니다. 일시 : 2026년 11월 14일(토) 오전 8시 장소 : 충주 탄금공원 돌미로 앞 잔디광장 (충북 충주시 남한강로 40) 주차장 안내 https://naver.me/5Bc7Jo3b KKC 행사 안내 텐트, 테이블, 의자 등은 참가자가 직접 준비 및 설치해야 합니다. 임대 희망시 행사팀(02-2272-1426)으로 사전 요청 바랍니다. 📁 첨부파일 (1) 📄 261114_어질리티 출진목록.pdf",
+      "image": {
+        "url": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/b431b3a3f7e27dc29d7468361474d8ba0b4ef6cae278788bc32f37b5c7da3c93.png",
+        "thumbnailUrl": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/2f13c806a31c68622a651813c756e93be672d65613823c676edfcebab2aea388.webp",
+        "width": 1488,
+        "height": 2103,
+        "mimeType": "image/png"
+      },
+      "source": {
+        "provider": "manual",
+        "channelId": "kkc",
+        "channelName": "한국애견협회",
+        "postId": "wp-258296",
+        "mediaId": "page-15",
+        "postTitle": "261114_KKC 어질리티 챔피언십 출진목록",
+        "postUrl": "https://kkc.or.kr/261114_kkc-%EC%96%B4%EC%A7%88%EB%A6%AC%ED%8B%B0-%EC%B1%94%ED%94%BC%EC%96%B8%EC%8B%AD-%EC%B6%9C%EC%A7%84%EB%AA%A9%EB%A1%9D/",
+        "publishedAt": null,
+        "imageOrder": 15
+      },
+      "categoryIds": [],
+      "categoryScope": "unclassified"
+    },
+    {
+      "id": "asset-entry-f5c841a4e5da15a6c3255d13",
+      "kind": "entry_list",
+      "title": "261114_KKC 어질리티 챔피언십 출진목록 · 16",
+      "eventIds": [
+        "event-calendar-afd73140459fcbf31230"
+      ],
+      "mapCategories": [],
+      "notice": "첨부 파일을 다운로드하여 확인하시고, 아래 대회 시작 시간 및 장소를 반드시 확인해 주시기 바랍니다. 일시 : 2026년 11월 14일(토) 오전 8시 장소 : 충주 탄금공원 돌미로 앞 잔디광장 (충북 충주시 남한강로 40) 주차장 안내 https://naver.me/5Bc7Jo3b KKC 행사 안내 텐트, 테이블, 의자 등은 참가자가 직접 준비 및 설치해야 합니다. 임대 희망시 행사팀(02-2272-1426)으로 사전 요청 바랍니다. 📁 첨부파일 (1) 📄 261114_어질리티 출진목록.pdf",
+      "image": {
+        "url": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/b92fbc282eee7cecf396ef6bbc63a22d7c13a5efef397b277579db0f4ba7c604.png",
+        "thumbnailUrl": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/b3892908452c75ef4c655d9fc8f32d04a075e97081e6213bcdce64db16c97993.webp",
+        "width": 1488,
+        "height": 2103,
+        "mimeType": "image/png"
+      },
+      "source": {
+        "provider": "manual",
+        "channelId": "kkc",
+        "channelName": "한국애견협회",
+        "postId": "wp-258296",
+        "mediaId": "page-16",
+        "postTitle": "261114_KKC 어질리티 챔피언십 출진목록",
+        "postUrl": "https://kkc.or.kr/261114_kkc-%EC%96%B4%EC%A7%88%EB%A6%AC%ED%8B%B0-%EC%B1%94%ED%94%BC%EC%96%B8%EC%8B%AD-%EC%B6%9C%EC%A7%84%EB%AA%A9%EB%A1%9D/",
+        "publishedAt": null,
+        "imageOrder": 16
+      },
+      "categoryIds": [],
+      "categoryScope": "unclassified"
+    },
+    {
+      "id": "asset-entry-11ad5e809e0c4a422fe47d0d",
+      "kind": "entry_list",
+      "title": "261114_KKC 어질리티 챔피언십 출진목록 · 17",
+      "eventIds": [
+        "event-calendar-afd73140459fcbf31230"
+      ],
+      "mapCategories": [],
+      "notice": "첨부 파일을 다운로드하여 확인하시고, 아래 대회 시작 시간 및 장소를 반드시 확인해 주시기 바랍니다. 일시 : 2026년 11월 14일(토) 오전 8시 장소 : 충주 탄금공원 돌미로 앞 잔디광장 (충북 충주시 남한강로 40) 주차장 안내 https://naver.me/5Bc7Jo3b KKC 행사 안내 텐트, 테이블, 의자 등은 참가자가 직접 준비 및 설치해야 합니다. 임대 희망시 행사팀(02-2272-1426)으로 사전 요청 바랍니다. 📁 첨부파일 (1) 📄 261114_어질리티 출진목록.pdf",
+      "image": {
+        "url": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/08e453e2c10f6c074a8d59cc480261514110aacd7bced3a423c500270fb84ab1.png",
+        "thumbnailUrl": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/f9cadcb4902cd61114496593dd57d11687c78946960e757e0cefb201cb31c863.webp",
+        "width": 1488,
+        "height": 2103,
+        "mimeType": "image/png"
+      },
+      "source": {
+        "provider": "manual",
+        "channelId": "kkc",
+        "channelName": "한국애견협회",
+        "postId": "wp-258296",
+        "mediaId": "page-17",
+        "postTitle": "261114_KKC 어질리티 챔피언십 출진목록",
+        "postUrl": "https://kkc.or.kr/261114_kkc-%EC%96%B4%EC%A7%88%EB%A6%AC%ED%8B%B0-%EC%B1%94%ED%94%BC%EC%96%B8%EC%8B%AD-%EC%B6%9C%EC%A7%84%EB%AA%A9%EB%A1%9D/",
+        "publishedAt": null,
+        "imageOrder": 17
+      },
+      "categoryIds": [],
+      "categoryScope": "unclassified"
+    },
+    {
+      "id": "asset-entry-c37ae256695277a61b2c12c7",
+      "kind": "entry_list",
+      "title": "261114_KKC 어질리티 챔피언십 출진목록 · 18",
+      "eventIds": [
+        "event-calendar-afd73140459fcbf31230"
+      ],
+      "mapCategories": [],
+      "notice": "첨부 파일을 다운로드하여 확인하시고, 아래 대회 시작 시간 및 장소를 반드시 확인해 주시기 바랍니다. 일시 : 2026년 11월 14일(토) 오전 8시 장소 : 충주 탄금공원 돌미로 앞 잔디광장 (충북 충주시 남한강로 40) 주차장 안내 https://naver.me/5Bc7Jo3b KKC 행사 안내 텐트, 테이블, 의자 등은 참가자가 직접 준비 및 설치해야 합니다. 임대 희망시 행사팀(02-2272-1426)으로 사전 요청 바랍니다. 📁 첨부파일 (1) 📄 261114_어질리티 출진목록.pdf",
+      "image": {
+        "url": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/d27549729a045a3d4cbbac1287a9246361aa4a64c783d7567b994af2d645cb4a.png",
+        "thumbnailUrl": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/d42402b9ae1ed2a653d81422823cd594104a4938cdc9012bfe1f9329e0d9fd24.webp",
+        "width": 1488,
+        "height": 2103,
+        "mimeType": "image/png"
+      },
+      "source": {
+        "provider": "manual",
+        "channelId": "kkc",
+        "channelName": "한국애견협회",
+        "postId": "wp-258296",
+        "mediaId": "page-18",
+        "postTitle": "261114_KKC 어질리티 챔피언십 출진목록",
+        "postUrl": "https://kkc.or.kr/261114_kkc-%EC%96%B4%EC%A7%88%EB%A6%AC%ED%8B%B0-%EC%B1%94%ED%94%BC%EC%96%B8%EC%8B%AD-%EC%B6%9C%EC%A7%84%EB%AA%A9%EB%A1%9D/",
+        "publishedAt": null,
+        "imageOrder": 18
+      },
+      "categoryIds": [],
+      "categoryScope": "unclassified"
+    },
+    {
+      "id": "asset-entry-b33ed8c2071a5a578fed3083",
+      "kind": "entry_list",
+      "title": "261114_KKC 어질리티 챔피언십 출진목록 · 19",
+      "eventIds": [
+        "event-calendar-afd73140459fcbf31230"
+      ],
+      "mapCategories": [],
+      "notice": "첨부 파일을 다운로드하여 확인하시고, 아래 대회 시작 시간 및 장소를 반드시 확인해 주시기 바랍니다. 일시 : 2026년 11월 14일(토) 오전 8시 장소 : 충주 탄금공원 돌미로 앞 잔디광장 (충북 충주시 남한강로 40) 주차장 안내 https://naver.me/5Bc7Jo3b KKC 행사 안내 텐트, 테이블, 의자 등은 참가자가 직접 준비 및 설치해야 합니다. 임대 희망시 행사팀(02-2272-1426)으로 사전 요청 바랍니다. 📁 첨부파일 (1) 📄 261114_어질리티 출진목록.pdf",
+      "image": {
+        "url": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/c7d194ae53ecc872f6cc05f14d28c71cd543ad395b332be1fe7123e7351daed9.png",
+        "thumbnailUrl": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/13e105b6b29cb92c4e02e71919bf73dd6fa313120b2690499639822241549a9d.webp",
+        "width": 1488,
+        "height": 2103,
+        "mimeType": "image/png"
+      },
+      "source": {
+        "provider": "manual",
+        "channelId": "kkc",
+        "channelName": "한국애견협회",
+        "postId": "wp-258296",
+        "mediaId": "page-19",
+        "postTitle": "261114_KKC 어질리티 챔피언십 출진목록",
+        "postUrl": "https://kkc.or.kr/261114_kkc-%EC%96%B4%EC%A7%88%EB%A6%AC%ED%8B%B0-%EC%B1%94%ED%94%BC%EC%96%B8%EC%8B%AD-%EC%B6%9C%EC%A7%84%EB%AA%A9%EB%A1%9D/",
+        "publishedAt": null,
+        "imageOrder": 19
+      },
+      "categoryIds": [],
+      "categoryScope": "unclassified"
+    },
+    {
+      "id": "asset-entry-734064f08d1d5c71ce03c2d3",
+      "kind": "entry_list",
+      "title": "261114_KKC 어질리티 챔피언십 출진목록 · 20",
+      "eventIds": [
+        "event-calendar-afd73140459fcbf31230"
+      ],
+      "mapCategories": [],
+      "notice": "첨부 파일을 다운로드하여 확인하시고, 아래 대회 시작 시간 및 장소를 반드시 확인해 주시기 바랍니다. 일시 : 2026년 11월 14일(토) 오전 8시 장소 : 충주 탄금공원 돌미로 앞 잔디광장 (충북 충주시 남한강로 40) 주차장 안내 https://naver.me/5Bc7Jo3b KKC 행사 안내 텐트, 테이블, 의자 등은 참가자가 직접 준비 및 설치해야 합니다. 임대 희망시 행사팀(02-2272-1426)으로 사전 요청 바랍니다. 📁 첨부파일 (1) 📄 261114_어질리티 출진목록.pdf",
+      "image": {
+        "url": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/b20e7d9d7a3fb07d0e08adba669d7023f922ef1efd79311953321854561946d0.png",
+        "thumbnailUrl": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/2012c622984c140eaa0c6e12e8f6176ab55dff4e81a432a9ea0ab9cba5ca7803.webp",
+        "width": 1488,
+        "height": 2103,
+        "mimeType": "image/png"
+      },
+      "source": {
+        "provider": "manual",
+        "channelId": "kkc",
+        "channelName": "한국애견협회",
+        "postId": "wp-258296",
+        "mediaId": "page-20",
+        "postTitle": "261114_KKC 어질리티 챔피언십 출진목록",
+        "postUrl": "https://kkc.or.kr/261114_kkc-%EC%96%B4%EC%A7%88%EB%A6%AC%ED%8B%B0-%EC%B1%94%ED%94%BC%EC%96%B8%EC%8B%AD-%EC%B6%9C%EC%A7%84%EB%AA%A9%EB%A1%9D/",
+        "publishedAt": null,
+        "imageOrder": 20
+      },
+      "categoryIds": [],
+      "categoryScope": "unclassified"
+    },
+    {
+      "id": "asset-entry-e3af0f5842e5b61192728ca3",
+      "kind": "entry_list",
+      "title": "261114_KKC 어질리티 챔피언십 출진목록 · 21",
+      "eventIds": [
+        "event-calendar-afd73140459fcbf31230"
+      ],
+      "mapCategories": [],
+      "notice": "첨부 파일을 다운로드하여 확인하시고, 아래 대회 시작 시간 및 장소를 반드시 확인해 주시기 바랍니다. 일시 : 2026년 11월 14일(토) 오전 8시 장소 : 충주 탄금공원 돌미로 앞 잔디광장 (충북 충주시 남한강로 40) 주차장 안내 https://naver.me/5Bc7Jo3b KKC 행사 안내 텐트, 테이블, 의자 등은 참가자가 직접 준비 및 설치해야 합니다. 임대 희망시 행사팀(02-2272-1426)으로 사전 요청 바랍니다. 📁 첨부파일 (1) 📄 261114_어질리티 출진목록.pdf",
+      "image": {
+        "url": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/a9c2ed1768285425609a08425a28796f43220560935eb62b15616c8a0542ef50.png",
+        "thumbnailUrl": "https://daltiapp.github.io/library-media/entries/kkc/wp-258296/e0664e2b7d5b209ed175542c6f103e9af7400881edc1a744b8e4dc7a023d2406.webp",
+        "width": 1488,
+        "height": 2103,
+        "mimeType": "image/png"
+      },
+      "source": {
+        "provider": "manual",
+        "channelId": "kkc",
+        "channelName": "한국애견협회",
+        "postId": "wp-258296",
+        "mediaId": "page-21",
+        "postTitle": "261114_KKC 어질리티 챔피언십 출진목록",
+        "postUrl": "https://kkc.or.kr/261114_kkc-%EC%96%B4%EC%A7%88%EB%A6%AC%ED%8B%B0-%EC%B1%94%ED%94%BC%EC%96%B8%EC%8B%AD-%EC%B6%9C%EC%A7%84%EB%AA%A9%EB%A1%9D/",
+        "publishedAt": null,
+        "imageOrder": 21
+      },
+      "categoryIds": [],
+      "categoryScope": "unclassified"
     },
     {
       "id": "asset-dongsa-240-page-09",
@@ -161542,6 +162187,38 @@
       ]
     },
     {
+      "eventId": "event-calendar-afd73140459fcbf31230",
+      "entryListIds": [
+        "asset-entry-11ad5e809e0c4a422fe47d0d",
+        "asset-entry-2ebc6ce9ff9476cf0d3f13e7",
+        "asset-entry-4f43cd7d1bc1469275437a7e",
+        "asset-entry-6bdb83fd4f779d73fee8d620",
+        "asset-entry-734064f08d1d5c71ce03c2d3",
+        "asset-entry-93102d9fae5126a6b316d04b",
+        "asset-entry-a0483310fbac51083a16ed15",
+        "asset-entry-a55a3e8bb133010ccd795c36",
+        "asset-entry-b0c32ce42ed79245c62a9a30",
+        "asset-entry-b33ed8c2071a5a578fed3083",
+        "asset-entry-b4e693e85d2edde27f718a11",
+        "asset-entry-be66efb0060deb1aa171c4ab",
+        "asset-entry-c0eae8300ca5537831bbc1c1",
+        "asset-entry-c37ae256695277a61b2c12c7",
+        "asset-entry-c62501e124e5b99d487de81c",
+        "asset-entry-d36a60efc449033227ea456f",
+        "asset-entry-df5115c5ed08addd936b5205",
+        "asset-entry-e3af0f5842e5b61192728ca3",
+        "asset-entry-f5c841a4e5da15a6c3255d13",
+        "asset-entry-fc007520db32d5f129ab5483",
+        "asset-entry-ffce4abfd2d66e24875f7b99"
+      ],
+      "courseMapIds": [],
+      "resultIds": [],
+      "categoryIds": [],
+      "entryListCategoryIds": [],
+      "courseMapCategoryIds": [],
+      "resultCategoryIds": []
+    },
+    {
       "eventId": "event-dongsa-kao-20261108",
       "entryListIds": [
         "asset-dongsa-240-page-09",
@@ -177261,6 +177938,63 @@
         "asset-kakao-HlJFG-197508826"
       ],
       "unassignedAssetIds": []
+    },
+    {
+      "id": "date:2026-11-14",
+      "date": "2026-11-14",
+      "label": "2026-11-14",
+      "eventIds": [
+        "event-calendar-afd73140459fcbf31230"
+      ],
+      "competitionGroupIds": [],
+      "entryListIds": [
+        "asset-entry-be66efb0060deb1aa171c4ab",
+        "asset-entry-b4e693e85d2edde27f718a11",
+        "asset-entry-a0483310fbac51083a16ed15",
+        "asset-entry-6bdb83fd4f779d73fee8d620",
+        "asset-entry-a55a3e8bb133010ccd795c36",
+        "asset-entry-df5115c5ed08addd936b5205",
+        "asset-entry-b0c32ce42ed79245c62a9a30",
+        "asset-entry-d36a60efc449033227ea456f",
+        "asset-entry-ffce4abfd2d66e24875f7b99",
+        "asset-entry-93102d9fae5126a6b316d04b",
+        "asset-entry-c0eae8300ca5537831bbc1c1",
+        "asset-entry-4f43cd7d1bc1469275437a7e",
+        "asset-entry-c62501e124e5b99d487de81c",
+        "asset-entry-fc007520db32d5f129ab5483",
+        "asset-entry-2ebc6ce9ff9476cf0d3f13e7",
+        "asset-entry-f5c841a4e5da15a6c3255d13",
+        "asset-entry-11ad5e809e0c4a422fe47d0d",
+        "asset-entry-c37ae256695277a61b2c12c7",
+        "asset-entry-b33ed8c2071a5a578fed3083",
+        "asset-entry-734064f08d1d5c71ce03c2d3",
+        "asset-entry-e3af0f5842e5b61192728ca3"
+      ],
+      "courseMapIds": [],
+      "resultIds": [],
+      "unassignedAssetIds": [
+        "asset-entry-be66efb0060deb1aa171c4ab",
+        "asset-entry-b4e693e85d2edde27f718a11",
+        "asset-entry-a0483310fbac51083a16ed15",
+        "asset-entry-6bdb83fd4f779d73fee8d620",
+        "asset-entry-a55a3e8bb133010ccd795c36",
+        "asset-entry-df5115c5ed08addd936b5205",
+        "asset-entry-b0c32ce42ed79245c62a9a30",
+        "asset-entry-d36a60efc449033227ea456f",
+        "asset-entry-ffce4abfd2d66e24875f7b99",
+        "asset-entry-93102d9fae5126a6b316d04b",
+        "asset-entry-c0eae8300ca5537831bbc1c1",
+        "asset-entry-4f43cd7d1bc1469275437a7e",
+        "asset-entry-c62501e124e5b99d487de81c",
+        "asset-entry-fc007520db32d5f129ab5483",
+        "asset-entry-2ebc6ce9ff9476cf0d3f13e7",
+        "asset-entry-f5c841a4e5da15a6c3255d13",
+        "asset-entry-11ad5e809e0c4a422fe47d0d",
+        "asset-entry-c37ae256695277a61b2c12c7",
+        "asset-entry-b33ed8c2071a5a578fed3083",
+        "asset-entry-734064f08d1d5c71ce03c2d3",
+        "asset-entry-e3af0f5842e5b61192728ca3"
+      ]
     },
     {
       "id": "date:2026-11-08",
